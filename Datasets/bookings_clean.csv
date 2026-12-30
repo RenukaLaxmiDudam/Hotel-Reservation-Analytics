@@ -1,0 +1,2801 @@
+booking_id,guest_id,hotel_id,booking_date,room_type_requested,booking_channel,nights_booked,total_amount,booking_outcome
+B00001,G0029,H015,2026-08-02,Deluxe,Website,2,10659.2,Completed
+B00002,G0200,H007,2024-01-17,Deluxe,Walk-in,4,21937.8,No Stay Record
+B00003,G0347,H004,2025-09-12,Standard,Walk-in,3,9403.28,Completed
+B00004,G0188,H017,2025-06-28,Suite,Website,3,34440.18,Completed
+B00005,G0238,H001,2025-07-06,Suite,Travel Agent,3,23186.5,Completed
+B00006,G0263,H002,2025-02-18,Deluxe,Mobile App,7,30003.61,Completed
+B00007,G0158,H013,2026-02-26,Standard,Walk-in,7,21742.23,No-show
+B00008,G0237,H004,2026-08-11,Standard,Website,4,12628.24,Completed
+B00009,G0217,H010,2024-03-26,Deluxe,Mobile App,2,8934.35,Completed
+B00010,G0324,H001,2026-03-03,Deluxe,Website,1,4467.27,Completed
+B00011,G0015,H011,2026-07-06,Standard,Website,2,5859.52,Completed
+B00012,G0109,H018,2024-09-24,Standard,Mobile App,2,5992.85,Completed
+B00013,G0344,H007,2026-02-12,Standard,Travel Agent,3,9838.19,No-show
+B00014,G0321,H016,2025-07-22,Standard,Website,2,6027.69,Completed
+B00015,G0159,H005,2026-01-23,Suite,Travel Agent,4,35812.36,Completed
+B00016,G0233,H006,2025-12-17,Standard,Mobile App,4,14540.42,Completed
+B00017,G0107,H023,2025-09-20,Deluxe,Website,2,8895.34,Completed
+B00018,G0072,H003,2026-04-03,Suite,Mobile App,3,28214.28,Completed
+B00019,G0164,H008,2024-09-26,Standard,Mobile App,4,14969.38,In Progress
+B00020,G0127,H020,2025-02-14,Deluxe,Website,10,38403.36,Completed
+B00021,G0216,H006,2026-03-03,Deluxe,Mobile App,1,5274.28,Completed
+B00022,G0029,H017,2026-04-03,Standard,Website,3,11754.76,Completed
+B00023,G0348,H020,2024-08-25,Standard,Website,2,5040.4,Completed
+B00024,G0350,H003,2024-06-10,Executive,Travel Agent,2,16300.18,Completed
+B00025,G0264,H007,2025-08-23,Deluxe,Travel Agent,1,4572.12,Completed
+B00026,G0195,H024,2024-10-18,Suite,Walk-in,2,17112.33,Completed
+B00027,G0117,H008,2024-10-10,Deluxe,Website,7,36208.97,Completed
+B00028,G0297,H006,2024-09-24,Standard,Website,1,3216.65,Completed
+B00029,G0259,H017,2024-04-29,Executive,Walk-in,5,42583.92,Completed
+B00030,G0062,H015,2025-12-11,Executive,Mobile App,4,35556.98,Cancelled
+B00031,G0328,H015,2026-03-05,Deluxe,Walk-in,5,29145.27,Completed
+B00032,G0302,H003,2024-09-21,Standard,Travel Agent,2,8189.44,Completed
+B00033,G0344,H011,2026-03-30,Standard,Mobile App,3,9031.72,In Progress
+B00034,G0268,H008,2024-09-26,Standard,Mobile App,4,13024.34,Completed
+B00035,G0233,H006,2025-07-21,Deluxe,Mobile App,7,33556.49,Completed
+B00036,G0146,H022,2026-02-03,Executive,Website,4,31292.47,Completed
+B00037,G0339,H009,2024-09-04,Standard,Website,2,8032.21,Completed
+B00038,G0317,H025,2025-03-19,Standard,Phone,4,14086.35,Completed
+B00039,G0015,H001,2026-04-21,Suite,Mobile App,1,7654.3,Completed
+B00040,G0011,H011,2025-09-27,Deluxe,Phone,7,32845.45,Cancelled
+B00041,G0136,H006,2025-05-17,Executive,Walk-in,2,13530.21,Completed
+B00042,G0296,H005,2026-06-30,Standard,Travel Agent,3,10260.82,Completed
+B00043,G0350,H012,2025-05-29,Standard,Travel Agent,1,3203.56,Completed
+B00044,G0058,H017,2025-12-16,Deluxe,Travel Agent,1,5441.75,Completed
+B00045,G0223,H004,2025-08-17,Standard,Mobile App,2,5807.99,Cancelled
+B00046,G0136,H009,2024-08-30,Deluxe,Mobile App,2,11706.09,Completed
+B00047,G0348,H014,2024-08-03,Deluxe,Mobile App,5,24034.3,Completed
+B00048,G0312,H019,2025-01-11,Standard,Mobile App,2,6112.18,Completed
+B00049,G0310,H008,2024-10-03,Deluxe,Walk-in,1,5451.65,Completed
+B00050,G0167,H005,2026-01-26,Deluxe,Website,2,9254.02,Completed
+B00051,G0145,H021,2026-07-03,Deluxe,Travel Agent,4,19328.57,Cancelled
+B00052,G0105,H013,2025-12-09,Standard,Website,1,2698.0,Completed
+B00053,G0019,H004,2026-07-25,Standard,Website,2,5824.49,No Stay Record
+B00054,G0316,H009,2026-08-12,Standard,Mobile App,2,8148.33,Completed
+B00055,G0296,H007,2026-07-04,Deluxe,Mobile App,3,17021.53,Completed
+B00056,G0350,H012,2024-10-18,Standard,Mobile App,4,11331.4,Completed
+B00057,G0350,H013,2024-03-21,Deluxe,Mobile App,10,46916.71,Completed
+B00058,G0200,H011,2025-10-17,Standard,Mobile App,2,6309.9,Completed
+B00059,G0283,H006,2024-08-24,Standard,Website,3,10681.25,Completed
+B00060,G0342,H021,2025-09-11,Standard,Walk-in,4,14996.1,Completed
+B00061,G0316,H019,2026-02-04,Deluxe,Mobile App,1,5518.77,Completed
+B00062,G0098,H024,2024-05-08,Standard,Website,4,12179.27,Completed
+B00063,G0155,H006,2025-10-19,Standard,Website,7,23551.16,Cancelled
+B00064,G0051,H001,2024-06-09,Suite,Mobile App,14,97228.12,No Stay Record
+B00065,G0344,H005,2025-09-24,Standard,Phone,2,6326.1,Completed
+B00066,G0228,H010,2026-01-25,Standard,Website,3,9343.57,No Stay Record
+B00067,G0089,H022,2026-01-14,Standard,Walk-in,5,19359.84,Completed
+B00068,G0253,H018,2026-06-10,Executive,Mobile App,1,6822.73,Completed
+B00069,G0233,H006,2025-07-06,Deluxe,Mobile App,4,22189.47,Completed
+B00070,G0130,H017,2025-03-21,Deluxe,Mobile App,7,40800.19,Completed
+B00071,G0040,H003,2024-08-20,Standard,Mobile App,2,7432.4,Completed
+B00072,G0253,H017,2024-01-01,Suite,Walk-in,2,20752.91,Completed
+B00073,G0188,H023,2024-01-09,Executive,Phone,3,16241.1,Completed
+B00074,G0283,H010,2025-08-18,Deluxe,Travel Agent,3,14082.12,Cancelled
+B00075,G0188,H018,2026-06-22,Standard,Website,4,11888.77,Completed
+B00076,G0316,H013,2026-04-28,Standard,Website,3,8644.88,Completed
+B00077,G0199,H020,2026-03-30,Suite,Travel Agent,2,16285.98,Cancelled
+B00078,G0203,H009,2026-04-08,Standard,Walk-in,1,3702.89,Completed
+B00079,G0320,H015,2026-02-11,Deluxe,Website,3,16226.89,Completed
+B00080,G0140,H005,2024-01-20,Standard,Mobile App,1,3058.08,Completed
+B00081,G0053,H005,2024-10-02,Deluxe,Travel Agent,2,9294.19,Completed
+B00082,G0012,H007,2025-05-20,Standard,Website,4,15191.67,Completed
+B00083,G0278,H023,2026-05-10,Suite,Website,5,42671.66,Completed
+B00084,G0233,H009,2024-02-27,Suite,Website,3,29010.27,Completed
+B00085,G0265,H009,2026-05-11,Suite,Walk-in,1,11138.77,Completed
+B00086,G0080,H013,2025-07-22,Suite,Mobile App,4,27251.33,Completed
+B00087,G0053,H024,2025-04-16,Suite,Mobile App,14,106911.67,Completed
+B00088,G0008,H010,2025-11-28,Executive,Website,4,30760.65,Completed
+B00089,G0127,H017,2025-07-16,Standard,Mobile App,2,7540.65,Cancelled
+B00090,G0220,H022,2024-02-23,Standard,Website,3,11208.41,No-show
+B00091,G0136,H009,2024-06-20,Deluxe,Mobile App,2,13048.59,Completed
+B00092,G0152,H023,2025-08-18,Deluxe,Mobile App,2,7747.91,Completed
+B00093,G0325,H016,2024-06-10,Standard,Mobile App,7,22525.17,Completed
+B00094,G0125,H002,2025-10-02,Standard,Mobile App,4,12296.11,Cancelled
+B00095,G0186,H016,2025-05-08,Standard,Phone,4,12198.75,Completed
+B00096,G0286,H015,2026-04-04,Deluxe,Website,2,12350.48,Completed
+B00097,G0139,H002,2024-09-13,Deluxe,Mobile App,2,9023.78,Completed
+B00098,G0234,H019,2025-02-18,Standard,Website,4,12804.07,Completed
+B00099,G0316,H020,2026-05-01,Executive,Mobile App,1,5632.54,Completed
+B00100,G0344,H009,2024-10-29,Deluxe,Mobile App,4,23453.23,Completed
+B00101,G0057,H006,2026-01-21,Suite,Mobile App,2,18674.37,Completed
+B00102,G0337,H024,2024-11-24,Standard,Phone,5,13264.54,Completed
+B00103,G0180,H016,2026-08-04,Suite,Website,2,15036.77,Completed
+B00104,G0101,H004,2024-11-25,Standard,Travel Agent,1,3176.46,Completed
+B00105,G0161,H002,2024-07-01,Standard,Mobile App,1,2919.71,Cancelled
+B00106,G0350,H013,2026-05-06,Deluxe,Mobile App,4,16194.94,Completed
+B00107,G0180,H008,2025-09-14,Deluxe,Website,7,33033.19,Completed
+B00108,G0122,H003,2025-05-18,Deluxe,Mobile App,2,12404.97,Completed
+B00109,G0239,H014,2026-06-30,Suite,Travel Agent,1,9329.96,Completed
+B00110,G0094,H002,2025-06-25,Deluxe,Walk-in,1,4006.7,Cancelled
+B00111,G0029,H004,2025-06-15,Standard,Website,2,5310.37,Completed
+B00112,G0051,H008,2026-02-16,Deluxe,Phone,3,15455.81,Completed
+B00113,G0050,H004,2026-02-03,Suite,Mobile App,4,32269.13,Completed
+B00114,G0058,H004,2025-03-13,Standard,Website,2,5512.52,Completed
+B00115,G0053,H018,2024-06-10,Executive,Mobile App,2,11745.46,Completed
+B00116,G0241,H012,2024-11-28,Standard,Mobile App,5,13732.08,Cancelled
+B00117,G0069,H019,2024-09-03,Deluxe,Mobile App,3,16148.8,Completed
+B00118,G0124,H015,2025-01-03,Standard,Mobile App,4,17451.9,Completed
+B00119,G0322,H001,2025-09-02,Deluxe,Phone,2,8190.7,Completed
+B00120,G0170,H007,2024-08-15,Suite,Website,5,47455.02,Completed
+B00121,G0251,H018,2025-09-18,Deluxe,Mobile App,3,11637.0,Completed
+B00122,G0066,H012,2025-11-03,Standard,Website,5,13474.5,Completed
+B00123,G0073,H010,2024-09-19,Standard,Mobile App,7,25060.73,No-show
+B00124,G0014,H011,2026-01-10,Suite,Website,5,40214.95,In Progress
+B00125,G0066,H004,2026-03-02,Deluxe,Website,4,17540.39,No-show
+B00126,G0107,H025,2024-03-21,Standard,Travel Agent,2,7297.12,Completed
+B00127,G0067,H004,2025-03-02,Suite,Website,3,23637.95,No Stay Record
+B00128,G0029,H021,2024-01-12,Suite,Mobile App,2,16112.23,Completed
+B00129,G0045,H019,2025-07-06,Standard,Mobile App,2,6030.66,Completed
+B00130,G0162,H013,2026-05-14,Executive,Travel Agent,3,16605.37,Completed
+B00131,G0078,H010,2025-03-18,Suite,Website,2,18035.66,Completed
+B00132,G0131,H002,2026-02-02,Deluxe,Website,2,8472.43,Completed
+B00133,G0180,H025,2025-01-15,Standard,Mobile App,3,10537.07,Cancelled
+B00134,G0260,H018,2024-07-19,Deluxe,Travel Agent,2,7710.45,Completed
+B00135,G0014,H014,2026-03-06,Standard,Phone,1,3528.46,Completed
+B00136,G0291,H012,2025-03-09,Standard,Website,3,7610.83,Completed
+B00137,G0238,H006,2024-11-08,Executive,Mobile App,14,100165.97,Completed
+B00138,G0029,H015,2024-05-29,Standard,Walk-in,1,3783.08,Completed
+B00139,G0320,H024,2026-04-13,Suite,Website,1,8529.26,Completed
+B00140,G0335,H005,2026-08-06,Suite,Walk-in,1,9500.02,Completed
+B00141,G0022,H010,2025-12-29,Deluxe,Website,1,5126.99,Completed
+B00142,G0107,H018,2024-07-27,Deluxe,Website,3,13639.26,Completed
+B00143,G0294,H023,2025-11-14,Deluxe,Website,3,13430.11,Completed
+B00144,G0276,H009,2025-10-26,Standard,Website,4,16062.01,Completed
+B00145,G0071,H015,2025-04-16,Deluxe,Website,2,11056.46,Completed
+B00146,G0078,H022,2026-05-22,Standard,Website,2,8536.4,Completed
+B00147,G0133,H008,2025-01-30,Executive,Mobile App,4,31887.41,No-show
+B00148,G0177,H020,2025-05-11,Deluxe,Website,3,12782.66,Completed
+B00149,G0233,H023,2026-08-06,Standard,Website,3,8260.5,Completed
+B00150,G0133,H024,2025-02-06,Standard,Website,2,5915.32,No Stay Record
+B00151,G0164,H017,2024-08-29,Standard,Website,2,7591.57,Completed
+B00152,G0276,H018,2025-10-19,Executive,Website,2,11978.54,Completed
+B00153,G0014,H003,2024-05-20,Deluxe,Mobile App,4,25548.07,Completed
+B00154,G0101,H008,2025-12-03,Standard,Mobile App,2,6463.26,Completed
+B00155,G0265,H011,2025-09-11,Standard,Website,3,8780.16,Cancelled
+B00156,G0321,H007,2025-12-01,Suite,Website,4,36495.68,No Stay Record
+B00157,G0185,H014,2024-05-18,Executive,Phone,1,8023.46,Completed
+B00158,G0191,H006,2026-07-28,Standard,Mobile App,7,21499.72,Completed
+B00159,G0038,H005,2024-11-21,Deluxe,Travel Agent,5,24866.98,Completed
+B00160,G0155,H010,2026-01-30,Standard,Phone,7,26211.25,Completed
+B00161,G0191,H005,2024-10-07,Suite,Website,1,9651.92,Completed
+B00162,G0095,H020,2025-09-18,Standard,Mobile App,2,5365.06,Completed
+B00163,G0104,H001,2025-12-04,Standard,Travel Agent,3,8614.88,Completed
+B00164,G0136,H016,2025-09-11,Deluxe,Mobile App,5,21480.09,Completed
+B00165,G0009,H006,2025-05-10,Standard,Website,4,11944.01,No-show
+B00166,G0121,H014,2024-10-03,Standard,Travel Agent,1,3142.57,Completed
+B00167,G0079,H015,2024-06-30,Suite,Mobile App,2,20693.48,Completed
+B00168,G0122,H014,2024-09-09,Standard,Website,4,13151.16,Completed
+B00169,G0045,H013,2024-11-16,Deluxe,Travel Agent,3,12994.48,Completed
+B00170,G0321,H023,2026-06-15,Suite,Mobile App,2,16601.29,Completed
+B00171,G0223,H008,2024-02-13,Deluxe,Mobile App,4,20605.57,Completed
+B00172,G0257,H025,2025-06-12,Deluxe,Website,2,9907.14,Completed
+B00173,G0287,H025,2025-11-12,Suite,Mobile App,2,18643.12,No Stay Record
+B00174,G0180,H023,2024-10-29,Deluxe,Website,5,21271.41,Cancelled
+B00175,G0029,H017,2026-01-09,Standard,Travel Agent,7,28629.3,Completed
+B00176,G0195,H013,2024-05-18,Standard,Mobile App,1,2933.22,Completed
+B00177,G0219,H007,2026-07-13,Suite,Website,2,18799.95,Cancelled
+B00178,G0274,H006,2025-12-29,Deluxe,Website,1,5017.2,Completed
+B00179,G0149,H003,2025-01-06,Deluxe,Mobile App,4,23485.84,Completed
+B00180,G0050,H013,2024-06-12,Deluxe,Website,1,4131.95,Completed
+B00181,G0110,H022,2026-06-11,Suite,Website,1,11141.35,Completed
+B00182,G0131,H014,2024-02-22,Standard,Travel Agent,10,32121.33,Cancelled
+B00183,G0241,H004,2024-07-04,Suite,Phone,1,8185.12,Completed
+B00184,G0210,H015,2024-01-13,Deluxe,Mobile App,5,30045.01,Completed
+B00185,G0129,H008,2025-05-20,Standard,Travel Agent,2,6677.18,Completed
+B00186,G0350,H020,2025-09-07,Standard,Walk-in,2,5920.09,Completed
+B00187,G0228,H007,2026-04-19,Standard,Website,3,9011.79,Completed
+B00188,G0093,H002,2026-08-08,Deluxe,Walk-in,2,9492.81,Completed
+B00189,G0035,H004,2025-03-29,Standard,Website,4,11791.05,Completed
+B00190,G0058,H023,2025-12-09,Deluxe,Travel Agent,1,4258.1,Completed
+B00191,G0096,H012,2025-08-15,Executive,Website,2,11905.71,Completed
+B00192,G0061,H003,2025-01-23,Suite,Walk-in,1,10380.58,Completed
+B00193,G0071,H023,2025-05-21,Suite,Website,2,14286.92,Completed
+B00194,G0111,H020,2024-08-02,Standard,Mobile App,10,28902.63,Completed
+B00195,G0067,H016,2024-03-30,Deluxe,Mobile App,4,18088.58,Completed
+B00196,G0322,H020,2025-03-13,Suite,Website,3,23755.75,Completed
+B00197,G0029,H005,2026-08-07,Deluxe,Mobile App,4,20308.4,Cancelled
+B00198,G0188,H006,2026-04-07,Suite,Website,2,16786.48,Completed
+B00199,G0143,H001,2025-02-21,Deluxe,Travel Agent,4,15990.79,Completed
+B00200,G0350,H014,2025-09-22,Standard,Website,3,10500.53,No Stay Record
+B00201,G0040,H021,2024-01-12,Standard,Website,4,12911.28,Completed
+B00202,G0139,H018,2025-06-02,Standard,Website,4,11035.81,Completed
+B00203,G0347,H019,2026-01-11,Deluxe,Website,1,4869.91,Completed
+B00204,G0317,H022,2025-09-22,Deluxe,Mobile App,1,5334.66,Completed
+B00205,G0300,H021,2024-06-08,Deluxe,Walk-in,7,35233.8,Completed
+B00206,G0101,H014,2026-04-13,Executive,Website,3,22115.85,Completed
+B00207,G0066,H011,2026-06-14,Deluxe,Website,3,12384.92,Completed
+B00208,G0253,H012,2026-07-27,Standard,Website,5,13787.03,In Progress
+B00209,G0339,H021,2025-01-19,Deluxe,Website,3,14077.69,In Progress
+B00210,G0201,H025,2024-04-29,Standard,Walk-in,4,12791.43,Completed
+B00211,G0211,H016,2024-07-28,Suite,Mobile App,5,36587.14,Completed
+B00212,G0108,H010,2025-06-21,Standard,Mobile App,1,3140.53,Completed
+B00213,G0283,H015,2024-09-06,Deluxe,Travel Agent,7,37525.76,Cancelled
+B00214,G0072,H016,2024-12-14,Deluxe,Mobile App,4,15721.84,Completed
+B00215,G0122,H004,2026-06-11,Suite,Phone,4,27995.38,Completed
+B00216,G0148,H002,2026-01-11,Deluxe,Travel Agent,3,11352.95,Completed
+B00217,G0183,H022,2026-01-11,Suite,Walk-in,2,22894.85,Completed
+B00218,G0095,H017,2024-04-15,Suite,Travel Agent,1,11114.16,Completed
+B00219,G0041,H007,2025-10-16,Standard,Website,2,6474.44,No Stay Record
+B00220,G0231,H022,2025-03-27,Standard,Website,2,6883.45,No-show
+B00221,G0113,H018,2026-06-08,Deluxe,Website,2,8228.82,Completed
+B00222,G0215,H023,2024-05-24,Suite,Mobile App,1,7333.83,Cancelled
+B00223,G0058,H011,2026-07-02,Deluxe,Website,1,4728.46,Completed
+B00224,G0174,H004,2025-09-04,Standard,Website,2,6026.55,Completed
+B00225,G0191,H019,2026-07-01,Deluxe,Travel Agent,2,9802.04,Completed
+B00226,G0015,H007,2025-07-07,Deluxe,Travel Agent,3,17000.38,No Stay Record
+B00227,G0123,H025,2026-02-12,Deluxe,Website,5,27999.47,Completed
+B00228,G0053,H004,2025-04-24,Deluxe,Travel Agent,4,17074.67,Completed
+B00229,G0024,H008,2024-08-25,Standard,Walk-in,2,6547.62,Completed
+B00230,G0350,H023,2024-07-06,Executive,Website,5,29435.71,Completed
+B00231,G0121,H001,2025-05-14,Standard,Website,3,9336.11,No-show
+B00232,G0295,H025,2024-11-07,Standard,Mobile App,3,9926.09,Completed
+B00233,G0101,H004,2026-01-01,Standard,Mobile App,4,11571.69,No Stay Record
+B00234,G0258,H019,2025-02-14,Standard,Mobile App,3,11334.1,No Stay Record
+B00235,G0280,H003,2025-01-28,Standard,Walk-in,3,12521.6,Completed
+B00236,G0224,H019,2025-03-21,Suite,Mobile App,2,18862.06,Completed
+B00237,G0169,H024,2024-03-20,Executive,Mobile App,3,18864.73,Completed
+B00238,G0144,H011,2025-04-19,Deluxe,Walk-in,1,4783.68,Completed
+B00239,G0126,H020,2024-03-12,Standard,Walk-in,4,11140.95,Completed
+B00240,G0339,H021,2025-05-21,Deluxe,Website,5,27798.59,Completed
+B00241,G0306,H025,2026-07-13,Deluxe,Website,1,4645.28,Completed
+B00242,G0346,H010,2025-06-28,Standard,Mobile App,1,3536.53,Cancelled
+B00243,G0048,H010,2024-11-20,Deluxe,Walk-in,2,11258.38,Completed
+B00244,G0270,H023,2025-11-19,Executive,Website,1,5412.18,Completed
+B00245,G0339,H013,2025-06-06,Suite,Walk-in,1,8439.52,Completed
+B00246,G0068,H001,2024-02-24,Deluxe,Walk-in,2,9368.62,Cancelled
+B00247,G0025,H001,2026-06-05,Standard,Travel Agent,2,5485.38,Completed
+B00248,G0273,H013,2025-01-26,Standard,Mobile App,3,8557.23,Completed
+B00249,G0211,H018,2024-11-09,Standard,Phone,5,13139.94,Completed
+B00250,G0312,H005,2026-05-28,Standard,Website,1,3569.43,Completed
+B00251,G0053,H022,2025-05-13,Standard,Phone,1,4038.62,Completed
+B00252,G0289,H015,2025-05-14,Suite,Travel Agent,7,75384.99,Completed
+B00253,G0075,H017,2025-04-10,Standard,Walk-in,2,7284.21,Completed
+B00254,G0062,H020,2025-03-10,Standard,Mobile App,4,12073.96,No-show
+B00255,G0063,H014,2024-10-02,Executive,Mobile App,1,6439.02,No Stay Record
+B00256,G0298,H023,2025-05-09,Standard,Mobile App,10,25760.44,No Stay Record
+B00257,G0251,H024,2026-05-08,Deluxe,Walk-in,4,16293.57,Completed
+B00258,G0188,H003,2025-06-13,Deluxe,Mobile App,2,12082.77,Completed
+B00259,G0130,H022,2025-11-10,Standard,Mobile App,4,14898.8,Completed
+B00260,G0320,H011,2025-04-18,Deluxe,Website,2,9462.72,Completed
+B00261,G0136,H024,2025-08-10,Standard,Mobile App,10,27262.33,Completed
+B00262,G0299,H002,2026-05-01,Deluxe,Mobile App,2,9208.55,Completed
+B00263,G0152,H002,2024-09-23,Deluxe,Mobile App,3,13407.41,No Stay Record
+B00264,G0136,H024,2024-10-25,Deluxe,Website,1,4310.88,Completed
+B00265,G0164,H009,2026-05-21,Standard,Mobile App,2,7343.64,Completed
+B00266,G0116,H004,2026-01-29,Deluxe,Walk-in,4,17888.45,Completed
+B00267,G0276,H006,2026-04-11,Standard,Travel Agent,3,10901.64,Completed
+B00268,G0180,H011,2024-10-07,Executive,Phone,3,19897.76,Completed
+B00269,G0092,H016,2026-05-07,Suite,Mobile App,2,15977.5,No Stay Record
+B00270,G0323,H021,2026-01-23,Standard,Mobile App,5,15092.37,Completed
+B00271,G0136,H025,2024-09-27,Suite,Website,2,18037.33,No-show
+B00272,G0198,H024,2025-05-02,Executive,Phone,2,12850.53,No-show
+B00273,G0326,H016,2025-06-05,Standard,Mobile App,2,5444.31,Completed
+B00274,G0236,H013,2025-09-05,Deluxe,Phone,4,15292.27,Completed
+B00275,G0044,H021,2026-08-06,Standard,Walk-in,3,10536.62,Completed
+B00276,G0340,H011,2024-10-06,Standard,Walk-in,2,5857.85,Completed
+B00277,G0237,H025,2026-07-28,Deluxe,Website,4,21660.18,Completed
+B00278,G0123,H011,2025-06-16,Deluxe,Phone,2,7582.21,In Progress
+B00279,G0053,H003,2024-01-09,Standard,Website,1,3851.74,Cancelled
+B00280,G0288,H024,2024-11-23,Standard,Website,1,2584.36,Completed
+B00281,G0233,H022,2025-08-31,Suite,Website,3,28471.69,In Progress
+B00282,G0192,H003,2024-05-02,Suite,Website,3,34424.21,In Progress
+B00283,G0321,H006,2025-08-02,Suite,Travel Agent,2,17996.28,Completed
+B00284,G0287,H021,2025-07-18,Deluxe,Phone,4,21272.25,No Stay Record
+B00285,G0058,H025,2025-11-14,Suite,Website,4,34313.99,Completed
+B00286,G0117,H013,2024-03-04,Standard,Phone,2,6177.92,Completed
+B00287,G0099,H015,2024-07-01,Standard,Phone,1,3800.99,Completed
+B00288,G0274,H016,2025-10-22,Standard,Mobile App,2,5899.55,Completed
+B00289,G0014,H015,2024-04-18,Deluxe,Website,1,5956.68,No-show
+B00290,G0209,H025,2024-09-13,Standard,Walk-in,1,3502.52,Completed
+B00291,G0280,H022,2024-02-08,Standard,Website,2,7599.49,Completed
+B00292,G0320,H017,2025-03-23,Deluxe,Travel Agent,3,17152.76,Completed
+B00293,G0123,H025,2026-01-15,Suite,Website,2,17631.08,Completed
+B00294,G0302,H025,2025-12-06,Deluxe,Mobile App,7,34335.7,Cancelled
+B00295,G0040,H010,2025-11-29,Standard,Mobile App,10,30484.91,Completed
+B00296,G0314,H011,2025-07-01,Standard,Mobile App,4,11893.82,Completed
+B00297,G0050,H018,2024-06-29,Standard,Mobile App,1,3007.12,Completed
+B00298,G0139,H004,2026-07-06,Deluxe,Mobile App,1,4444.43,Completed
+B00299,G0290,H007,2026-01-22,Standard,Website,4,13853.49,Completed
+B00300,G0058,H013,2025-05-15,Standard,Mobile App,2,5787.52,Completed
+B00301,G0089,H015,2026-08-07,Executive,Website,2,16065.89,Completed
+B00302,G0267,H002,2026-01-08,Standard,Website,3,8658.55,Completed
+B00303,G0266,H018,2025-11-25,Standard,Mobile App,7,17820.7,Completed
+B00304,G0241,H016,2024-05-24,Deluxe,Mobile App,7,26796.64,Cancelled
+B00305,G0263,H021,2026-01-23,Standard,Website,1,3227.46,Cancelled
+B00306,G0197,H004,2026-03-23,Deluxe,Website,3,13916.07,Completed
+B00307,G0101,H004,2024-04-18,Deluxe,Travel Agent,2,9249.35,Completed
+B00308,G0124,H011,2025-03-12,Suite,Phone,4,29431.76,Completed
+B00309,G0069,H019,2025-12-01,Deluxe,Website,10,47245.94,No-show
+B00310,G0328,H019,2024-02-16,Standard,Website,2,7198.67,Completed
+B00311,G0216,H023,2024-06-21,Standard,Website,2,5854.78,Completed
+B00312,G0139,H004,2024-05-16,Suite,Mobile App,2,14091.58,Completed
+B00313,G0163,H016,2026-06-19,Standard,Website,7,21103.03,Completed
+B00314,G0343,H010,2026-07-21,Standard,Walk-in,4,14181.95,Completed
+B00315,G0058,H005,2024-07-30,Deluxe,Mobile App,2,11245.39,Completed
+B00316,G0218,H023,2025-09-17,Standard,Website,3,9555.63,No Stay Record
+B00317,G0182,H010,2025-10-04,Standard,Website,2,6141.32,No-show
+B00318,G0232,H004,2025-06-26,Deluxe,Walk-in,14,60380.85,No Stay Record
+B00319,G0009,H025,2026-04-10,Deluxe,Website,1,4600.01,Completed
+B00320,G0320,H022,2025-06-06,Suite,Walk-in,3,28762.16,Completed
+B00321,G0339,H002,2026-08-02,Standard,Mobile App,1,2695.97,No-show
+B00322,G0206,H025,2026-06-07,Deluxe,Website,1,5126.19,Completed
+B00323,G0264,H001,2024-06-10,Deluxe,Website,7,31762.31,Completed
+B00324,G0336,H019,2025-08-29,Standard,Website,4,12970.46,Cancelled
+B00325,G0265,H004,2026-03-08,Standard,Website,4,12515.68,Completed
+B00326,G0058,H008,2025-01-19,Standard,Mobile App,1,3333.62,Completed
+B00327,G0212,H020,2024-08-09,Deluxe,Mobile App,1,4535.81,Completed
+B00328,G0228,H012,2025-10-09,Executive,Website,1,6438.32,Completed
+B00329,G0148,H009,2024-03-02,Standard,Walk-in,2,7180.37,Cancelled
+B00330,G0271,H008,2024-12-17,Suite,Mobile App,4,37506.29,Completed
+B00331,G0339,H006,2025-09-18,Deluxe,Mobile App,2,9940.98,Completed
+B00332,G0337,H016,2025-06-18,Suite,Website,3,22853.04,No Stay Record
+B00333,G0155,H024,2025-07-11,Standard,Walk-in,2,5647.95,Completed
+B00334,G0040,H019,2024-08-15,Executive,Walk-in,7,49780.19,No Stay Record
+B00335,G0350,H002,2024-02-15,Executive,Travel Agent,3,18115.64,No-show
+B00336,G0311,H016,2025-02-07,Suite,Travel Agent,1,7678.66,Completed
+B00337,G0048,H018,2024-03-26,Suite,Travel Agent,2,14317.52,Completed
+B00338,G0335,H010,2025-01-02,Standard,Phone,1,3526.22,Completed
+B00339,G0319,H023,2025-07-10,Deluxe,Mobile App,3,14415.73,Completed
+B00340,G0188,H025,2025-04-19,Standard,Travel Agent,1,3693.5,Completed
+B00341,G0221,H015,2025-10-03,Deluxe,Website,3,17071.22,Completed
+B00342,G0139,H011,2025-12-08,Deluxe,Website,4,18051.83,Completed
+B00343,G0017,H018,2025-09-19,Deluxe,Website,4,17725.91,Completed
+B00344,G0123,H024,2024-12-09,Executive,Mobile App,7,41621.9,Completed
+B00345,G0293,H004,2024-02-22,Standard,Mobile App,1,2776.5,Completed
+B00346,G0002,H018,2025-10-25,Deluxe,Mobile App,4,15701.3,Completed
+B00347,G0123,H008,2024-12-08,Deluxe,Mobile App,4,21569.89,Completed
+B00348,G0139,H023,2026-06-11,Standard,Travel Agent,2,5533.8,No-show
+B00349,G0195,H017,2024-09-30,Deluxe,Website,1,5633.78,Completed
+B00350,G0334,H017,2025-05-12,Deluxe,Website,4,24437.7,Completed
+B00351,G0124,H010,2025-06-29,Deluxe,Mobile App,4,21277.21,Completed
+B00352,G0124,H003,2026-06-23,Standard,Walk-in,1,3799.13,Completed
+B00353,G0271,H010,2024-07-02,Executive,Website,1,6570.28,Completed
+B00354,G0156,H016,2024-05-31,Standard,Website,10,25358.83,Completed
+B00355,G0087,H022,2025-03-02,Deluxe,Website,2,11549.26,Completed
+B00356,G0156,H001,2025-10-22,Standard,Website,5,13413.15,Completed
+B00357,G0055,H021,2025-06-16,Standard,Mobile App,3,10870.55,Completed
+B00358,G0067,H019,2025-05-12,Deluxe,Mobile App,3,15083.61,No-show
+B00359,G0180,H005,2026-04-07,Suite,Website,4,33867.02,Completed
+B00360,G0146,H010,2025-01-15,Suite,Website,2,17947.47,Completed
+B00361,G0330,H020,2024-06-19,Executive,Travel Agent,2,13719.62,No Stay Record
+B00362,G0131,H023,2026-05-09,Deluxe,Travel Agent,1,4029.8,Completed
+B00363,G0214,H011,2024-02-12,Deluxe,Mobile App,2,7990.83,Completed
+B00364,G0239,H002,2025-12-25,Deluxe,Phone,1,4250.85,Completed
+B00365,G0006,H018,2025-06-25,Standard,Phone,2,5739.18,Completed
+B00366,G0251,H015,2025-07-13,Executive,Website,10,84581.37,Completed
+B00367,G0067,H011,2025-06-03,Deluxe,Website,7,33586.6,Completed
+B00368,G0346,H019,2026-02-11,Deluxe,Travel Agent,4,22412.48,No Stay Record
+B00369,G0057,H023,2024-12-12,Standard,Mobile App,1,2994.61,No-show
+B00370,G0145,H010,2024-04-29,Standard,Mobile App,2,6537.61,Completed
+B00371,G0029,H002,2024-11-30,Deluxe,Website,3,13801.04,Completed
+B00372,G0350,H009,2026-02-24,Standard,Website,5,20358.82,Completed
+B00373,G0180,H017,2024-12-02,Standard,Mobile App,3,11742.6,Completed
+B00374,G0224,H022,2024-02-27,Standard,Website,5,18895.44,No Stay Record
+B00375,G0025,H001,2025-01-16,Standard,Mobile App,10,31320.11,Completed
+B00376,G0276,H007,2025-11-17,Deluxe,Mobile App,14,76386.33,Cancelled
+B00377,G0078,H006,2024-10-22,Suite,Phone,2,19896.7,Cancelled
+B00378,G0322,H019,2024-05-22,Deluxe,Website,2,11370.01,Completed
+B00379,G0078,H011,2025-06-21,Standard,Phone,4,10327.66,Completed
+B00380,G0072,H021,2025-02-23,Executive,Mobile App,3,22887.41,Completed
+B00381,G0014,H005,2026-02-12,Standard,Walk-in,2,6757.65,Completed
+B00382,G0169,H010,2026-04-22,Suite,Website,3,26971.16,In Progress
+B00383,G0206,H001,2024-10-11,Standard,Website,3,8896.78,Completed
+B00384,G0025,H021,2024-05-07,Deluxe,Website,1,5583.92,Completed
+B00385,G0285,H008,2025-10-22,Standard,Travel Agent,3,11326.01,No Stay Record
+B00386,G0157,H024,2025-09-05,Standard,Mobile App,2,5401.08,Completed
+B00387,G0188,H016,2025-12-03,Executive,Walk-in,2,12998.87,Completed
+B00388,G0153,H009,2024-01-18,Standard,Website,2,8526.72,Completed
+B00389,G0139,H012,2024-05-18,Standard,Website,2,6316.95,Cancelled
+B00390,G0202,H002,2024-12-30,Standard,Mobile App,7,20157.95,Completed
+B00391,G0059,H021,2026-02-23,Standard,Website,4,13690.83,No Stay Record
+B00392,G0069,H011,2026-06-12,Suite,Travel Agent,2,16070.41,No Stay Record
+B00393,G0316,H012,2025-12-05,Standard,Mobile App,5,12645.14,Completed
+B00394,G0342,H010,2025-06-14,Standard,Mobile App,2,7451.82,Completed
+B00395,G0135,H007,2025-06-21,Standard,Website,1,3714.57,Completed
+B00396,G0104,H023,2025-09-20,Suite,Mobile App,3,23350.01,Completed
+B00397,G0241,H004,2026-02-13,Standard,Walk-in,1,2611.86,Completed
+B00398,G0142,H016,2024-01-18,Standard,Travel Agent,1,2829.36,Completed
+B00399,G0011,H017,2025-09-03,Suite,Website,4,37013.35,No Stay Record
+B00400,G0060,H004,2026-04-14,Standard,Walk-in,1,2678.6,No Stay Record
+B00401,G0265,H007,2024-05-08,Standard,Website,4,14484.83,Completed
+B00402,G0248,H001,2024-03-20,Suite,Travel Agent,1,6952.16,Completed
+B00403,G0012,H022,2026-03-23,Deluxe,Website,1,5502.1,Completed
+B00404,G0086,H010,2025-02-27,Deluxe,Travel Agent,4,22401.61,In Progress
+B00405,G0091,H019,2024-10-21,Executive,Website,2,13065.36,Cancelled
+B00406,G0253,H024,2026-05-16,Executive,Phone,2,11281.67,Completed
+B00407,G0009,H025,2026-05-17,Deluxe,Website,3,13749.58,Completed
+B00408,G0036,H025,2026-04-28,Standard,Website,1,3206.41,Completed
+B00409,G0292,H018,2026-07-14,Standard,Travel Agent,7,22150.34,Cancelled
+B00410,G0067,H023,2026-05-21,Deluxe,Travel Agent,1,4487.2,No-show
+B00411,G0242,H006,2024-04-19,Suite,Phone,2,18205.56,Completed
+B00412,G0094,H004,2025-02-21,Suite,Website,2,15448.98,Cancelled
+B00413,G0034,H025,2025-05-22,Standard,Website,4,12166.15,Cancelled
+B00414,G0095,H004,2025-05-20,Standard,Mobile App,4,12003.73,Cancelled
+B00415,G0267,H015,2026-05-11,Standard,Mobile App,14,53684.67,Completed
+B00416,G0316,H003,2026-05-27,Suite,Walk-in,7,70818.83,Completed
+B00417,G0306,H022,2024-01-14,Deluxe,Website,2,12162.41,Completed
+B00418,G0139,H004,2024-03-28,Standard,Mobile App,3,7773.62,Completed
+B00419,G0252,H006,2026-08-05,Standard,Phone,2,6930.08,Completed
+B00420,G0077,H004,2025-02-17,Standard,Mobile App,3,9166.12,Completed
+B00421,G0115,H019,2026-07-13,Standard,Travel Agent,3,9912.58,No Stay Record
+B00422,G0322,H022,2025-05-02,Deluxe,Mobile App,3,16617.17,No-show
+B00423,G0006,H015,2026-05-01,Standard,Website,3,12076.23,Completed
+B00424,G0029,H001,2024-05-17,Standard,Website,1,2994.68,Completed
+B00425,G0078,H013,2024-07-02,Deluxe,Website,2,8868.79,Completed
+B00426,G0011,H003,2026-02-17,Deluxe,Mobile App,3,17418.84,Completed
+B00427,G0069,H022,2024-10-27,Deluxe,Mobile App,3,18890.22,Cancelled
+B00428,G0216,H018,2025-07-07,Standard,Travel Agent,14,43905.23,Completed
+B00429,G0147,H013,2024-05-01,Deluxe,Walk-in,2,7635.56,Completed
+B00430,G0321,H018,2024-06-30,Deluxe,Travel Agent,5,19761.76,Completed
+B00431,G0300,H005,2025-03-17,Standard,Mobile App,4,13773.9,Completed
+B00432,G0123,H022,2025-05-17,Deluxe,Mobile App,2,11887.4,Completed
+B00433,G0101,H017,2024-06-09,Standard,Website,3,11360.59,Cancelled
+B00434,G0136,H012,2025-11-23,Suite,Website,1,7857.12,Completed
+B00435,G0221,H012,2024-05-11,Standard,Travel Agent,1,3143.94,No Stay Record
+B00436,G0103,H013,2026-04-23,Standard,Website,2,5531.78,Completed
+B00437,G0236,H008,2026-04-11,Standard,Mobile App,3,11176.74,Completed
+B00438,G0143,H010,2024-12-29,Standard,Website,3,9013.42,No Stay Record
+B00439,G0199,H014,2025-11-04,Deluxe,Walk-in,2,10645.39,No-show
+B00440,G0151,H001,2025-08-25,Executive,Mobile App,2,12517.62,Completed
+B00441,G0115,H004,2026-04-09,Deluxe,Website,3,13896.09,Completed
+B00442,G0344,H011,2025-11-14,Standard,Website,10,26612.31,Completed
+B00443,G0280,H003,2025-10-12,Suite,Mobile App,2,18602.41,Completed
+B00444,G0054,H013,2025-08-10,Suite,Mobile App,10,80957.0,Completed
+B00445,G0319,H004,2026-02-09,Deluxe,Website,3,13012.85,No Stay Record
+B00446,G0178,H007,2025-03-13,Standard,Website,5,16952.16,Completed
+B00447,G0321,H014,2024-11-03,Deluxe,Website,2,9543.43,Completed
+B00448,G0292,H015,2026-05-13,Deluxe,Mobile App,5,30186.81,Completed
+B00449,G0148,H006,2025-06-12,Deluxe,Website,10,53799.96,No-show
+B00450,G0009,H009,2026-04-13,Executive,Mobile App,3,26739.01,Completed
+B00451,G0103,H019,2026-05-17,Deluxe,Website,1,5033.42,No Stay Record
+B00452,G0197,H005,2024-09-03,Deluxe,Travel Agent,5,24843.56,In Progress
+B00453,G0239,H003,2026-05-30,Deluxe,Walk-in,2,11101.4,Completed
+B00454,G0101,H009,2024-06-13,Deluxe,Website,2,10709.89,No Stay Record
+B00455,G0053,H008,2024-01-29,Suite,Website,3,30474.71,Completed
+B00456,G0308,H021,2025-03-08,Executive,Website,2,12847.16,Completed
+B00457,G0350,H009,2026-03-19,Deluxe,Website,5,32585.44,Completed
+B00458,G0189,H001,2026-06-30,Standard,Walk-in,2,5457.17,Completed
+B00459,G0066,H014,2024-09-23,Suite,Travel Agent,5,44215.65,Completed
+B00460,G0105,H008,2026-01-25,Standard,Travel Agent,7,23833.16,Completed
+B00461,G0009,H025,2026-08-07,Executive,Website,5,33966.98,Cancelled
+B00462,G0329,H025,2024-05-05,Suite,Website,3,26483.3,Completed
+B00463,G0044,H014,2026-06-29,Standard,Website,1,3200.38,Completed
+B00464,G0212,H009,2025-02-22,Suite,Website,3,32892.08,Completed
+B00465,G0105,H011,2026-01-11,Deluxe,Mobile App,2,8143.24,Completed
+B00466,G0200,H005,2026-03-14,Standard,Travel Agent,5,14955.04,Completed
+B00467,G0242,H020,2026-07-15,Standard,Travel Agent,4,10233.08,Completed
+B00468,G0306,H022,2026-07-28,Standard,Mobile App,2,8679.35,Completed
+B00469,G0078,H022,2025-01-06,Standard,Walk-in,5,18985.12,Completed
+B00470,G0005,H009,2026-01-27,Standard,Phone,4,14841.39,No-show
+B00471,G0053,H006,2026-05-30,Executive,Mobile App,5,38645.66,Completed
+B00472,G0323,H002,2025-03-02,Standard,Website,4,11456.74,Completed
+B00473,G0320,H014,2026-04-03,Executive,Website,2,15995.65,Completed
+B00474,G0225,H006,2024-04-12,Deluxe,Mobile App,2,10412.84,Cancelled
+B00475,G0226,H018,2026-05-12,Deluxe,Mobile App,1,3834.7,Completed
+B00476,G0251,H006,2026-03-24,Deluxe,Travel Agent,1,4956.82,Completed
+B00477,G0067,H010,2025-10-05,Standard,Website,1,3400.12,Cancelled
+B00478,G0329,H021,2026-02-25,Suite,Walk-in,4,38874.88,Completed
+B00479,G0146,H015,2024-11-23,Deluxe,Travel Agent,2,12245.01,Completed
+B00480,G0136,H011,2026-04-26,Suite,Website,2,14182.08,Completed
+B00481,G0188,H013,2026-06-16,Executive,Walk-in,2,13644.33,No Stay Record
+B00482,G0015,H021,2026-02-23,Deluxe,Website,1,5033.34,Completed
+B00483,G0064,H023,2025-02-01,Suite,Website,3,23627.21,Completed
+B00484,G0271,H003,2024-06-01,Executive,Website,3,22118.38,No Stay Record
+B00485,G0029,H014,2025-06-22,Suite,Phone,5,45291.52,Completed
+B00486,G0226,H023,2025-07-14,Standard,Phone,5,13531.71,Completed
+B00487,G0096,H016,2026-02-03,Standard,Mobile App,1,2670.9,Completed
+B00488,G0136,H010,2026-04-23,Deluxe,Website,1,5442.26,No-show
+B00489,G0113,H010,2026-01-07,Executive,Website,2,13623.05,Completed
+B00490,G0128,H022,2026-07-01,Deluxe,Website,2,12770.44,Cancelled
+B00491,G0265,H013,2025-12-10,Deluxe,Travel Agent,4,18211.64,Completed
+B00492,G0115,H003,2025-08-14,Standard,Website,2,7301.54,No Stay Record
+B00493,G0206,H020,2025-09-11,Executive,Phone,3,19567.09,Completed
+B00494,G0171,H001,2024-02-16,Standard,Mobile App,2,5592.58,Completed
+B00495,G0251,H005,2025-11-05,Executive,Mobile App,3,20498.15,Completed
+B00496,G0339,H016,2025-05-30,Executive,Walk-in,1,5875.98,Completed
+B00497,G0270,H014,2026-02-25,Standard,Website,1,3079.22,Completed
+B00498,G0082,H009,2026-06-11,Deluxe,Phone,2,12786.13,Completed
+B00499,G0014,H025,2025-09-19,Executive,Mobile App,2,13328.04,Completed
+B00500,G0101,H016,2026-01-24,Suite,Website,5,39913.31,Cancelled
+B00501,G0224,H015,2026-03-28,Standard,Website,2,6922.68,Completed
+B00502,G0015,H006,2025-04-24,Deluxe,Mobile App,14,78528.92,Completed
+B00503,G0180,H015,2024-10-15,Standard,Travel Agent,3,11689.58,No Stay Record
+B00504,G0224,H024,2026-05-16,Suite,Website,1,8377.82,Completed
+B00505,G0123,H006,2024-07-03,Deluxe,Walk-in,3,15846.08,Completed
+B00506,G0283,H019,2025-01-07,Executive,Website,4,26766.43,Completed
+B00507,G0037,H008,2025-07-19,Suite,Travel Agent,5,40112.21,Completed
+B00508,G0029,H022,2025-11-28,Standard,Mobile App,7,24697.25,Completed
+B00509,G0270,H005,2025-07-28,Standard,Mobile App,4,13479.84,Completed
+B00510,G0180,H009,2026-06-09,Deluxe,Website,10,60778.15,Completed
+B00511,G0260,H011,2025-04-08,Executive,Phone,7,46168.85,Completed
+B00512,G0151,H007,2024-05-12,Suite,Walk-in,2,19461.8,Completed
+B00513,G0097,H003,2026-01-31,Deluxe,Mobile App,1,5505.17,Completed
+B00514,G0301,H025,2024-09-02,Suite,Website,5,41627.53,Completed
+B00515,G0291,H013,2026-03-09,Standard,Travel Agent,3,7813.26,Completed
+B00516,G0263,H014,2025-06-21,Deluxe,Phone,7,36457.07,Completed
+B00517,G0105,H022,2026-05-17,Standard,Mobile App,1,3851.26,Cancelled
+B00518,G0220,H016,2025-02-01,Standard,Mobile App,1,2815.78,Completed
+B00519,G0131,H020,2025-01-12,Standard,Mobile App,1,2879.34,Completed
+B00520,G0031,H022,2025-04-19,Standard,Travel Agent,1,3898.75,Completed
+B00521,G0332,H021,2025-10-06,Deluxe,Website,2,11168.86,Completed
+B00522,G0053,H010,2025-05-04,Standard,Website,7,25680.97,Completed
+B00523,G0344,H014,2025-06-19,Standard,Website,1,3010.85,Completed
+B00524,G0155,H017,2025-08-28,Standard,Website,3,11905.17,Completed
+B00525,G0071,H012,2025-07-27,Standard,Website,3,7799.26,Completed
+B00526,G0197,H015,2025-11-08,Standard,Website,2,7012.99,Completed
+B00527,G0320,H023,2026-06-13,Standard,Mobile App,2,5978.36,Completed
+B00528,G0270,H009,2026-05-31,Standard,Walk-in,5,18140.69,Completed
+B00529,G0295,H024,2024-04-12,Executive,Website,4,24202.79,Completed
+B00530,G0248,H001,2024-01-19,Standard,Website,3,8526.34,Completed
+B00531,G0262,H022,2025-02-18,Executive,Mobile App,3,25817.22,Completed
+B00532,G0316,H012,2025-09-23,Deluxe,Phone,4,18499.49,Completed
+B00533,G0100,H005,2024-03-30,Standard,Website,5,17742.61,Completed
+B00534,G0179,H001,2026-06-25,Standard,Mobile App,3,8475.16,No Stay Record
+B00535,G0086,H007,2026-06-26,Standard,Travel Agent,1,3322.07,Completed
+B00536,G0350,H006,2024-04-29,Executive,Travel Agent,2,14461.07,Completed
+B00537,G0342,H015,2024-01-21,Deluxe,Website,3,18994.56,Completed
+B00538,G0014,H011,2024-02-22,Standard,Mobile App,4,12822.56,Completed
+B00539,G0265,H016,2026-05-18,Deluxe,Mobile App,3,12255.94,In Progress
+B00540,G0337,H013,2025-05-14,Deluxe,Mobile App,3,13477.8,Cancelled
+B00541,G0068,H016,2026-04-16,Standard,Website,1,2923.48,Completed
+B00542,G0207,H003,2025-07-20,Standard,Mobile App,5,17692.64,Completed
+B00543,G0330,H021,2025-09-29,Standard,Travel Agent,1,3211.5,Completed
+B00544,G0014,H016,2024-07-15,Standard,Website,1,3156.35,Completed
+B00545,G0264,H020,2024-12-13,Suite,Travel Agent,2,16811.9,No Stay Record
+B00546,G0115,H014,2025-12-29,Suite,Travel Agent,4,38904.36,Completed
+B00547,G0337,H006,2026-03-29,Deluxe,Website,4,21147.53,In Progress
+B00548,G0348,H006,2024-05-12,Standard,Mobile App,1,3317.2,No Stay Record
+B00549,G0342,H010,2025-05-20,Standard,Mobile App,14,45779.41,Cancelled
+B00550,G0170,H012,2024-09-24,Deluxe,Website,5,21543.26,No-show
+B00551,G0316,H003,2026-04-06,Standard,Website,2,7924.41,Completed
+B00552,G0313,H009,2025-05-13,Executive,Travel Agent,4,35659.97,Completed
+B00553,G0120,H009,2025-07-24,Suite,Walk-in,5,53604.69,Completed
+B00554,G0305,H023,2024-04-16,Standard,Phone,4,12775.41,Completed
+B00555,G0014,H004,2026-02-12,Executive,Travel Agent,3,20062.74,Completed
+B00556,G0224,H018,2024-04-14,Standard,Website,3,9388.83,Completed
+B00557,G0090,H012,2026-07-21,Standard,Website,2,5748.26,Completed
+B00558,G0045,H004,2026-01-20,Standard,Mobile App,5,13030.44,No Stay Record
+B00559,G0029,H015,2024-07-25,Executive,Travel Agent,1,9047.02,Completed
+B00560,G0264,H011,2025-04-30,Standard,Website,2,6041.28,No-show
+B00561,G0123,H012,2025-02-28,Deluxe,Website,4,17344.53,In Progress
+B00562,G0268,H008,2026-03-17,Standard,Mobile App,7,26007.81,No-show
+B00563,G0025,H017,2026-05-22,Suite,Mobile App,1,9551.24,Completed
+B00564,G0120,H023,2024-01-11,Suite,Phone,1,7340.26,Cancelled
+B00565,G0196,H006,2026-03-01,Standard,Mobile App,1,3735.6,No Stay Record
+B00566,G0287,H019,2025-08-26,Standard,Mobile App,4,14076.23,Completed
+B00567,G0120,H010,2025-06-16,Standard,Walk-in,4,14780.6,Completed
+B00568,G0236,H024,2026-06-11,Standard,Website,5,15750.73,Completed
+B00569,G0321,H005,2025-09-17,Deluxe,Mobile App,1,5134.94,Completed
+B00570,G0233,H020,2026-03-18,Deluxe,Travel Agent,5,23003.21,Completed
+B00571,G0092,H025,2025-02-18,Standard,Website,1,3249.89,No-show
+B00572,G0010,H024,2026-01-12,Deluxe,Website,14,57093.74,No-show
+B00573,G0319,H017,2025-06-05,Deluxe,Mobile App,4,21477.28,Completed
+B00574,G0009,H018,2025-01-18,Deluxe,Website,4,18171.34,Completed
+B00575,G0320,H017,2026-08-09,Standard,Website,2,8048.19,No Stay Record
+B00576,G0190,H004,2025-05-01,Standard,Travel Agent,1,2728.57,Completed
+B00577,G0340,H001,2026-01-24,Deluxe,Phone,5,24092.25,Completed
+B00578,G0291,H023,2025-08-02,Suite,Mobile App,3,23599.96,Completed
+B00579,G0350,H010,2024-12-24,Standard,Travel Agent,4,14116.12,Completed
+B00580,G0127,H013,2026-01-01,Deluxe,Website,2,8782.97,Completed
+B00581,G0282,H025,2026-04-22,Standard,Website,4,14631.56,Completed
+B00582,G0140,H003,2024-03-24,Standard,Walk-in,3,11555.84,Completed
+B00583,G0173,H022,2025-01-13,Deluxe,Mobile App,3,17113.65,Completed
+B00584,G0237,H019,2026-07-02,Deluxe,Mobile App,2,11227.91,Completed
+B00585,G0320,H024,2025-11-27,Executive,Walk-in,1,5590.69,Completed
+B00586,G0350,H015,2025-12-29,Standard,Travel Agent,5,17697.96,No Stay Record
+B00587,G0283,H015,2025-01-07,Deluxe,Travel Agent,7,39677.44,Completed
+B00588,G0146,H020,2024-05-01,Suite,Website,2,14585.96,Cancelled
+B00589,G0147,H005,2025-06-19,Standard,Website,2,6432.86,Completed
+B00590,G0271,H005,2024-01-29,Standard,Mobile App,1,3712.25,Completed
+B00591,G0094,H010,2026-06-29,Standard,Walk-in,3,9223.93,Completed
+B00592,G0040,H003,2024-12-23,Suite,Mobile App,3,31868.09,Completed
+B00593,G0128,H011,2026-08-11,Suite,Mobile App,4,31542.82,No-show
+B00594,G0113,H005,2026-07-14,Deluxe,Mobile App,2,10033.61,Completed
+B00595,G0115,H003,2025-10-24,Suite,Travel Agent,2,19547.39,Completed
+B00596,G0092,H011,2025-02-08,Deluxe,Phone,7,31868.96,Completed
+B00597,G0014,H003,2025-10-23,Suite,Travel Agent,3,33630.61,No Stay Record
+B00598,G0009,H018,2025-11-02,Deluxe,Mobile App,1,4782.93,Completed
+B00599,G0350,H019,2025-07-08,Suite,Phone,3,28876.83,Completed
+B00600,G0148,H001,2025-05-29,Standard,Phone,1,2533.28,Completed
+B00601,G0136,H007,2026-03-16,Standard,Travel Agent,5,16702.67,Completed
+B00602,G0258,H018,2026-04-06,Deluxe,Mobile App,1,4685.07,No Stay Record
+B00603,G0084,H011,2024-01-24,Standard,Mobile App,5,13710.84,Completed
+B00604,G0344,H003,2024-09-20,Standard,Website,1,3564.32,Completed
+B00605,G0287,H025,2025-10-18,Standard,Website,2,6226.7,Completed
+B00606,G0029,H011,2025-09-21,Standard,Travel Agent,2,5178.24,Completed
+B00607,G0146,H014,2024-05-25,Suite,Website,7,69686.03,Completed
+B00608,G0320,H007,2025-04-17,Standard,Mobile App,2,6787.44,No Stay Record
+B00609,G0342,H013,2025-05-31,Executive,Website,2,12459.36,No Stay Record
+B00610,G0167,H016,2024-03-08,Standard,Mobile App,7,17731.25,Completed
+B00611,G0233,H019,2025-07-21,Deluxe,Website,3,16299.84,Completed
+B00612,G0065,H019,2024-11-07,Standard,Website,3,9424.97,Completed
+B00613,G0350,H012,2024-05-25,Deluxe,Website,2,9560.49,No-show
+B00614,G0091,H015,2025-10-14,Standard,Walk-in,10,40181.35,No Stay Record
+B00615,G0342,H006,2025-10-30,Standard,Phone,3,10402.32,Completed
+B00616,G0242,H022,2026-05-09,Standard,Mobile App,3,11952.81,Completed
+B00617,G0230,H010,2025-06-06,Standard,Travel Agent,3,9665.78,Cancelled
+B00618,G0185,H023,2025-02-08,Standard,Website,3,8146.86,In Progress
+B00619,G0091,H007,2025-06-10,Deluxe,Phone,2,10611.05,Cancelled
+B00620,G0067,H021,2024-12-16,Standard,Travel Agent,2,6353.47,Completed
+B00621,G0085,H011,2024-11-25,Standard,Phone,2,6319.63,Completed
+B00622,G0071,H021,2025-05-27,Executive,Mobile App,1,6388.95,Completed
+B00623,G0286,H014,2024-06-26,Deluxe,Travel Agent,3,14841.2,Cancelled
+B00624,G0126,H021,2024-03-24,Deluxe,Mobile App,7,38300.46,No Stay Record
+B00625,G0020,H022,2025-03-31,Standard,Phone,2,7999.3,Completed
+B00626,G0347,H006,2025-01-31,Suite,Walk-in,14,115374.56,Completed
+B00627,G0321,H007,2025-01-14,Standard,Website,1,3205.82,No Stay Record
+B00628,G0338,H007,2026-06-01,Standard,Mobile App,2,7133.02,Completed
+B00629,G0350,H016,2024-08-27,Executive,Website,3,19368.21,Completed
+B00630,G0067,H007,2025-09-12,Standard,Phone,3,9195.73,Completed
+B00631,G0139,H019,2024-10-11,Deluxe,Website,1,5375.79,Cancelled
+B00632,G0278,H019,2026-07-20,Standard,Mobile App,4,12315.43,Cancelled
+B00633,G0263,H008,2025-09-10,Suite,Travel Agent,2,19680.93,Completed
+B00634,G0058,H023,2024-01-24,Deluxe,Mobile App,4,18829.03,No-show
+B00635,G0298,H014,2024-01-03,Deluxe,Phone,1,5623.52,Completed
+B00636,G0087,H014,2025-03-18,Standard,Travel Agent,2,6544.35,Completed
+B00637,G0087,H002,2026-02-16,Suite,Website,2,15075.23,Completed
+B00638,G0195,H011,2025-04-04,Standard,Website,1,2920.27,Completed
+B00639,G0222,H024,2024-01-26,Standard,Travel Agent,10,31618.97,Completed
+B00640,G0214,H006,2024-07-20,Standard,Website,3,8989.87,Completed
+B00641,G0031,H001,2025-03-18,Deluxe,Mobile App,2,8085.86,Completed
+B00642,G0320,H016,2025-05-16,Standard,Website,1,2753.51,Completed
+B00643,G0103,H003,2026-03-27,Suite,Mobile App,4,43098.56,No Stay Record
+B00644,G0051,H004,2025-11-28,Standard,Website,1,2739.3,Completed
+B00645,G0321,H023,2026-05-18,Standard,Website,7,19805.4,No-show
+B00646,G0344,H020,2024-11-04,Deluxe,Website,4,17468.88,Completed
+B00647,G0316,H013,2024-10-28,Standard,Mobile App,2,6250.42,Completed
+B00648,G0295,H022,2026-04-08,Deluxe,Mobile App,2,11504.27,Completed
+B00649,G0243,H020,2025-09-27,Standard,Travel Agent,4,10152.72,Completed
+B00650,G0199,H011,2025-06-13,Deluxe,Website,1,4528.96,Completed
+B00651,G0029,H007,2025-08-30,Executive,Website,3,21003.13,Completed
+B00652,G0142,H024,2025-05-07,Deluxe,Website,1,3826.27,Cancelled
+B00653,G0135,H010,2025-07-17,Deluxe,Mobile App,3,14710.93,Completed
+B00654,G0101,H018,2025-08-20,Suite,Website,2,14785.88,Completed
+B00655,G0268,H001,2025-01-12,Deluxe,Travel Agent,1,4029.26,Completed
+B00656,G0180,H002,2026-03-30,Standard,Website,1,3155.95,Completed
+B00657,G0029,H003,2026-03-15,Standard,Travel Agent,4,17447.96,No Stay Record
+B00658,G0085,H023,2025-09-06,Standard,Mobile App,10,29512.72,Completed
+B00659,G0258,H011,2025-03-04,Standard,Mobile App,4,10198.14,Completed
+B00660,G0029,H001,2024-08-12,Deluxe,Travel Agent,2,8007.59,Completed
+B00661,G0316,H024,2025-05-07,Suite,Walk-in,5,37274.17,No Stay Record
+B00662,G0180,H006,2025-10-18,Suite,Website,1,8756.82,Completed
+B00663,G0173,H004,2025-07-22,Standard,Mobile App,3,9476.69,No Stay Record
+B00664,G0221,H002,2025-01-03,Executive,Website,2,11456.84,Completed
+B00665,G0302,H024,2024-09-25,Standard,Walk-in,2,5314.38,Completed
+B00666,G0125,H009,2024-06-29,Executive,Website,4,32468.01,Completed
+B00667,G0257,H004,2026-03-17,Standard,Website,2,5557.5,Completed
+B00668,G0206,H022,2025-09-30,Standard,Mobile App,4,16081.96,Completed
+B00669,G0103,H023,2026-05-17,Standard,Website,7,21535.0,No-show
+B00670,G0320,H018,2025-06-28,Standard,Mobile App,3,9611.66,Completed
+B00671,G0290,H002,2024-09-07,Suite,Mobile App,5,36507.96,In Progress
+B00672,G0247,H011,2025-10-25,Standard,Mobile App,2,5217.04,Completed
+B00673,G0316,H019,2025-06-04,Suite,Website,1,9006.35,No Stay Record
+B00674,G0318,H020,2025-11-10,Standard,Mobile App,4,11886.2,Completed
+B00675,G0265,H012,2025-06-05,Deluxe,Mobile App,2,8345.15,Completed
+B00676,G0310,H016,2025-12-12,Deluxe,Mobile App,2,8401.99,Completed
+B00677,G0264,H019,2026-08-01,Deluxe,Website,7,35143.69,No-show
+B00678,G0258,H013,2024-08-28,Standard,Mobile App,2,5260.09,Completed
+B00679,G0233,H012,2026-05-12,Standard,Website,4,10906.13,No Stay Record
+B00680,G0276,H012,2026-06-26,Standard,Website,3,8266.39,Completed
+B00681,G0061,H015,2025-04-06,Standard,Mobile App,3,11061.34,Cancelled
+B00682,G0321,H006,2024-01-26,Standard,Website,1,3718.22,Completed
+B00683,G0320,H017,2025-08-19,Deluxe,Mobile App,4,25855.97,Completed
+B00684,G0012,H004,2024-04-10,Standard,Website,1,2657.65,Cancelled
+B00685,G0303,H009,2024-12-03,Standard,Walk-in,4,14753.96,Completed
+B00686,G0051,H020,2026-04-07,Executive,Phone,4,26038.93,Completed
+B00687,G0123,H009,2026-07-23,Standard,Website,5,20863.69,No Stay Record
+B00688,G0274,H013,2025-02-17,Suite,Travel Agent,1,7976.42,No-show
+B00689,G0061,H005,2026-02-18,Suite,Website,4,33717.39,Completed
+B00690,G0300,H017,2024-08-27,Deluxe,Mobile App,2,12607.52,Completed
+B00691,G0306,H003,2024-12-14,Standard,Website,4,16366.56,Completed
+B00692,G0183,H015,2026-02-22,Standard,Mobile App,2,7953.98,Completed
+B00693,G0002,H010,2024-05-11,Executive,Website,5,39243.55,Completed
+B00694,G0113,H008,2026-03-27,Standard,Travel Agent,2,7233.52,In Progress
+B00695,G0233,H010,2025-07-04,Standard,Website,4,14941.16,Completed
+B00696,G0350,H011,2024-06-06,Deluxe,Travel Agent,7,30678.01,Completed
+B00697,G0239,H013,2025-02-04,Standard,Mobile App,3,7955.51,No Stay Record
+B00698,G0101,H011,2024-04-21,Deluxe,Mobile App,7,27145.33,Completed
+B00699,G0239,H022,2024-04-16,Deluxe,Website,4,23354.16,Cancelled
+B00700,G0196,H007,2024-07-10,Standard,Phone,2,6332.18,Cancelled
+B00701,G0286,H017,2025-11-06,Standard,Website,3,10772.33,Completed
+B00702,G0038,H014,2026-05-30,Standard,Phone,1,3319.21,Completed
+B00703,G0280,H003,2026-01-30,Standard,Walk-in,1,4255.87,Completed
+B00704,G0197,H014,2024-11-13,Suite,Travel Agent,1,9237.39,Completed
+B00705,G0346,H019,2024-11-13,Standard,Travel Agent,2,6280.41,Completed
+B00706,G0123,H015,2024-05-26,Standard,Mobile App,5,19639.08,Completed
+B00707,G0239,H019,2026-07-21,Suite,Mobile App,3,28788.77,Cancelled
+B00708,G0339,H021,2024-10-21,Suite,Mobile App,4,38158.08,Completed
+B00709,G0036,H013,2025-07-14,Deluxe,Walk-in,1,4041.59,Cancelled
+B00710,G0339,H020,2026-07-10,Deluxe,Mobile App,7,27808.32,Completed
+B00711,G0260,H004,2025-08-05,Standard,Phone,2,6258.76,Completed
+B00712,G0025,H021,2024-10-07,Deluxe,Travel Agent,1,5360.58,Completed
+B00713,G0116,H007,2026-07-12,Executive,Mobile App,4,26346.31,Completed
+B00714,G0265,H003,2025-01-12,Suite,Mobile App,4,40902.98,Completed
+B00715,G0025,H009,2024-06-17,Standard,Website,1,4035.4,Cancelled
+B00716,G0215,H024,2025-11-22,Deluxe,Website,2,7968.25,Completed
+B00717,G0124,H001,2024-02-08,Standard,Travel Agent,1,2989.21,Completed
+B00718,G0234,H016,2025-11-26,Deluxe,Website,3,13587.78,Completed
+B00719,G0015,H005,2025-10-23,Deluxe,Website,1,5499.3,Completed
+B00720,G0320,H004,2026-01-26,Standard,Website,4,10551.67,Completed
+B00721,G0348,H025,2025-11-18,Standard,Website,2,6241.16,Completed
+B00722,G0346,H002,2026-01-01,Suite,Mobile App,2,13679.09,Completed
+B00723,G0276,H021,2026-06-28,Deluxe,Travel Agent,1,5315.74,Completed
+B00724,G0051,H002,2025-07-13,Deluxe,Website,2,7983.65,No-show
+B00725,G0278,H012,2026-01-20,Executive,Website,1,5441.92,No-show
+B00726,G0010,H011,2024-01-15,Suite,Travel Agent,1,8547.65,Cancelled
+B00727,G0009,H022,2025-03-29,Standard,Website,2,7059.43,Completed
+B00728,G0122,H011,2024-11-30,Deluxe,Website,1,4348.79,Completed
+B00729,G0179,H004,2026-07-25,Standard,Website,2,5060.99,No Stay Record
+B00730,G0283,H011,2026-04-04,Standard,Website,2,5961.15,Cancelled
+B00731,G0258,H021,2024-10-12,Deluxe,Website,5,24848.74,Completed
+B00732,G0154,H020,2026-02-24,Deluxe,Phone,4,18443.29,Completed
+B00733,G0105,H009,2026-02-10,Executive,Mobile App,14,122702.77,Completed
+B00734,G0350,H025,2025-11-25,Deluxe,Website,3,16666.91,Completed
+B00735,G0148,H022,2024-11-21,Deluxe,Website,3,17928.7,Completed
+B00736,G0156,H017,2025-01-26,Deluxe,Website,3,19656.62,Completed
+B00737,G0062,H001,2024-08-26,Deluxe,Walk-in,2,9109.62,No Stay Record
+B00738,G0289,H008,2026-04-29,Deluxe,Website,2,9655.81,Completed
+B00739,G0263,H013,2024-07-09,Standard,Website,7,20570.57,Cancelled
+B00740,G0086,H024,2026-03-21,Suite,Website,2,16451.14,Completed
+B00741,G0029,H017,2024-02-10,Suite,Mobile App,5,55469.52,Completed
+B00742,G0258,H024,2024-08-22,Standard,Website,3,9463.93,Completed
+B00743,G0243,H008,2025-11-11,Suite,Travel Agent,2,19791.72,Completed
+B00744,G0105,H011,2026-08-08,Standard,Mobile App,1,2864.15,Completed
+B00745,G0344,H002,2024-07-16,Deluxe,Website,1,3876.35,Completed
+B00746,G0058,H018,2025-08-29,Suite,Phone,2,13793.12,Completed
+B00747,G0150,H010,2025-12-21,Standard,Website,2,6948.07,Cancelled
+B00748,G0342,H010,2024-11-06,Deluxe,Phone,1,5528.95,Completed
+B00749,G0147,H003,2025-05-07,Executive,Mobile App,2,16608.51,No Stay Record
+B00750,G0240,H017,2025-03-08,Deluxe,Mobile App,1,6502.77,Completed
+B00751,G0139,H001,2025-05-08,Suite,Mobile App,1,8449.61,Completed
+B00752,G0105,H020,2026-04-17,Deluxe,Mobile App,1,4179.47,Completed
+B00753,G0350,H015,2024-11-09,Standard,Mobile App,3,11233.32,Completed
+B00754,G0142,H016,2026-01-02,Standard,Walk-in,1,3123.16,No-show
+B00755,G0321,H024,2026-01-17,Standard,Mobile App,2,5592.51,Completed
+B00756,G0090,H012,2026-01-30,Standard,Website,14,35978.1,Completed
+B00757,G0080,H004,2024-12-19,Standard,Mobile App,1,2825.41,Completed
+B00758,G0014,H025,2024-09-18,Executive,Travel Agent,3,21710.58,Cancelled
+B00759,G0242,H012,2025-12-06,Deluxe,Travel Agent,7,31867.13,Completed
+B00760,G0132,H016,2024-09-05,Standard,Walk-in,3,8980.49,In Progress
+B00761,G0316,H022,2025-12-15,Deluxe,Website,2,12226.73,Completed
+B00762,G0170,H008,2024-09-17,Deluxe,Phone,5,22378.43,Completed
+B00763,G0346,H003,2026-02-28,Deluxe,Walk-in,2,11955.67,Completed
+B00764,G0071,H003,2026-06-24,Deluxe,Website,2,12651.36,Completed
+B00765,G0319,H023,2025-08-26,Standard,Phone,3,8363.86,Completed
+B00766,G0286,H024,2024-11-11,Standard,Walk-in,4,10328.85,Completed
+B00767,G0283,H019,2026-03-17,Suite,Website,1,9621.57,Completed
+B00768,G0313,H024,2026-08-10,Standard,Website,14,43280.62,Completed
+B00769,G0280,H004,2024-01-02,Standard,Travel Agent,3,8934.49,Completed
+B00770,G0237,H006,2026-07-24,Standard,Website,1,3375.43,Completed
+B00771,G0052,H004,2025-05-29,Deluxe,Walk-in,1,3841.93,Completed
+B00772,G0014,H025,2024-07-06,Standard,Phone,5,16688.22,Completed
+B00773,G0335,H020,2026-07-23,Standard,Mobile App,1,2579.99,Cancelled
+B00774,G0233,H009,2024-05-07,Standard,Website,2,7778.21,Completed
+B00775,G0289,H004,2026-05-02,Standard,Website,10,29857.26,Completed
+B00776,G0174,H004,2025-08-31,Standard,Travel Agent,2,5768.1,No Stay Record
+B00777,G0044,H016,2026-07-03,Deluxe,Website,2,8338.65,Cancelled
+B00778,G0049,H011,2026-06-30,Executive,Walk-in,7,44783.32,Completed
+B00779,G0259,H020,2025-01-22,Standard,Mobile App,2,5180.25,Completed
+B00780,G0149,H023,2025-04-12,Standard,Walk-in,7,17765.83,Completed
+B00781,G0074,H017,2024-05-05,Standard,Travel Agent,5,18889.73,No-show
+B00782,G0180,H022,2026-05-30,Deluxe,Mobile App,2,10818.34,Completed
+B00783,G0025,H011,2025-10-15,Standard,Mobile App,1,3085.29,Completed
+B00784,G0215,H022,2024-11-29,Standard,Mobile App,2,8020.78,Completed
+B00785,G0103,H012,2026-02-15,Standard,Phone,7,22475.67,Completed
+B00786,G0290,H023,2026-05-27,Executive,Travel Agent,2,11385.23,Completed
+B00787,G0117,H017,2024-05-26,Suite,Travel Agent,4,37043.81,Completed
+B00788,G0159,H003,2025-05-24,Standard,Travel Agent,3,12779.99,Completed
+B00789,G0005,H015,2025-10-04,Executive,Mobile App,3,23521.34,Completed
+B00790,G0028,H025,2024-06-23,Executive,Travel Agent,1,8130.25,No-show
+B00791,G0136,H006,2024-01-30,Executive,Website,2,13736.47,Completed
+B00792,G0173,H009,2026-01-06,Deluxe,Phone,4,24364.4,Completed
+B00793,G0226,H018,2026-07-07,Deluxe,Mobile App,4,16517.76,Completed
+B00794,G0115,H019,2025-07-12,Suite,Mobile App,3,26397.41,Completed
+B00795,G0263,H024,2026-02-08,Deluxe,Mobile App,3,13109.98,Completed
+B00796,G0316,H014,2026-05-26,Suite,Website,1,8158.99,Completed
+B00797,G0286,H011,2024-04-01,Deluxe,Phone,4,15607.65,Completed
+B00798,G0014,H005,2025-01-11,Suite,Phone,3,23906.14,No Stay Record
+B00799,G0173,H019,2024-03-04,Deluxe,Walk-in,10,48564.38,In Progress
+B00800,G0037,H022,2025-12-13,Executive,Website,3,25647.55,Completed
+B00801,G0095,H013,2024-04-19,Standard,Walk-in,2,6182.61,Cancelled
+B00802,G0350,H008,2024-10-30,Deluxe,Mobile App,3,13923.4,Completed
+B00803,G0056,H023,2025-11-12,Standard,Website,3,9006.06,No-show
+B00804,G0180,H023,2025-06-11,Deluxe,Mobile App,1,4086.07,No Stay Record
+B00805,G0233,H002,2025-01-20,Executive,Website,5,28579.6,Cancelled
+B00806,G0265,H008,2026-01-20,Deluxe,Website,5,23411.03,Completed
+B00807,G0202,H024,2025-05-14,Standard,Phone,3,9341.89,No-show
+B00808,G0004,H018,2025-09-21,Standard,Mobile App,3,8291.45,Completed
+B00809,G0122,H013,2025-02-04,Standard,Travel Agent,2,6332.29,Completed
+B00810,G0188,H018,2025-12-18,Standard,Website,4,11705.07,No-show
+B00811,G0029,H002,2026-04-04,Suite,Travel Agent,2,14113.85,Completed
+B00812,G0127,H015,2024-05-20,Deluxe,Website,1,5452.3,Completed
+B00813,G0014,H007,2026-02-05,Deluxe,Website,4,20694.68,Cancelled
+B00814,G0029,H005,2025-11-25,Standard,Phone,4,12450.21,Completed
+B00815,G0139,H004,2024-02-27,Standard,Mobile App,7,18215.0,Completed
+B00816,G0053,H021,2025-06-11,Standard,Mobile App,1,3570.43,Completed
+B00817,G0207,H002,2024-09-07,Standard,Mobile App,2,5874.62,Completed
+B00818,G0260,H021,2024-06-25,Deluxe,Travel Agent,14,74080.18,Completed
+B00819,G0292,H025,2026-01-24,Deluxe,Walk-in,2,10487.72,Completed
+B00820,G0074,H012,2025-03-31,Standard,Website,1,2968.99,Completed
+B00821,G0065,H017,2026-07-19,Standard,Mobile App,14,54371.55,Cancelled
+B00822,G0037,H024,2026-05-31,Standard,Mobile App,2,6439.94,No Stay Record
+B00823,G0239,H014,2025-12-20,Standard,Website,2,7126.34,Completed
+B00824,G0265,H018,2026-06-01,Standard,Walk-in,1,2909.24,Cancelled
+B00825,G0014,H017,2025-07-03,Deluxe,Mobile App,3,18480.1,Completed
+B00826,G0339,H021,2026-03-20,Standard,Travel Agent,10,37150.19,Completed
+B00827,G0016,H020,2024-07-04,Deluxe,Website,2,8220.02,Completed
+B00828,G0197,H005,2024-02-10,Deluxe,Travel Agent,1,4778.53,Completed
+B00829,G0265,H002,2026-02-10,Standard,Website,2,6392.79,Completed
+B00830,G0319,H014,2025-07-15,Executive,Travel Agent,2,12907.43,Completed
+B00831,G0265,H010,2025-06-15,Deluxe,Mobile App,3,15964.89,Completed
+B00832,G0293,H012,2025-06-19,Deluxe,Mobile App,4,17902.99,Completed
+B00833,G0123,H008,2024-02-15,Standard,Website,5,15756.83,Completed
+B00834,G0298,H020,2024-05-17,Deluxe,Mobile App,2,9091.12,Completed
+B00835,G0029,H003,2025-03-08,Deluxe,Website,3,16122.06,In Progress
+B00836,G0321,H003,2025-04-12,Executive,Travel Agent,7,53453.52,Completed
+B00837,G0199,H003,2024-07-27,Deluxe,Website,3,18188.03,Completed
+B00838,G0300,H012,2026-01-01,Deluxe,Mobile App,3,11856.74,Cancelled
+B00839,G0156,H005,2026-04-21,Standard,Travel Agent,2,7539.76,Completed
+B00840,G0241,H003,2024-09-10,Standard,Mobile App,4,15257.82,Cancelled
+B00841,G0189,H021,2026-01-21,Standard,Walk-in,4,12377.87,Completed
+B00842,G0270,H009,2025-04-19,Standard,Mobile App,10,37876.58,In Progress
+B00843,G0029,H004,2024-04-17,Standard,Travel Agent,2,6189.88,Completed
+B00844,G0022,H004,2026-07-11,Deluxe,Travel Agent,5,21795.6,Completed
+B00845,G0098,H004,2025-09-14,Suite,Website,7,52363.02,Completed
+B00846,G0061,H024,2024-12-19,Deluxe,Travel Agent,3,14118.37,Completed
+B00847,G0320,H016,2025-10-14,Deluxe,Website,4,18115.54,Completed
+B00848,G0085,H005,2025-11-04,Standard,Mobile App,2,7464.47,Completed
+B00849,G0349,H023,2026-06-17,Suite,Travel Agent,2,15216.7,Completed
+B00850,G0123,H012,2025-03-25,Suite,Mobile App,2,15104.12,No-show
+B00851,G0069,H008,2026-01-05,Standard,Walk-in,7,23165.67,Completed
+B00852,G0287,H003,2025-11-17,Deluxe,Website,2,10549.02,Completed
+B00853,G0247,H002,2026-05-31,Standard,Website,7,21600.9,Completed
+B00854,G0180,H014,2024-09-14,Deluxe,Phone,1,5077.18,Completed
+B00855,G0200,H022,2025-12-02,Suite,Travel Agent,2,21503.06,Completed
+B00856,G0265,H024,2026-07-21,Standard,Mobile App,3,8284.63,Completed
+B00857,G0089,H022,2026-07-14,Executive,Walk-in,5,42106.74,Completed
+B00858,G0350,H002,2025-09-15,Deluxe,Phone,4,18824.11,Completed
+B00859,G0348,H008,2025-06-20,Standard,Mobile App,1,3265.42,Completed
+B00860,G0242,H014,2024-02-22,Deluxe,Website,10,48791.31,Completed
+B00861,G0074,H008,2025-11-26,Suite,Walk-in,5,43033.84,Completed
+B00862,G0258,H010,2025-05-09,Standard,Website,3,9896.19,Completed
+B00863,G0028,H010,2026-08-03,Executive,Phone,3,23860.05,Completed
+B00864,G0013,H020,2025-04-19,Suite,Website,1,7613.16,Completed
+B00865,G0101,H012,2024-11-01,Standard,Website,4,11205.79,Completed
+B00866,G0164,H004,2024-01-10,Standard,Website,3,9446.87,Completed
+B00867,G0319,H004,2025-11-15,Executive,Website,4,23100.81,Completed
+B00868,G0269,H013,2025-04-26,Standard,Mobile App,7,20268.49,Completed
+B00869,G0273,H004,2024-10-02,Executive,Travel Agent,2,11219.62,Completed
+B00870,G0148,H014,2026-02-04,Standard,Walk-in,4,12260.04,Completed
+B00871,G0124,H002,2024-10-18,Standard,Mobile App,2,5084.25,Completed
+B00872,G0134,H007,2025-11-13,Executive,Phone,14,92151.67,Completed
+B00873,G0350,H018,2025-05-15,Deluxe,Travel Agent,1,4568.64,Completed
+B00874,G0014,H013,2026-03-10,Deluxe,Phone,5,20941.45,Completed
+B00875,G0318,H004,2024-04-22,Suite,Website,2,13551.18,Completed
+B00876,G0213,H008,2025-12-26,Standard,Walk-in,2,6933.59,No-show
+B00877,G0152,H014,2024-01-09,Deluxe,Website,1,4991.87,Completed
+B00878,G0268,H005,2025-09-24,Deluxe,Website,2,9205.82,Completed
+B00879,G0178,H023,2024-09-26,Standard,Walk-in,1,3014.52,Completed
+B00880,G0320,H004,2026-05-10,Deluxe,Mobile App,1,4822.18,No-show
+B00881,G0324,H021,2025-09-28,Deluxe,Website,1,4507.94,Completed
+B00882,G0147,H005,2024-07-15,Standard,Mobile App,1,3015.69,Completed
+B00883,G0107,H017,2025-02-21,Standard,Mobile App,2,7494.48,Completed
+B00884,G0221,H002,2025-05-05,Deluxe,Mobile App,2,8125.42,Completed
+B00885,G0328,H012,2024-10-14,Deluxe,Website,7,27795.87,No-show
+B00886,G0079,H002,2024-01-01,Deluxe,Website,2,8148.33,No Stay Record
+B00887,G0235,H004,2026-03-19,Standard,Website,3,8261.99,Completed
+B00888,G0239,H004,2024-04-24,Deluxe,Travel Agent,4,15667.29,Completed
+B00889,G0270,H024,2025-09-04,Suite,Travel Agent,3,23651.52,Completed
+B00890,G0052,H021,2024-08-31,Standard,Mobile App,1,3061.46,Completed
+B00891,G0265,H024,2025-10-06,Deluxe,Website,10,47082.43,No Stay Record
+B00892,G0328,H007,2026-04-17,Standard,Mobile App,1,3751.54,Completed
+B00893,G0068,H011,2025-09-25,Standard,Mobile App,4,11573.96,No Stay Record
+B00894,G0094,H002,2024-06-06,Standard,Mobile App,4,12576.44,Completed
+B00895,G0348,H018,2026-02-16,Executive,Walk-in,2,12951.98,No-show
+B00896,G0068,H014,2026-07-21,Standard,Mobile App,7,23728.57,Completed
+B00897,G0316,H006,2024-01-23,Deluxe,Travel Agent,1,4516.71,Completed
+B00898,G0180,H002,2026-04-06,Suite,Travel Agent,4,29981.2,Completed
+B00899,G0098,H018,2025-12-02,Suite,Phone,1,8157.61,Completed
+B00900,G0319,H018,2025-11-01,Suite,Mobile App,2,14190.25,Completed
+B00901,G0154,H019,2024-06-12,Standard,Travel Agent,5,18133.37,Completed
+B00902,G0187,H017,2025-10-23,Deluxe,Mobile App,2,10910.88,No-show
+B00903,G0131,H009,2025-12-26,Deluxe,Website,1,5480.97,No Stay Record
+B00904,G0222,H021,2024-02-10,Standard,Walk-in,7,22378.85,No-show
+B00905,G0062,H002,2026-03-20,Deluxe,Website,5,21706.62,Completed
+B00906,G0136,H021,2024-01-02,Standard,Mobile App,2,6084.72,Completed
+B00907,G0347,H018,2025-12-23,Standard,Website,7,19084.99,No-show
+B00908,G0101,H021,2024-02-28,Suite,Walk-in,1,10100.57,Completed
+B00909,G0245,H009,2024-06-29,Executive,Mobile App,10,89314.99,Completed
+B00910,G0122,H019,2026-03-10,Standard,Travel Agent,2,7027.32,Completed
+B00911,G0283,H021,2026-03-07,Deluxe,Website,2,9724.32,Completed
+B00912,G0051,H019,2024-11-09,Deluxe,Walk-in,2,10026.13,Completed
+B00913,G0347,H024,2026-01-17,Standard,Website,3,8601.52,Completed
+B00914,G0157,H006,2025-04-15,Suite,Website,3,30156.52,Completed
+B00915,G0093,H021,2026-05-14,Standard,Website,5,18244.27,Completed
+B00916,G0028,H020,2025-12-04,Standard,Website,2,5677.03,No Stay Record
+B00917,G0066,H013,2026-05-11,Standard,Mobile App,4,12342.38,Cancelled
+B00918,G0188,H004,2025-09-09,Standard,Website,5,15272.06,Completed
+B00919,G0123,H002,2025-10-21,Standard,Travel Agent,2,6354.04,Completed
+B00920,G0305,H001,2025-09-06,Suite,Website,4,31067.78,Completed
+B00921,G0149,H011,2026-04-17,Suite,Website,1,8174.38,No Stay Record
+B00922,G0099,H015,2026-07-02,Suite,Website,3,29405.14,Completed
+B00923,G0233,H023,2025-07-10,Standard,Mobile App,1,2551.17,Completed
+B00924,G0265,H010,2025-07-11,Standard,Walk-in,2,5949.2,Completed
+B00925,G0065,H001,2024-08-17,Standard,Mobile App,2,5441.58,Completed
+B00926,G0065,H022,2026-08-01,Standard,Walk-in,5,17671.07,Completed
+B00927,G0014,H004,2024-06-22,Standard,Phone,2,5146.81,Cancelled
+B00928,G0271,H004,2024-12-07,Standard,Phone,1,2550.34,No-show
+B00929,G0251,H006,2025-07-16,Standard,Website,1,3324.85,Completed
+B00930,G0171,H022,2026-07-03,Deluxe,Mobile App,2,12781.75,Completed
+B00931,G0313,H016,2024-10-04,Deluxe,Phone,5,22634.36,No-show
+B00932,G0294,H001,2025-10-12,Suite,Phone,4,28099.42,Completed
+B00933,G0218,H013,2024-05-31,Standard,Travel Agent,10,30902.55,No Stay Record
+B00934,G0319,H019,2025-06-15,Standard,Travel Agent,1,3240.44,Completed
+B00935,G0078,H006,2024-05-10,Suite,Mobile App,3,27089.55,Completed
+B00936,G0040,H020,2025-02-27,Suite,Website,5,39880.82,In Progress
+B00937,G0104,H013,2024-09-08,Standard,Mobile App,3,8678.2,Cancelled
+B00938,G0019,H013,2026-01-01,Standard,Travel Agent,3,9190.84,Completed
+B00939,G0190,H024,2026-08-12,Standard,Website,2,5324.59,Completed
+B00940,G0339,H001,2026-05-21,Standard,Mobile App,1,2597.11,Completed
+B00941,G0014,H012,2026-07-22,Standard,Walk-in,4,10470.18,Completed
+B00942,G0046,H005,2025-04-16,Suite,Mobile App,7,62276.43,Completed
+B00943,G0156,H008,2024-08-03,Standard,Website,10,35550.73,Completed
+B00944,G0339,H024,2025-01-21,Standard,Phone,2,6021.96,Completed
+B00945,G0120,H019,2025-11-09,Standard,Walk-in,5,14992.67,Cancelled
+B00946,G0183,H005,2026-04-03,Standard,Website,3,10937.18,Completed
+B00947,G0014,H025,2024-06-02,Standard,Travel Agent,4,14202.46,No Stay Record
+B00948,G0057,H016,2024-11-02,Standard,Website,4,12026.69,Completed
+B00949,G0350,H004,2024-10-20,Standard,Walk-in,1,3045.79,Completed
+B00950,G0346,H006,2025-05-30,Standard,Walk-in,4,14788.63,Completed
+B00951,G0002,H023,2025-07-21,Suite,Walk-in,3,24240.11,Completed
+B00952,G0344,H006,2025-03-09,Standard,Website,2,7518.37,Completed
+B00953,G0241,H007,2026-01-30,Standard,Website,2,7305.98,Completed
+B00954,G0319,H020,2026-01-30,Suite,Walk-in,2,14674.46,Completed
+B00955,G0158,H013,2025-10-19,Suite,Website,5,39812.32,Completed
+B00956,G0188,H009,2024-07-18,Standard,Website,3,12699.52,In Progress
+B00957,G0179,H008,2026-06-04,Standard,Mobile App,1,3466.81,No-show
+B00958,G0251,H010,2026-05-22,Standard,Website,7,22204.82,Completed
+B00959,G0053,H019,2024-03-28,Deluxe,Mobile App,4,18067.99,Completed
+B00960,G0013,H003,2024-11-18,Executive,Website,2,15840.2,No-show
+B00961,G0117,H017,2025-02-11,Standard,Travel Agent,4,17417.22,Completed
+B00962,G0265,H022,2025-12-20,Standard,Mobile App,4,14093.42,Completed
+B00963,G0075,H025,2026-04-06,Standard,Mobile App,2,6915.86,Completed
+B00964,G0254,H010,2025-09-17,Standard,Travel Agent,1,3490.64,Completed
+B00965,G0348,H008,2026-01-05,Suite,Walk-in,3,28998.08,Completed
+B00966,G0032,H017,2025-08-24,Deluxe,Travel Agent,3,19407.49,Cancelled
+B00967,G0254,H015,2026-02-19,Suite,Website,2,22725.36,Completed
+B00968,G0154,H002,2025-03-17,Suite,Travel Agent,2,14283.08,Completed
+B00969,G0319,H020,2026-02-25,Standard,Website,3,8604.8,Completed
+B00970,G0067,H001,2026-04-04,Standard,Walk-in,3,9594.79,Completed
+B00971,G0262,H003,2026-03-11,Deluxe,Mobile App,1,5562.93,Completed
+B00972,G0310,H009,2024-03-10,Deluxe,Mobile App,1,6155.62,Completed
+B00973,G0342,H009,2025-04-16,Executive,Phone,4,32983.09,Completed
+B00974,G0258,H005,2026-08-04,Executive,Phone,3,21046.04,Completed
+B00975,G0180,H013,2025-06-24,Standard,Mobile App,4,11314.32,Completed
+B00976,G0233,H020,2025-06-08,Executive,Mobile App,4,24635.65,Completed
+B00977,G0319,H022,2025-08-31,Standard,Phone,1,4179.84,No-show
+B00978,G0210,H018,2025-12-17,Standard,Walk-in,2,5261.49,Completed
+B00979,G0013,H003,2025-02-12,Standard,Walk-in,3,11278.17,No Stay Record
+B00980,G0339,H021,2025-04-24,Deluxe,Walk-in,1,4683.76,Completed
+B00981,G0260,H013,2024-04-20,Suite,Website,2,14689.82,Completed
+B00982,G0256,H007,2026-07-30,Deluxe,Mobile App,2,9015.66,Completed
+B00983,G0082,H016,2024-06-08,Standard,Website,3,9634.4,Completed
+B00984,G0248,H013,2026-03-03,Standard,Walk-in,4,12819.97,Completed
+B00985,G0137,H002,2024-08-06,Standard,Website,4,11264.18,Completed
+B00986,G0242,H021,2024-09-15,Standard,Website,2,6082.18,Completed
+B00987,G0037,H015,2026-06-09,Suite,Mobile App,3,29524.77,Completed
+B00988,G0247,H003,2025-09-06,Suite,Mobile App,10,99371.08,Completed
+B00989,G0350,H012,2024-07-22,Executive,Mobile App,3,19727.36,Completed
+B00990,G0015,H014,2026-07-15,Standard,Travel Agent,2,5963.61,Completed
+B00991,G0350,H020,2026-03-12,Standard,Travel Agent,3,7863.7,Completed
+B00992,G0142,H024,2025-11-11,Deluxe,Travel Agent,2,7876.06,Completed
+B00993,G0319,H005,2025-12-09,Deluxe,Website,4,21181.67,Completed
+B00994,G0286,H017,2024-09-26,Deluxe,Phone,7,44554.84,Completed
+B00995,G0206,H015,2026-06-25,Deluxe,Mobile App,1,6205.67,Cancelled
+B00996,G0271,H014,2024-07-11,Deluxe,Travel Agent,3,14184.58,Completed
+B00997,G0320,H007,2025-07-07,Executive,Mobile App,1,7812.39,Completed
+B00998,G0141,H010,2024-01-17,Suite,Mobile App,5,47561.2,Completed
+B00999,G0122,H015,2025-10-26,Standard,Mobile App,5,19163.04,Completed
+B01000,G0251,H011,2026-05-26,Standard,Website,2,5287.65,Completed
+B01001,G0295,H006,2025-09-23,Deluxe,Mobile App,5,26567.57,No Stay Record
+B01002,G0280,H021,2025-03-23,Standard,Mobile App,7,25770.36,Completed
+B01003,G0290,H004,2024-03-30,Standard,Website,7,18148.01,Completed
+B01004,G0151,H025,2026-02-06,Deluxe,Mobile App,3,15252.19,Completed
+B01005,G0300,H002,2026-04-05,Deluxe,Walk-in,1,4595.72,Completed
+B01006,G0045,H013,2025-07-18,Standard,Walk-in,10,27654.3,Completed
+B01007,G0199,H015,2026-03-23,Standard,Walk-in,4,16531.11,Completed
+B01008,G0002,H012,2024-01-08,Suite,Mobile App,2,15970.06,Completed
+B01009,G0122,H014,2024-11-10,Deluxe,Website,7,31506.19,Completed
+B01010,G0132,H005,2024-01-27,Suite,Walk-in,3,28815.02,Completed
+B01011,G0139,H011,2024-11-21,Standard,Mobile App,2,5818.04,No Stay Record
+B01012,G0263,H007,2025-03-11,Deluxe,Mobile App,1,5615.07,Completed
+B01013,G0136,H005,2025-03-15,Executive,Mobile App,4,28342.08,Completed
+B01014,G0155,H017,2025-12-13,Standard,Website,4,14189.87,Completed
+B01015,G0094,H021,2024-05-01,Deluxe,Mobile App,4,22384.59,Completed
+B01016,G0135,H011,2025-08-18,Standard,Website,2,5920.45,Completed
+B01017,G0089,H005,2026-06-06,Standard,Travel Agent,7,21270.66,Completed
+B01018,G0028,H001,2025-01-26,Deluxe,Website,2,8886.15,Completed
+B01019,G0227,H006,2025-01-01,Standard,Walk-in,2,6831.71,Completed
+B01020,G0252,H024,2024-09-08,Suite,Travel Agent,4,31944.43,Completed
+B01021,G0233,H003,2024-10-08,Executive,Mobile App,3,25577.65,Completed
+B01022,G0164,H004,2024-04-15,Deluxe,Mobile App,1,4076.59,No-show
+B01023,G0136,H006,2026-07-05,Standard,Mobile App,2,7332.1,Completed
+B01024,G0316,H004,2025-02-04,Deluxe,Website,1,4787.18,No Stay Record
+B01025,G0188,H007,2024-03-19,Deluxe,Mobile App,2,11171.57,No-show
+B01026,G0173,H006,2026-04-07,Standard,Website,1,3442.18,Completed
+B01027,G0011,H002,2025-09-13,Standard,Website,2,6432.88,Completed
+B01028,G0123,H018,2025-09-06,Standard,Mobile App,2,5210.23,Completed
+B01029,G0136,H001,2025-09-12,Deluxe,Mobile App,4,16028.49,Cancelled
+B01030,G0139,H004,2025-01-08,Suite,Website,1,6906.46,Completed
+B01031,G0214,H005,2025-12-09,Standard,Mobile App,10,32615.05,Completed
+B01032,G0192,H021,2025-07-18,Standard,Travel Agent,3,10191.16,No-show
+B01033,G0230,H007,2025-02-13,Standard,Website,5,17830.85,No-show
+B01034,G0280,H004,2025-02-06,Deluxe,Travel Agent,2,9227.61,Completed
+B01035,G0296,H016,2026-07-19,Standard,Mobile App,3,8130.52,Completed
+B01036,G0265,H020,2024-11-22,Standard,Mobile App,1,2767.04,In Progress
+B01037,G0344,H021,2026-07-08,Suite,Mobile App,5,50423.95,Completed
+B01038,G0009,H019,2025-09-06,Standard,Mobile App,5,18793.06,Completed
+B01039,G0073,H012,2025-06-27,Standard,Website,5,14102.85,Completed
+B01040,G0002,H012,2024-07-09,Standard,Website,2,5243.06,Completed
+B01041,G0241,H004,2024-11-17,Standard,Travel Agent,4,10678.56,No-show
+B01042,G0322,H011,2025-08-04,Suite,Mobile App,2,15756.76,Completed
+B01043,G0095,H007,2025-06-23,Standard,Website,3,11109.77,No Stay Record
+B01044,G0337,H022,2026-05-30,Standard,Walk-in,2,8294.21,No-show
+B01045,G0022,H011,2026-04-14,Standard,Website,3,7658.26,Completed
+B01046,G0339,H014,2024-10-08,Standard,Mobile App,3,10385.72,Completed
+B01047,G0127,H019,2024-08-30,Standard,Website,4,13796.71,Completed
+B01048,G0035,H015,2025-02-11,Standard,Walk-in,2,8560.06,Completed
+B01049,G0177,H017,2026-07-29,Standard,Mobile App,1,3517.75,Completed
+B01050,G0101,H014,2026-04-01,Deluxe,Website,4,19825.71,No Stay Record
+B01051,G0111,H025,2025-07-23,Standard,Mobile App,2,7097.75,Completed
+B01052,G0117,H016,2025-04-10,Suite,Phone,1,7451.07,Cancelled
+B01053,G0293,H004,2025-09-24,Standard,Website,1,2593.59,Completed
+B01054,G0196,H023,2024-11-26,Deluxe,Website,1,4540.31,No Stay Record
+B01055,G0117,H012,2026-04-11,Suite,Mobile App,1,8040.45,Completed
+B01056,G0231,H009,2024-02-23,Suite,Website,1,9955.94,Completed
+B01057,G0265,H011,2024-09-27,Deluxe,Travel Agent,2,9027.2,Completed
+B01058,G0105,H019,2026-01-24,Deluxe,Website,5,26967.05,Completed
+B01059,G0145,H014,2026-06-28,Deluxe,Travel Agent,3,14275.23,Completed
+B01060,G0046,H022,2025-05-04,Deluxe,Website,4,23320.42,No-show
+B01061,G0068,H009,2024-04-04,Suite,Travel Agent,2,22621.26,Completed
+B01062,G0258,H022,2024-09-05,Deluxe,Walk-in,4,20992.42,No-show
+B01063,G0069,H002,2025-05-21,Standard,Travel Agent,2,5579.08,Completed
+B01064,G0189,H004,2026-07-02,Standard,Walk-in,4,11519.0,Completed
+B01065,G0265,H025,2024-11-16,Executive,Travel Agent,3,23617.86,Completed
+B01066,G0038,H005,2024-04-18,Standard,Mobile App,10,36904.51,In Progress
+B01067,G0206,H007,2026-02-21,Suite,Website,2,16656.57,No Stay Record
+B01068,G0101,H019,2024-11-10,Deluxe,Website,5,26917.44,Completed
+B01069,G0346,H001,2024-09-03,Suite,Website,1,7991.04,Completed
+B01070,G0176,H012,2026-03-23,Standard,Phone,1,2822.03,Completed
+B01071,G0294,H013,2025-11-19,Deluxe,Mobile App,1,4066.22,Completed
+B01072,G0199,H002,2024-04-10,Deluxe,Travel Agent,2,8177.41,Completed
+B01073,G0015,H006,2025-09-17,Deluxe,Mobile App,3,14992.76,Completed
+B01074,G0239,H002,2025-11-28,Deluxe,Phone,1,3835.79,Completed
+B01075,G0344,H019,2024-02-06,Standard,Website,1,3160.66,Completed
+B01076,G0226,H023,2026-02-02,Deluxe,Mobile App,1,4550.62,Completed
+B01077,G0301,H023,2026-06-19,Standard,Website,4,11053.37,Completed
+B01078,G0321,H023,2024-10-21,Deluxe,Travel Agent,1,4308.4,Cancelled
+B01079,G0089,H020,2026-07-04,Deluxe,Website,7,28213.85,Completed
+B01080,G0079,H022,2024-11-18,Standard,Website,7,24935.58,Completed
+B01081,G0232,H022,2024-01-14,Deluxe,Website,1,5517.55,Completed
+B01082,G0144,H006,2024-03-19,Deluxe,Walk-in,3,16984.99,Completed
+B01083,G0312,H001,2026-02-28,Deluxe,Website,1,4639.87,Completed
+B01084,G0323,H022,2025-08-13,Executive,Walk-in,3,23055.9,Completed
+B01085,G0127,H025,2024-05-30,Standard,Website,4,13389.84,Completed
+B01086,G0093,H012,2026-07-24,Executive,Website,3,17839.3,Completed
+B01087,G0286,H012,2024-01-14,Standard,Website,3,8954.27,No Stay Record
+B01088,G0105,H004,2026-07-20,Standard,Mobile App,3,7870.59,Completed
+B01089,G0302,H008,2025-02-24,Deluxe,Website,3,14289.52,Completed
+B01090,G0147,H023,2026-01-28,Executive,Mobile App,4,22763.05,Completed
+B01091,G0251,H021,2025-11-09,Standard,Website,3,10271.1,Completed
+B01092,G0032,H017,2026-06-16,Standard,Walk-in,2,7485.0,Completed
+B01093,G0236,H014,2026-01-27,Executive,Website,1,7397.74,Completed
+B01094,G0156,H011,2025-12-19,Suite,Website,4,31249.97,Completed
+B01095,G0218,H012,2026-03-22,Standard,Phone,3,8999.61,No Stay Record
+B01096,G0066,H022,2025-11-09,Standard,Phone,3,12178.9,No-show
+B01097,G0271,H016,2024-11-06,Standard,Travel Agent,1,2548.67,Completed
+B01098,G0316,H019,2024-10-16,Standard,Mobile App,1,3264.56,In Progress
+B01099,G0082,H001,2026-05-04,Standard,Website,5,15348.42,Completed
+B01100,G0032,H022,2026-08-09,Executive,Mobile App,10,87989.22,Completed
+B01101,G0010,H024,2024-05-26,Standard,Mobile App,1,2673.2,Completed
+B01102,G0241,H012,2025-04-29,Standard,Travel Agent,2,5598.76,No-show
+B01103,G0229,H009,2025-06-03,Executive,Mobile App,1,8233.07,Cancelled
+B01104,G0199,H011,2026-06-15,Suite,Website,4,28875.15,Completed
+B01105,G0091,H018,2025-05-25,Standard,Website,2,6337.97,Completed
+B01106,G0136,H018,2025-04-17,Standard,Travel Agent,5,12936.15,Completed
+B01107,G0223,H015,2025-06-23,Deluxe,Mobile App,4,22605.58,Completed
+B01108,G0180,H014,2025-09-01,Deluxe,Phone,2,11182.12,Completed
+B01109,G0350,H025,2024-01-28,Standard,Travel Agent,3,9670.12,Completed
+B01110,G0053,H019,2024-09-05,Deluxe,Website,3,15483.44,Completed
+B01111,G0263,H002,2024-12-01,Suite,Mobile App,2,13522.32,No-show
+B01112,G0141,H025,2026-04-06,Suite,Mobile App,1,8086.01,Completed
+B01113,G0148,H021,2026-04-29,Standard,Mobile App,5,17203.28,Completed
+B01114,G0265,H011,2025-12-08,Suite,Website,3,23123.37,Completed
+B01115,G0262,H002,2026-01-04,Deluxe,Mobile App,3,14386.93,Completed
+B01116,G0350,H008,2024-05-19,Suite,Mobile App,1,9354.98,No Stay Record
+B01117,G0050,H001,2026-01-06,Suite,Mobile App,1,6875.89,Completed
+B01118,G0036,H020,2025-02-16,Suite,Mobile App,2,13888.53,Completed
+B01119,G0268,H017,2024-01-26,Standard,Website,1,3812.34,Completed
+B01120,G0213,H008,2024-08-01,Suite,Mobile App,5,47362.11,Completed
+B01121,G0105,H014,2026-01-17,Standard,Website,1,3588.64,Completed
+B01122,G0029,H006,2024-09-03,Deluxe,Travel Agent,1,5055.7,No-show
+B01123,G0029,H022,2024-10-23,Standard,Mobile App,2,7378.35,Completed
+B01124,G0321,H023,2025-01-30,Suite,Mobile App,5,35139.06,Completed
+B01125,G0072,H015,2024-10-17,Standard,Mobile App,3,10378.94,Completed
+B01126,G0122,H022,2025-10-28,Deluxe,Website,7,45609.71,Completed
+B01127,G0088,H024,2025-04-24,Deluxe,Website,1,4305.67,Completed
+B01128,G0128,H017,2026-08-06,Standard,Walk-in,3,11746.86,Completed
+B01129,G0025,H021,2024-06-27,Standard,Travel Agent,3,10059.4,Completed
+B01130,G0188,H005,2026-05-29,Standard,Travel Agent,2,6597.97,Completed
+B01131,G0025,H021,2026-07-27,Deluxe,Phone,3,14051.65,Completed
+B01132,G0292,H017,2026-07-02,Suite,Mobile App,1,10006.4,Completed
+B01133,G0092,H012,2025-08-17,Deluxe,Walk-in,1,3811.0,Completed
+B01134,G0196,H006,2026-01-20,Standard,Travel Agent,3,10604.16,Completed
+B01135,G0321,H025,2024-11-27,Standard,Travel Agent,7,25415.39,Completed
+B01136,G0242,H006,2024-04-17,Deluxe,Mobile App,10,56032.24,Completed
+B01137,G0192,H020,2024-03-04,Standard,Website,4,11316.28,Completed
+B01138,G0122,H020,2025-01-18,Deluxe,Website,1,3893.04,In Progress
+B01139,G0122,H013,2025-04-05,Standard,Mobile App,3,7971.01,No-show
+B01140,G0253,H015,2025-05-17,Deluxe,Website,4,23042.57,No-show
+B01141,G0350,H007,2025-06-25,Standard,Website,10,30530.66,No-show
+B01142,G0249,H005,2024-02-04,Suite,Mobile App,2,18348.62,Cancelled
+B01143,G0201,H011,2024-03-14,Standard,Travel Agent,7,20786.94,In Progress
+B01144,G0270,H007,2026-01-21,Suite,Mobile App,3,26232.1,Completed
+B01145,G0165,H003,2026-01-25,Standard,Mobile App,5,19845.17,Completed
+B01146,G0021,H017,2024-05-10,Standard,Website,2,7999.64,Completed
+B01147,G0204,H001,2024-12-04,Standard,Phone,7,18871.77,Completed
+B01148,G0345,H012,2025-12-21,Standard,Walk-in,10,25723.44,Completed
+B01149,G0067,H008,2025-08-12,Suite,Phone,3,26544.82,Completed
+B01150,G0260,H018,2024-02-28,Deluxe,Website,3,14229.78,Completed
+B01151,G0075,H021,2024-09-26,Standard,Website,2,6499.86,Cancelled
+B01152,G0194,H005,2024-10-19,Standard,Walk-in,2,7198.33,Completed
+B01153,G0032,H008,2025-05-15,Deluxe,Walk-in,3,15648.58,Completed
+B01154,G0155,H002,2026-07-30,Standard,Website,2,6075.01,Completed
+B01155,G0278,H018,2025-10-26,Deluxe,Website,4,15557.06,Completed
+B01156,G0124,H017,2025-05-23,Standard,Mobile App,3,12513.68,Completed
+B01157,G0251,H008,2026-07-22,Standard,Website,4,14575.14,Completed
+B01158,G0289,H020,2025-09-13,Suite,Travel Agent,4,31143.72,Completed
+B01159,G0338,H013,2026-03-15,Suite,Travel Agent,2,15100.63,Completed
+B01160,G0092,H004,2024-05-21,Standard,Walk-in,14,38883.54,Completed
+B01161,G0139,H011,2024-07-17,Standard,Website,2,5864.06,Completed
+B01162,G0058,H014,2024-08-20,Deluxe,Walk-in,4,20656.85,Completed
+B01163,G0350,H001,2026-04-01,Suite,Website,1,6856.23,Completed
+B01164,G0337,H006,2025-03-25,Standard,Website,3,11127.27,No-show
+B01165,G0196,H005,2024-10-26,Deluxe,Mobile App,1,4555.56,Completed
+B01166,G0312,H018,2025-03-24,Standard,Travel Agent,5,15741.74,Completed
+B01167,G0188,H008,2026-05-29,Standard,Website,2,6858.12,Completed
+B01168,G0235,H008,2026-05-06,Deluxe,Website,4,20336.68,Completed
+B01169,G0029,H012,2024-02-25,Executive,Travel Agent,3,17459.03,Completed
+B01170,G0278,H005,2025-12-28,Suite,Mobile App,2,18376.87,Completed
+B01171,G0050,H012,2024-05-05,Deluxe,Travel Agent,1,4026.86,Completed
+B01172,G0303,H021,2025-03-26,Suite,Phone,1,9815.37,Completed
+B01173,G0286,H009,2024-10-03,Deluxe,Website,10,52260.8,Completed
+B01174,G0265,H020,2026-05-25,Standard,Website,2,5661.63,Completed
+B01175,G0014,H007,2024-08-17,Standard,Travel Agent,3,10557.28,Completed
+B01176,G0116,H018,2024-02-02,Suite,Phone,7,57152.52,Cancelled
+B01177,G0102,H009,2024-12-10,Suite,Mobile App,4,40197.63,Completed
+B01178,G0131,H020,2026-04-29,Standard,Mobile App,4,12139.16,Completed
+B01179,G0029,H004,2024-02-28,Deluxe,Phone,7,28572.53,Completed
+B01180,G0339,H015,2025-07-01,Standard,Travel Agent,4,14699.26,Completed
+B01181,G0200,H015,2025-01-25,Deluxe,Phone,1,5162.48,Completed
+B01182,G0116,H022,2026-03-29,Executive,Website,2,16902.64,Completed
+B01183,G0139,H019,2024-12-11,Standard,Mobile App,2,7036.25,Completed
+B01184,G0155,H021,2026-08-08,Suite,Mobile App,1,9222.68,Completed
+B01185,G0226,H009,2025-09-02,Suite,Mobile App,1,9202.62,Completed
+B01186,G0188,H012,2024-02-07,Deluxe,Walk-in,1,3841.51,Completed
+B01187,G0333,H009,2025-12-26,Suite,Mobile App,10,103031.21,Completed
+B01188,G0180,H025,2025-05-26,Suite,Website,3,25404.49,Completed
+B01189,G0350,H005,2024-06-27,Suite,Travel Agent,2,18826.61,Completed
+B01190,G0316,H022,2024-07-07,Deluxe,Mobile App,2,11862.13,Cancelled
+B01191,G0078,H002,2024-08-21,Executive,Phone,10,54241.77,Completed
+B01192,G0339,H012,2026-05-15,Deluxe,Website,2,7789.24,No-show
+B01193,G0043,H015,2025-06-03,Standard,Website,1,3970.19,No Stay Record
+B01194,G0300,H022,2026-04-29,Standard,Mobile App,5,17817.06,Completed
+B01195,G0136,H020,2024-11-30,Suite,Website,2,15944.92,No-show
+B01196,G0320,H010,2025-11-17,Deluxe,Website,1,5613.05,No-show
+B01197,G0319,H019,2026-07-29,Standard,Mobile App,5,16977.59,Completed
+B01198,G0294,H019,2026-05-21,Deluxe,Phone,2,10364.7,No Stay Record
+B01199,G0287,H024,2026-05-12,Standard,Travel Agent,3,9565.88,Cancelled
+B01200,G0116,H019,2024-08-17,Deluxe,Mobile App,3,14935.2,Completed
+B01201,G0029,H004,2026-01-20,Suite,Mobile App,1,7635.62,No-show
+B01202,G0140,H017,2025-06-21,Standard,Website,5,18530.99,Cancelled
+B01203,G0067,H011,2024-09-06,Standard,Travel Agent,2,5678.15,Completed
+B01204,G0263,H004,2026-03-12,Deluxe,Mobile App,10,42104.22,No-show
+B01205,G0124,H012,2024-03-22,Deluxe,Website,2,8576.72,Completed
+B01206,G0349,H015,2026-05-12,Suite,Website,5,58481.0,No-show
+B01207,G0241,H018,2026-08-05,Standard,Walk-in,4,11944.53,No Stay Record
+B01208,G0302,H009,2025-09-12,Suite,Website,1,10221.68,Completed
+B01209,G0053,H005,2025-06-01,Deluxe,Mobile App,4,22301.37,Completed
+B01210,G0316,H015,2026-06-16,Standard,Website,2,7910.32,No-show
+B01211,G0336,H016,2026-08-10,Deluxe,Website,1,4232.99,Cancelled
+B01212,G0178,H006,2025-12-07,Executive,Website,5,39989.81,Completed
+B01213,G0228,H014,2026-07-14,Standard,Mobile App,3,10685.1,In Progress
+B01214,G0280,H011,2024-05-01,Suite,Walk-in,3,23718.54,Completed
+B01215,G0067,H002,2026-01-09,Standard,Phone,7,22102.3,Completed
+B01216,G0180,H015,2026-06-11,Deluxe,Mobile App,4,24562.25,Cancelled
+B01217,G0139,H006,2026-01-21,Deluxe,Mobile App,5,25457.57,No Stay Record
+B01218,G0057,H001,2024-06-04,Deluxe,Mobile App,3,12535.03,Completed
+B01219,G0132,H006,2025-03-25,Deluxe,Mobile App,7,32063.2,Completed
+B01220,G0025,H016,2024-10-31,Standard,Mobile App,7,20481.16,Completed
+B01221,G0011,H014,2026-05-14,Standard,Mobile App,4,15044.81,Completed
+B01222,G0053,H024,2024-02-12,Suite,Travel Agent,2,14543.46,Completed
+B01223,G0346,H020,2026-06-19,Standard,Website,1,2721.49,Completed
+B01224,G0199,H015,2025-05-13,Standard,Website,7,25719.23,No-show
+B01225,G0346,H025,2025-09-12,Standard,Website,2,6105.75,Completed
+B01226,G0150,H017,2026-03-18,Suite,Website,7,81393.44,Completed
+B01227,G0117,H018,2025-07-06,Suite,Website,5,33991.66,Completed
+B01228,G0182,H010,2024-07-27,Executive,Mobile App,4,29175.93,No-show
+B01229,G0152,H015,2026-04-30,Standard,Website,4,16925.59,Completed
+B01230,G0037,H014,2026-01-23,Deluxe,Website,1,4805.4,Completed
+B01231,G0241,H004,2025-11-15,Executive,Walk-in,4,22934.65,Completed
+B01232,G0082,H011,2024-03-17,Standard,Website,2,6069.73,No Stay Record
+B01233,G0233,H025,2025-11-19,Standard,Travel Agent,7,21036.98,Completed
+B01234,G0242,H023,2024-04-12,Suite,Website,5,39948.1,No Stay Record
+B01235,G0058,H021,2026-06-17,Standard,Mobile App,1,3086.66,Completed
+B01236,G0022,H008,2026-05-14,Deluxe,Website,1,5468.78,Completed
+B01237,G0286,H016,2026-01-21,Standard,Website,5,15927.91,Completed
+B01238,G0162,H024,2026-07-17,Deluxe,Website,1,4365.62,Completed
+B01239,G0021,H023,2024-08-01,Standard,Mobile App,2,5572.41,No-show
+B01240,G0350,H008,2025-08-20,Deluxe,Mobile App,3,14050.5,Completed
+B01241,G0020,H008,2024-11-03,Suite,Travel Agent,3,28076.81,No-show
+B01242,G0263,H012,2025-10-09,Deluxe,Website,1,4791.06,Completed
+B01243,G0350,H025,2026-07-07,Suite,Mobile App,2,17024.73,Completed
+B01244,G0094,H004,2025-03-11,Standard,Phone,3,8289.92,Completed
+B01245,G0056,H023,2025-02-11,Standard,Walk-in,5,15624.03,Completed
+B01246,G0046,H014,2025-09-07,Deluxe,Website,2,9453.83,Completed
+B01247,G0116,H014,2026-05-21,Standard,Travel Agent,2,6471.91,Completed
+B01248,G0035,H015,2026-03-14,Standard,Website,1,3889.4,Completed
+B01249,G0262,H011,2024-08-12,Deluxe,Website,2,8024.75,Completed
+B01250,G0023,H006,2026-06-23,Deluxe,Travel Agent,1,5660.07,Completed
+B01251,G0183,H011,2026-06-05,Standard,Mobile App,10,25347.82,Completed
+B01252,G0350,H003,2025-01-23,Suite,Website,2,22266.67,Completed
+B01253,G0297,H021,2024-03-05,Standard,Website,3,11362.17,In Progress
+B01254,G0233,H018,2026-05-08,Standard,Travel Agent,2,5265.97,Completed
+B01255,G0117,H011,2025-01-17,Standard,Mobile App,2,5059.1,Completed
+B01256,G0236,H025,2024-06-23,Executive,Website,2,14460.55,Completed
+B01257,G0189,H010,2025-07-28,Standard,Website,4,12711.51,No Stay Record
+B01258,G0148,H024,2024-10-05,Standard,Travel Agent,3,7835.51,Completed
+B01259,G0051,H009,2026-05-13,Suite,Website,3,32921.69,Completed
+B01260,G0321,H014,2026-01-20,Standard,Travel Agent,3,11198.02,Completed
+B01261,G0155,H024,2025-08-21,Deluxe,Mobile App,5,23411.34,No-show
+B01262,G0073,H011,2026-03-14,Standard,Travel Agent,2,5682.47,Completed
+B01263,G0132,H009,2024-04-12,Executive,Mobile App,2,16440.5,Completed
+B01264,G0145,H014,2024-08-15,Deluxe,Mobile App,7,35847.28,Completed
+B01265,G0304,H013,2024-09-07,Standard,Mobile App,2,5561.83,No Stay Record
+B01266,G0270,H023,2026-03-13,Standard,Website,10,27981.44,Completed
+B01267,G0283,H015,2025-01-27,Standard,Mobile App,3,11231.04,Completed
+B01268,G0005,H003,2026-05-28,Standard,Website,5,19467.5,In Progress
+B01269,G0146,H003,2024-09-12,Standard,Mobile App,3,12346.58,Completed
+B01270,G0174,H025,2026-05-27,Standard,Travel Agent,2,6461.72,Completed
+B01271,G0009,H005,2025-12-01,Standard,Travel Agent,3,11080.2,Completed
+B01272,G0101,H023,2024-10-01,Standard,Mobile App,3,8609.61,Completed
+B01273,G0280,H008,2025-10-29,Standard,Travel Agent,3,11048.54,Completed
+B01274,G0053,H003,2026-01-20,Executive,Mobile App,1,7603.66,Completed
+B01275,G0194,H006,2024-09-02,Deluxe,Website,1,5538.02,Completed
+B01276,G0082,H002,2024-04-26,Suite,Mobile App,3,23200.81,Completed
+B01277,G0005,H024,2025-09-19,Suite,Mobile App,1,6970.47,Cancelled
+B01278,G0094,H024,2024-10-28,Executive,Travel Agent,3,18967.95,No-show
+B01279,G0349,H019,2026-06-18,Deluxe,Website,3,14141.18,Completed
+B01280,G0293,H023,2025-09-20,Standard,Mobile App,3,8002.3,Completed
+B01281,G0346,H024,2024-12-04,Deluxe,Walk-in,1,4330.6,Completed
+B01282,G0178,H016,2026-04-29,Standard,Mobile App,1,2566.93,Completed
+B01283,G0040,H010,2024-01-06,Deluxe,Website,1,5028.6,Completed
+B01284,G0199,H002,2024-04-06,Deluxe,Mobile App,1,4448.16,Completed
+B01285,G0158,H008,2026-06-23,Standard,Website,1,3208.34,Completed
+B01286,G0313,H014,2026-07-22,Deluxe,Website,3,14880.15,Completed
+B01287,G0034,H018,2024-09-17,Deluxe,Travel Agent,1,3940.04,Completed
+B01288,G0178,H007,2026-01-18,Standard,Website,1,3631.83,Completed
+B01289,G0058,H021,2025-08-24,Suite,Website,4,37100.7,Completed
+B01290,G0122,H024,2024-10-10,Suite,Travel Agent,3,21195.56,No Stay Record
+B01291,G0271,H008,2026-03-13,Executive,Website,5,33156.45,Cancelled
+B01292,G0171,H016,2024-06-17,Suite,Website,7,47934.98,Completed
+B01293,G0136,H015,2025-06-07,Standard,Mobile App,2,8301.45,Completed
+B01294,G0138,H018,2024-09-03,Standard,Travel Agent,4,11073.98,Completed
+B01295,G0162,H017,2026-07-08,Standard,Website,3,10892.5,Completed
+B01296,G0287,H021,2025-09-03,Suite,Travel Agent,5,46025.37,Completed
+B01297,G0321,H023,2025-05-16,Suite,Travel Agent,3,22699.2,No Stay Record
+B01298,G0344,H006,2024-12-22,Standard,Mobile App,2,7054.1,Completed
+B01299,G0287,H014,2026-06-17,Standard,Mobile App,14,52493.7,Completed
+B01300,G0120,H012,2025-01-26,Standard,Travel Agent,1,2829.46,No Stay Record
+B01301,G0260,H007,2025-06-22,Standard,Website,1,3278.28,Completed
+B01302,G0152,H017,2024-09-16,Executive,Mobile App,1,7904.9,Completed
+B01303,G0101,H013,2025-05-05,Standard,Travel Agent,2,5915.38,Completed
+B01304,G0312,H001,2026-02-16,Suite,Phone,14,111096.3,No Stay Record
+B01305,G0014,H006,2025-05-17,Deluxe,Walk-in,4,21843.23,Completed
+B01306,G0325,H012,2024-02-09,Standard,Walk-in,1,3035.34,Completed
+B01307,G0163,H005,2026-06-10,Standard,Walk-in,1,3339.83,Cancelled
+B01308,G0239,H002,2025-12-28,Standard,Walk-in,2,6233.61,In Progress
+B01309,G0248,H020,2025-11-01,Deluxe,Website,4,18898.6,Completed
+B01310,G0321,H023,2026-07-08,Standard,Phone,4,11105.52,No-show
+B01311,G0239,H022,2024-01-15,Standard,Walk-in,3,10467.11,Completed
+B01312,G0233,H025,2026-04-24,Deluxe,Travel Agent,1,5009.77,Cancelled
+B01313,G0025,H020,2024-10-09,Standard,Mobile App,1,3042.78,Completed
+B01314,G0188,H001,2026-05-07,Standard,Mobile App,1,2846.38,Completed
+B01315,G0058,H023,2026-05-06,Standard,Phone,1,3162.61,Completed
+B01316,G0271,H024,2024-07-05,Standard,Website,3,7602.23,No-show
+B01317,G0185,H001,2024-06-22,Standard,Mobile App,1,3026.99,Completed
+B01318,G0258,H010,2024-09-09,Suite,Mobile App,7,58714.45,Completed
+B01319,G0014,H024,2026-02-12,Standard,Website,4,10578.41,Completed
+B01320,G0029,H019,2024-05-23,Standard,Website,1,3703.43,Completed
+B01321,G0265,H010,2024-06-30,Standard,Mobile App,1,3266.96,Cancelled
+B01322,G0028,H012,2025-01-07,Suite,Mobile App,5,40191.0,Completed
+B01323,G0027,H002,2024-06-23,Executive,Mobile App,1,6253.07,Completed
+B01324,G0005,H014,2026-07-04,Standard,Walk-in,4,12579.8,Completed
+B01325,G0344,H017,2025-12-17,Deluxe,Travel Agent,2,11747.51,Completed
+B01326,G0271,H009,2024-08-03,Standard,Website,7,27435.89,No-show
+B01327,G0127,H006,2025-10-08,Deluxe,Mobile App,2,10317.82,Completed
+B01328,G0115,H002,2026-07-20,Standard,Website,2,6301.43,Completed
+B01329,G0126,H014,2024-06-11,Deluxe,Website,7,32845.62,Completed
+B01330,G0285,H010,2025-01-01,Standard,Mobile App,4,13344.88,Completed
+B01331,G0249,H015,2025-09-23,Deluxe,Travel Agent,4,23268.24,Completed
+B01332,G0071,H009,2025-07-22,Deluxe,Mobile App,3,17140.94,Completed
+B01333,G0067,H008,2024-02-11,Suite,Walk-in,3,26689.29,Cancelled
+B01334,G0034,H009,2026-03-03,Executive,Mobile App,1,8388.9,Completed
+B01335,G0248,H010,2026-08-02,Suite,Phone,7,58828.68,Completed
+B01336,G0280,H025,2025-08-04,Standard,Travel Agent,4,12072.16,In Progress
+B01337,G0103,H010,2026-02-18,Suite,Website,2,17682.27,Completed
+B01338,G0009,H001,2026-04-06,Deluxe,Website,1,4102.9,Completed
+B01339,G0029,H008,2024-07-08,Suite,Mobile App,4,33224.12,Completed
+B01340,G0346,H025,2025-07-22,Standard,Mobile App,2,6724.96,Completed
+B01341,G0115,H023,2026-01-02,Standard,Mobile App,2,5688.88,Completed
+B01342,G0283,H025,2025-02-07,Executive,Mobile App,2,16054.83,Completed
+B01343,G0236,H025,2025-07-17,Standard,Website,4,14777.75,Completed
+B01344,G0136,H013,2025-09-03,Deluxe,Website,3,14396.21,Completed
+B01345,G0078,H008,2024-01-28,Suite,Website,2,17533.09,Cancelled
+B01346,G0046,H001,2025-05-28,Deluxe,Travel Agent,7,31204.99,Completed
+B01347,G0233,H016,2024-05-21,Standard,Website,2,5515.42,No-show
+B01348,G0285,H006,2025-10-31,Standard,Website,2,7303.95,Completed
+B01349,G0241,H009,2024-02-05,Executive,Mobile App,1,8735.97,Completed
+B01350,G0190,H015,2024-08-20,Suite,Website,4,43409.86,No-show
+B01351,G0014,H001,2025-02-18,Standard,Website,3,9001.23,No Stay Record
+B01352,G0346,H016,2024-01-12,Deluxe,Travel Agent,2,7674.47,Completed
+B01353,G0291,H009,2025-03-11,Deluxe,Website,5,32188.63,Completed
+B01354,G0115,H012,2026-04-23,Suite,Travel Agent,5,42860.35,Completed
+B01355,G0350,H006,2024-04-24,Executive,Mobile App,2,15132.5,No-show
+B01356,G0226,H001,2025-06-06,Standard,Phone,3,7974.99,No Stay Record
+B01357,G0216,H020,2026-04-12,Deluxe,Mobile App,1,4075.8,Completed
+B01358,G0276,H016,2025-12-05,Deluxe,Website,3,12503.28,Completed
+B01359,G0296,H011,2026-06-11,Deluxe,Travel Agent,1,4060.6,Completed
+B01360,G0245,H012,2024-10-27,Standard,Mobile App,2,5089.86,Completed
+B01361,G0050,H012,2024-04-24,Deluxe,Mobile App,2,7927.99,Completed
+B01362,G0123,H004,2025-07-01,Standard,Website,3,9434.71,Completed
+B01363,G0338,H015,2026-05-29,Deluxe,Website,5,31665.31,Completed
+B01364,G0087,H017,2026-01-20,Deluxe,Website,2,10390.95,Completed
+B01365,G0135,H013,2025-06-20,Deluxe,Travel Agent,2,8897.16,Completed
+B01366,G0150,H014,2025-07-05,Standard,Website,4,14278.55,Cancelled
+B01367,G0152,H003,2026-01-30,Suite,Mobile App,1,9668.69,Completed
+B01368,G0233,H010,2024-09-24,Deluxe,Mobile App,4,21282.34,Completed
+B01369,G0342,H012,2024-02-20,Deluxe,Website,7,28479.68,Cancelled
+B01370,G0094,H025,2025-12-06,Standard,Mobile App,1,3302.9,Completed
+B01371,G0046,H022,2024-07-04,Standard,Website,1,4171.71,Completed
+B01372,G0073,H005,2025-11-03,Standard,Mobile App,4,13991.97,Cancelled
+B01373,G0321,H008,2024-04-09,Standard,Travel Agent,2,6957.21,Completed
+B01374,G0241,H023,2026-01-15,Deluxe,Mobile App,2,8809.98,Completed
+B01375,G0112,H013,2025-07-08,Deluxe,Mobile App,2,8231.25,Completed
+B01376,G0298,H015,2026-04-22,Standard,Walk-in,3,11801.68,Completed
+B01377,G0316,H022,2024-06-23,Standard,Mobile App,3,11913.27,Completed
+B01378,G0314,H021,2024-03-21,Deluxe,Phone,1,5387.19,No Stay Record
+B01379,G0332,H012,2025-06-26,Standard,Travel Agent,2,5694.33,Completed
+B01380,G0101,H020,2024-06-08,Deluxe,Mobile App,3,12648.49,Completed
+B01381,G0278,H025,2025-09-26,Executive,Mobile App,3,20362.36,Completed
+B01382,G0162,H005,2026-02-04,Standard,Phone,1,3300.49,Completed
+B01383,G0312,H004,2025-02-12,Deluxe,Website,1,4596.4,No Stay Record
+B01384,G0270,H018,2025-10-15,Standard,Travel Agent,2,5878.95,Cancelled
+B01385,G0286,H025,2024-11-23,Standard,Website,5,18833.79,No-show
+B01386,G0245,H021,2026-02-19,Standard,Mobile App,2,7366.36,Completed
+B01387,G0067,H025,2025-05-21,Deluxe,Walk-in,2,11210.25,Completed
+B01388,G0199,H013,2024-06-30,Standard,Mobile App,2,5689.63,Completed
+B01389,G0350,H022,2024-06-25,Executive,Mobile App,3,27994.39,Completed
+B01390,G0339,H007,2025-02-24,Deluxe,Mobile App,1,5228.48,Completed
+B01391,G0015,H020,2024-10-22,Deluxe,Mobile App,1,4420.3,Cancelled
+B01392,G0063,H019,2024-06-19,Deluxe,Travel Agent,10,44885.49,Completed
+B01393,G0052,H021,2025-09-07,Standard,Mobile App,1,3727.91,Cancelled
+B01394,G0269,H012,2025-04-13,Deluxe,Website,3,13585.3,Completed
+B01395,G0300,H011,2024-07-23,Standard,Website,1,2924.32,Completed
+B01396,G0080,H008,2026-02-23,Deluxe,Mobile App,2,9359.1,Completed
+B01397,G0182,H017,2025-04-17,Deluxe,Walk-in,5,31930.69,No Stay Record
+B01398,G0312,H008,2024-12-21,Deluxe,Phone,1,4500.45,Completed
+B01399,G0270,H014,2026-07-25,Suite,Phone,5,40603.42,Completed
+B01400,G0197,H009,2025-03-03,Suite,Mobile App,4,42911.16,Cancelled
+B01401,G0221,H023,2025-06-30,Standard,Mobile App,4,10900.3,Completed
+B01402,G0183,H024,2026-04-11,Suite,Mobile App,4,30836.7,Completed
+B01403,G0116,H015,2025-10-27,Standard,Website,1,3677.1,Completed
+B01404,G0206,H025,2026-04-30,Suite,Travel Agent,2,18835.18,Completed
+B01405,G0260,H008,2024-05-25,Suite,Website,1,9385.5,Completed
+B01406,G0320,H015,2025-04-28,Suite,Mobile App,2,19686.0,Completed
+B01407,G0239,H023,2024-10-29,Standard,Travel Agent,4,11671.05,Completed
+B01408,G0280,H002,2025-08-31,Suite,Website,2,14328.83,No-show
+B01409,G0061,H019,2025-01-14,Standard,Website,7,21730.5,No-show
+B01410,G0163,H010,2025-10-11,Deluxe,Mobile App,2,10763.77,Completed
+B01411,G0004,H005,2025-11-14,Deluxe,Walk-in,2,9485.58,Completed
+B01412,G0097,H007,2026-05-21,Deluxe,Website,1,4911.6,Completed
+B01413,G0269,H024,2025-06-04,Suite,Mobile App,3,25312.52,Completed
+B01414,G0350,H021,2024-12-18,Standard,Walk-in,2,6565.65,No Stay Record
+B01415,G0034,H016,2026-06-05,Deluxe,Walk-in,3,12864.6,Completed
+B01416,G0140,H001,2025-01-23,Deluxe,Website,2,7993.5,Completed
+B01417,G0292,H009,2026-02-09,Deluxe,Travel Agent,1,5422.03,Completed
+B01418,G0076,H015,2025-05-25,Deluxe,Mobile App,1,6206.45,Completed
+B01419,G0200,H017,2026-04-18,Suite,Travel Agent,2,18527.49,Completed
+B01420,G0270,H004,2026-06-03,Executive,Mobile App,2,13684.97,Completed
+B01421,G0233,H024,2026-05-16,Deluxe,Website,4,16995.86,No-show
+B01422,G0072,H008,2025-06-19,Standard,Travel Agent,1,3747.01,No-show
+B01423,G0128,H008,2026-08-05,Standard,Travel Agent,1,3782.57,Completed
+B01424,G0286,H018,2024-09-29,Standard,Travel Agent,4,12648.91,Completed
+B01425,G0200,H005,2026-07-16,Deluxe,Website,2,10372.11,Completed
+B01426,G0002,H016,2025-08-18,Deluxe,Mobile App,4,16459.21,Completed
+B01427,G0280,H003,2025-10-11,Standard,Website,1,3615.12,Cancelled
+B01428,G0014,H019,2025-07-09,Standard,Mobile App,3,10362.29,Completed
+B01429,G0274,H004,2026-05-31,Deluxe,Mobile App,3,13195.15,Completed
+B01430,G0075,H020,2025-10-12,Suite,Phone,2,15026.88,Completed
+B01431,G0346,H016,2024-10-04,Deluxe,Website,3,12233.83,Completed
+B01432,G0132,H010,2025-10-22,Standard,Mobile App,2,7067.0,Completed
+B01433,G0122,H010,2025-05-30,Deluxe,Website,4,18744.49,No Stay Record
+B01434,G0057,H011,2024-01-07,Suite,Mobile App,3,21255.72,Completed
+B01435,G0116,H014,2026-02-17,Deluxe,Website,5,24423.36,Completed
+B01436,G0320,H018,2026-03-08,Suite,Website,1,7184.63,No Stay Record
+B01437,G0350,H017,2024-11-10,Standard,Travel Agent,3,12237.24,Completed
+B01438,G0132,H020,2026-08-07,Standard,Travel Agent,2,5308.67,Completed
+B01439,G0155,H006,2026-01-22,Suite,Mobile App,1,10081.71,Completed
+B01440,G0267,H021,2025-04-30,Deluxe,Mobile App,4,18975.15,Completed
+B01441,G0321,H016,2024-09-26,Executive,Walk-in,2,11718.7,Completed
+B01442,G0222,H012,2026-01-14,Suite,Website,2,15612.32,No-show
+B01443,G0136,H014,2026-02-19,Standard,Phone,1,3311.26,No Stay Record
+B01444,G0145,H005,2025-10-23,Executive,Travel Agent,1,7618.68,Completed
+B01445,G0263,H022,2024-09-05,Deluxe,Website,2,11200.79,Completed
+B01446,G0001,H013,2026-03-20,Standard,Mobile App,1,2670.49,No Stay Record
+B01447,G0233,H015,2025-05-30,Suite,Website,2,20019.96,Completed
+B01448,G0128,H024,2026-06-18,Deluxe,Phone,7,32202.03,Completed
+B01449,G0288,H023,2025-05-17,Executive,Travel Agent,2,13760.79,Completed
+B01450,G0031,H013,2025-08-23,Standard,Website,2,5793.05,Completed
+B01451,G0220,H010,2025-03-24,Standard,Website,4,12966.7,Completed
+B01452,G0174,H005,2026-03-09,Suite,Mobile App,3,27624.19,Completed
+B01453,G0241,H008,2025-03-24,Standard,Mobile App,3,10300.24,Completed
+B01454,G0025,H010,2026-04-16,Deluxe,Website,4,22156.91,Completed
+B01455,G0214,H023,2025-12-17,Deluxe,Phone,2,9182.68,Completed
+B01456,G0203,H007,2026-02-04,Standard,Mobile App,2,6497.34,Completed
+B01457,G0203,H023,2025-11-24,Standard,Mobile App,7,18327.32,Completed
+B01458,G0227,H014,2025-10-19,Standard,Walk-in,4,14642.25,No-show
+B01459,G0256,H017,2026-06-05,Standard,Mobile App,14,60772.86,Cancelled
+B01460,G0294,H018,2026-02-17,Deluxe,Mobile App,3,13653.47,No-show
+B01461,G0104,H003,2025-08-01,Executive,Travel Agent,3,26919.38,Completed
+B01462,G0302,H003,2026-05-16,Deluxe,Mobile App,3,16240.16,Completed
+B01463,G0180,H025,2024-11-17,Deluxe,Walk-in,2,11124.62,Completed
+B01464,G0029,H005,2026-01-26,Deluxe,Website,3,14644.27,Completed
+B01465,G0021,H025,2025-06-24,Deluxe,Walk-in,2,8974.04,Completed
+B01466,G0123,H010,2025-08-11,Standard,Walk-in,1,3159.64,Completed
+B01467,G0287,H005,2026-01-14,Standard,Website,4,12973.55,Completed
+B01468,G0265,H021,2025-04-13,Deluxe,Travel Agent,3,14699.42,Cancelled
+B01469,G0287,H019,2026-06-11,Standard,Travel Agent,1,3123.59,Completed
+B01470,G0188,H018,2024-01-27,Deluxe,Walk-in,4,17388.32,No-show
+B01471,G0153,H011,2024-03-11,Suite,Phone,3,21384.57,No-show
+B01472,G0057,H014,2024-06-16,Executive,Website,7,54173.36,Cancelled
+B01473,G0122,H005,2024-01-28,Suite,Phone,1,10062.48,No-show
+B01474,G0151,H015,2024-01-27,Suite,Walk-in,1,9305.5,Completed
+B01475,G0029,H013,2025-03-25,Standard,Travel Agent,3,7821.76,Completed
+B01476,G0085,H017,2024-06-28,Executive,Travel Agent,1,8887.48,No Stay Record
+B01477,G0225,H016,2024-05-03,Deluxe,Mobile App,14,59022.38,Cancelled
+B01478,G0271,H003,2024-08-03,Suite,Mobile App,2,18931.16,No Stay Record
+B01479,G0350,H001,2025-04-12,Standard,Walk-in,2,6240.49,No-show
+B01480,G0339,H012,2024-12-29,Executive,Walk-in,2,13343.42,Completed
+B01481,G0241,H008,2024-11-03,Executive,Website,3,21185.23,Completed
+B01482,G0147,H001,2025-04-27,Executive,Website,3,17654.72,No-show
+B01483,G0239,H008,2024-05-24,Standard,Website,3,9268.27,Completed
+B01484,G0287,H025,2026-02-05,Standard,Mobile App,1,3584.72,Completed
+B01485,G0044,H012,2026-07-06,Deluxe,Walk-in,2,7926.74,Completed
+B01486,G0143,H005,2026-04-07,Deluxe,Walk-in,1,5549.58,Completed
+B01487,G0312,H006,2024-10-31,Standard,Website,2,6563.7,Cancelled
+B01488,G0136,H009,2026-05-11,Deluxe,Website,1,5181.49,Completed
+B01489,G0211,H002,2025-08-25,Deluxe,Website,2,8692.9,Cancelled
+B01490,G0219,H024,2026-03-18,Deluxe,Website,1,4722.05,Completed
+B01491,G0071,H014,2025-05-06,Executive,Website,3,24337.69,No-show
+B01492,G0131,H018,2026-05-26,Standard,Walk-in,5,12602.53,Completed
+B01493,G0123,H016,2025-05-02,Suite,Website,2,15524.95,Completed
+B01494,G0011,H022,2025-09-20,Deluxe,Mobile App,4,25429.64,In Progress
+B01495,G0010,H005,2024-07-19,Standard,Website,7,22119.34,Completed
+B01496,G0306,H024,2024-03-25,Standard,Mobile App,5,12968.3,Completed
+B01497,G0105,H009,2026-03-10,Standard,Travel Agent,2,8708.81,Cancelled
+B01498,G0188,H019,2025-11-15,Deluxe,Mobile App,5,27009.54,Completed
+B01499,G0116,H011,2024-05-14,Standard,Travel Agent,3,9522.71,Completed
+B01500,G0341,H024,2024-02-05,Executive,Mobile App,1,5696.84,Completed
+B01501,G0101,H001,2024-07-05,Standard,Website,4,10533.28,Completed
+B01502,G0148,H001,2024-11-26,Deluxe,Mobile App,2,8880.3,Completed
+B01503,G0320,H019,2026-05-14,Standard,Phone,2,6381.35,Completed
+B01504,G0312,H004,2025-10-04,Deluxe,Travel Agent,3,12402.65,Completed
+B01505,G0071,H006,2026-08-12,Standard,Walk-in,3,10280.98,Completed
+B01506,G0293,H004,2025-11-10,Deluxe,Website,3,11538.82,Completed
+B01507,G0161,H014,2025-01-09,Deluxe,Phone,1,4741.81,Completed
+B01508,G0176,H004,2026-03-28,Standard,Travel Agent,1,2763.34,Cancelled
+B01509,G0053,H014,2025-04-08,Deluxe,Phone,10,56643.11,Completed
+B01510,G0029,H013,2024-07-05,Suite,Walk-in,3,21047.11,Completed
+B01511,G0270,H008,2026-07-28,Suite,Website,4,36511.34,Completed
+B01512,G0180,H019,2025-02-06,Suite,Mobile App,5,43836.88,Completed
+B01513,G0151,H023,2024-08-23,Executive,Mobile App,2,11100.41,Completed
+B01514,G0270,H021,2025-02-16,Deluxe,Mobile App,5,26955.09,Completed
+B01515,G0280,H018,2024-06-04,Executive,Mobile App,5,29088.16,No-show
+B01516,G0061,H010,2025-02-14,Standard,Mobile App,2,6734.45,Completed
+B01517,G0231,H005,2024-11-25,Deluxe,Website,1,5338.03,Completed
+B01518,G0053,H010,2025-11-15,Standard,Travel Agent,3,9086.37,Completed
+B01519,G0276,H005,2026-05-02,Standard,Walk-in,4,14560.69,Completed
+B01520,G0245,H013,2024-09-05,Suite,Mobile App,2,14225.14,Completed
+B01521,G0344,H012,2026-05-04,Standard,Phone,2,6289.69,No-show
+B01522,G0025,H024,2024-05-06,Deluxe,Phone,1,4245.55,No Stay Record
+B01523,G0019,H025,2026-01-25,Standard,Mobile App,3,10219.87,Cancelled
+B01524,G0110,H021,2026-03-01,Deluxe,Website,2,10958.31,Completed
+B01525,G0101,H024,2025-07-08,Deluxe,Website,5,22859.81,Completed
+B01526,G0097,H011,2026-01-07,Suite,Phone,1,8321.21,Completed
+B01527,G0326,H004,2025-01-18,Deluxe,Mobile App,1,4525.25,Completed
+B01528,G0099,H016,2026-06-05,Suite,Website,1,8620.51,Completed
+B01529,G0105,H008,2026-05-19,Suite,Travel Agent,5,50480.89,Cancelled
+B01530,G0279,H002,2025-03-07,Deluxe,Walk-in,2,9080.51,Completed
+B01531,G0155,H009,2025-11-22,Deluxe,Website,3,16498.75,Cancelled
+B01532,G0286,H003,2024-12-31,Standard,Travel Agent,3,11954.6,Completed
+B01533,G0025,H019,2024-08-14,Standard,Website,14,51185.28,Completed
+B01534,G0178,H018,2025-05-14,Deluxe,Mobile App,3,14081.74,No Stay Record
+B01535,G0014,H013,2025-11-14,Standard,Website,5,14849.37,Completed
+B01536,G0023,H019,2024-04-18,Standard,Phone,2,6905.56,Cancelled
+B01537,G0326,H020,2026-04-28,Standard,Mobile App,4,11052.45,Completed
+B01538,G0053,H015,2026-03-18,Suite,Mobile App,3,34732.51,Completed
+B01539,G0191,H021,2026-04-12,Deluxe,Mobile App,7,33096.51,Completed
+B01540,G0144,H001,2024-07-04,Deluxe,Website,2,8425.5,No Stay Record
+B01541,G0124,H024,2024-01-30,Deluxe,Walk-in,2,8994.32,Completed
+B01542,G0323,H008,2025-01-05,Standard,Travel Agent,2,7102.12,Completed
+B01543,G0009,H025,2025-09-16,Suite,Website,4,36703.41,No-show
+B01544,G0251,H024,2025-10-11,Standard,Website,5,15556.52,Completed
+B01545,G0346,H003,2026-05-27,Standard,Mobile App,4,16893.19,No Stay Record
+B01546,G0202,H011,2024-08-21,Suite,Website,4,31795.89,Completed
+B01547,G0339,H020,2024-11-16,Deluxe,Website,2,8115.83,Completed
+B01548,G0016,H016,2025-12-25,Standard,Walk-in,7,21338.38,Completed
+B01549,G0146,H011,2024-06-21,Standard,Website,2,5748.57,Completed
+B01550,G0101,H018,2025-10-19,Standard,Mobile App,1,2952.93,Completed
+B01551,G0270,H007,2024-11-16,Standard,Travel Agent,7,24649.77,Completed
+B01552,G0350,H009,2026-05-22,Standard,Website,2,7107.69,Completed
+B01553,G0101,H004,2025-01-29,Suite,Travel Agent,5,41235.82,In Progress
+B01554,G0242,H019,2025-09-20,Executive,Website,2,15668.51,Cancelled
+B01555,G0074,H018,2024-09-08,Standard,Phone,1,2677.13,In Progress
+B01556,G0206,H008,2025-04-26,Suite,Mobile App,5,41433.23,Completed
+B01557,G0164,H008,2024-10-30,Executive,Walk-in,3,21446.82,Completed
+B01558,G0348,H018,2025-07-23,Executive,Website,1,6177.86,No Stay Record
+B01559,G0230,H021,2025-02-13,Deluxe,Walk-in,2,9568.78,Completed
+B01560,G0126,H012,2026-03-26,Suite,Website,2,16875.2,Completed
+B01561,G0041,H011,2024-08-28,Deluxe,Website,4,16470.98,No Stay Record
+B01562,G0058,H023,2026-04-27,Standard,Mobile App,1,3206.71,Completed
+B01563,G0087,H017,2026-03-14,Deluxe,Mobile App,1,6320.75,Completed
+B01564,G0101,H024,2024-08-21,Standard,Travel Agent,10,30947.54,Completed
+B01565,G0316,H015,2024-08-17,Standard,Walk-in,2,7688.11,Completed
+B01566,G0203,H014,2025-08-28,Standard,Phone,1,3344.03,Completed
+B01567,G0188,H002,2025-10-27,Suite,Mobile App,4,27478.33,No Stay Record
+B01568,G0041,H003,2024-12-28,Executive,Website,2,18345.84,Completed
+B01569,G0316,H023,2024-01-29,Deluxe,Mobile App,4,15680.1,Completed
+B01570,G0268,H007,2025-02-09,Deluxe,Website,4,19351.5,Completed
+B01571,G0025,H019,2024-08-26,Suite,Mobile App,2,19320.88,Completed
+B01572,G0265,H019,2025-11-28,Standard,Website,3,10685.42,Completed
+B01573,G0198,H019,2025-01-01,Standard,Phone,3,10233.57,No Stay Record
+B01574,G0029,H006,2026-01-17,Deluxe,Website,3,16201.74,Completed
+B01575,G0161,H006,2024-07-02,Standard,Phone,4,12990.63,Completed
+B01576,G0177,H013,2024-04-06,Deluxe,Phone,2,8415.91,Completed
+B01577,G0063,H016,2025-12-14,Standard,Website,1,2768.61,Completed
+B01578,G0342,H014,2025-12-25,Suite,Mobile App,1,8853.16,Cancelled
+B01579,G0316,H012,2024-08-20,Executive,Mobile App,2,13055.45,No Stay Record
+B01580,G0253,H009,2025-06-20,Standard,Mobile App,14,48769.1,Completed
+B01581,G0163,H004,2025-01-17,Standard,Phone,3,7569.79,Completed
+B01582,G0144,H010,2025-01-28,Standard,Walk-in,3,11050.29,No-show
+B01583,G0242,H007,2024-06-25,Deluxe,Mobile App,3,17008.15,No Stay Record
+B01584,G0199,H022,2024-04-09,Executive,Mobile App,3,27487.59,Cancelled
+B01585,G0023,H025,2026-01-01,Standard,Website,5,14993.31,Cancelled
+B01586,G0185,H018,2024-02-09,Suite,Travel Agent,1,8501.71,No Stay Record
+B01587,G0294,H004,2026-01-30,Standard,Website,3,9450.48,Completed
+B01588,G0161,H007,2025-05-24,Deluxe,Phone,7,39356.5,Completed
+B01589,G0016,H022,2026-08-08,Deluxe,Mobile App,2,10613.99,Completed
+B01590,G0287,H003,2026-03-20,Standard,Mobile App,2,8411.08,Completed
+B01591,G0075,H013,2024-07-11,Standard,Website,14,39988.15,Cancelled
+B01592,G0101,H022,2026-05-13,Deluxe,Walk-in,1,5883.14,Completed
+B01593,G0063,H021,2025-11-10,Standard,Mobile App,3,10238.91,No-show
+B01594,G0122,H025,2025-02-07,Deluxe,Website,2,10030.71,Completed
+B01595,G0278,H010,2025-12-25,Executive,Mobile App,2,13035.66,Completed
+B01596,G0188,H016,2024-01-25,Standard,Mobile App,3,8202.38,No Stay Record
+B01597,G0077,H025,2026-03-16,Standard,Travel Agent,1,3660.22,Completed
+B01598,G0320,H003,2025-06-26,Standard,Mobile App,7,27607.53,Completed
+B01599,G0321,H011,2025-10-18,Deluxe,Mobile App,1,4098.09,Completed
+B01600,G0319,H012,2025-07-24,Executive,Website,5,33552.79,Completed
+B01601,G0094,H017,2026-01-26,Deluxe,Website,2,12278.47,Completed
+B01602,G0156,H007,2026-07-21,Standard,Phone,7,24934.36,No-show
+B01603,G0350,H023,2024-03-15,Standard,Website,3,7592.74,Completed
+B01604,G0283,H007,2025-06-29,Executive,Website,2,15945.56,No-show
+B01605,G0012,H011,2025-11-06,Executive,Phone,5,29788.38,Completed
+B01606,G0025,H013,2026-05-07,Standard,Website,2,5975.95,No Stay Record
+B01607,G0164,H014,2026-06-22,Deluxe,Travel Agent,7,33909.17,No-show
+B01608,G0328,H021,2026-06-18,Deluxe,Website,4,19902.74,Completed
+B01609,G0196,H013,2025-02-27,Standard,Walk-in,5,14308.76,Completed
+B01610,G0180,H001,2026-05-11,Deluxe,Mobile App,4,17006.34,Cancelled
+B01611,G0037,H023,2026-05-15,Standard,Mobile App,1,3151.55,Completed
+B01612,G0245,H003,2025-05-15,Standard,Website,7,25699.71,Completed
+B01613,G0302,H023,2025-11-28,Executive,Mobile App,3,17481.17,Completed
+B01614,G0136,H009,2025-08-06,Standard,Website,5,21343.97,Completed
+B01615,G0285,H018,2024-03-29,Suite,Website,3,20450.79,Completed
+B01616,G0346,H004,2025-05-05,Standard,Website,2,5157.05,Completed
+B01617,G0076,H003,2025-12-11,Standard,Mobile App,2,7126.21,Completed
+B01618,G0188,H025,2025-09-03,Standard,Phone,4,12518.75,Completed
+B01619,G0113,H024,2026-02-22,Standard,Mobile App,7,19312.6,No Stay Record
+B01620,G0288,H006,2024-12-25,Standard,Website,3,9890.47,Completed
+B01621,G0212,H010,2024-06-05,Deluxe,Website,3,14629.7,Completed
+B01622,G0239,H015,2026-01-08,Standard,Mobile App,5,19999.9,Completed
+B01623,G0290,H018,2024-10-21,Standard,Mobile App,2,5195.91,Completed
+B01624,G0138,H014,2024-03-07,Deluxe,Website,4,21430.14,Completed
+B01625,G0330,H012,2024-11-25,Standard,Walk-in,4,10096.52,Completed
+B01626,G0192,H019,2024-01-04,Standard,Mobile App,3,11044.45,Completed
+B01627,G0060,H021,2026-02-19,Standard,Mobile App,1,3654.22,In Progress
+B01628,G0263,H019,2025-06-06,Deluxe,Website,3,15052.63,Completed
+B01629,G0288,H008,2026-05-19,Deluxe,Mobile App,2,11369.01,No-show
+B01630,G0120,H016,2025-04-10,Executive,Website,3,17820.61,Completed
+B01631,G0316,H010,2024-05-27,Deluxe,Website,10,56983.35,Completed
+B01632,G0326,H012,2024-10-13,Deluxe,Mobile App,2,7649.37,Completed
+B01633,G0107,H023,2025-02-24,Suite,Walk-in,14,97781.89,Completed
+B01634,G0350,H012,2025-10-03,Standard,Mobile App,5,14212.04,No-show
+B01635,G0054,H015,2025-04-08,Executive,Mobile App,2,17402.72,Completed
+B01636,G0075,H024,2024-05-16,Deluxe,Website,4,17507.22,Completed
+B01637,G0071,H024,2026-07-18,Deluxe,Mobile App,7,30489.31,Cancelled
+B01638,G0321,H014,2026-02-21,Standard,Website,2,6724.02,Completed
+B01639,G0243,H021,2025-07-09,Deluxe,Walk-in,10,55384.67,Completed
+B01640,G0058,H002,2025-02-26,Standard,Website,5,14908.78,Completed
+B01641,G0153,H014,2025-06-13,Standard,Mobile App,4,13169.65,Completed
+B01642,G0233,H006,2025-11-14,Standard,Travel Agent,3,9307.01,Completed
+B01643,G0029,H019,2025-02-15,Suite,Website,2,18003.47,Completed
+B01644,G0321,H024,2026-06-07,Standard,Phone,2,6346.23,Completed
+B01645,G0294,H017,2026-07-13,Deluxe,Walk-in,4,25058.33,No-show
+B01646,G0181,H001,2024-03-28,Standard,Walk-in,1,3116.82,Completed
+B01647,G0346,H012,2024-11-16,Standard,Website,1,3108.47,Completed
+B01648,G0146,H020,2025-01-06,Executive,Mobile App,5,30563.15,Completed
+B01649,G0350,H006,2025-12-21,Standard,Website,3,11153.02,No-show
+B01650,G0252,H006,2024-06-04,Standard,Mobile App,3,9313.02,Completed
+B01651,G0239,H021,2025-07-19,Deluxe,Phone,4,22320.1,No-show
+B01652,G0064,H022,2024-09-02,Executive,Walk-in,1,7424.33,Completed
+B01653,G0321,H013,2026-06-20,Deluxe,Mobile App,4,17581.94,Cancelled
+B01654,G0148,H012,2026-04-17,Executive,Mobile App,1,6740.98,Completed
+B01655,G0062,H022,2025-05-18,Deluxe,Walk-in,14,89693.92,Completed
+B01656,G0006,H006,2025-05-08,Standard,Website,2,6194.15,No Stay Record
+B01657,G0202,H022,2026-03-20,Standard,Mobile App,2,8363.86,No Stay Record
+B01658,G0189,H012,2025-05-14,Deluxe,Travel Agent,1,4715.6,Completed
+B01659,G0265,H006,2025-03-03,Standard,Website,3,11354.29,Completed
+B01660,G0321,H001,2026-07-14,Deluxe,Walk-in,1,4030.74,Completed
+B01661,G0029,H009,2024-11-09,Standard,Mobile App,1,4141.2,Completed
+B01662,G0270,H015,2026-07-04,Deluxe,Website,1,6386.07,Completed
+B01663,G0072,H020,2026-08-06,Standard,Mobile App,2,5319.5,Completed
+B01664,G0316,H013,2025-04-26,Standard,Travel Agent,2,5565.2,Completed
+B01665,G0301,H017,2025-01-10,Suite,Travel Agent,2,20104.86,Completed
+B01666,G0196,H024,2024-12-20,Standard,Website,2,5156.63,In Progress
+B01667,G0265,H022,2025-04-05,Standard,Travel Agent,2,7823.14,Completed
+B01668,G0119,H001,2024-04-26,Suite,Walk-in,1,6889.53,Completed
+B01669,G0168,H003,2025-01-17,Standard,Walk-in,4,16997.73,Completed
+B01670,G0302,H024,2024-01-10,Standard,Walk-in,5,14761.11,Completed
+B01671,G0161,H019,2024-06-08,Deluxe,Walk-in,2,11085.09,Completed
+B01672,G0130,H022,2026-03-15,Standard,Website,4,14468.58,Completed
+B01673,G0180,H006,2024-11-26,Standard,Phone,1,3627.46,Completed
+B01674,G0305,H007,2024-08-26,Standard,Website,2,6821.66,Completed
+B01675,G0123,H007,2025-05-02,Deluxe,Mobile App,4,20167.01,Completed
+B01676,G0067,H022,2026-01-19,Deluxe,Walk-in,2,11731.26,Completed
+B01677,G0265,H006,2024-03-22,Executive,Website,5,36952.59,Completed
+B01678,G0303,H023,2024-07-12,Standard,Travel Agent,1,3114.03,Cancelled
+B01679,G0034,H008,2026-02-13,Standard,Mobile App,3,10411.45,Completed
+B01680,G0094,H021,2025-06-02,Standard,Mobile App,5,17905.38,Completed
+B01681,G0055,H001,2025-06-27,Deluxe,Phone,2,9144.02,Completed
+B01682,G0125,H002,2024-03-07,Standard,Website,4,11815.57,Completed
+B01683,G0155,H003,2026-02-09,Deluxe,Walk-in,2,13072.39,Completed
+B01684,G0276,H011,2025-11-18,Deluxe,Walk-in,2,8990.27,Completed
+B01685,G0242,H003,2025-11-25,Deluxe,Travel Agent,2,11304.37,Completed
+B01686,G0234,H012,2025-12-12,Deluxe,Travel Agent,2,9658.1,Completed
+B01687,G0127,H008,2024-07-13,Deluxe,Website,2,10072.93,Completed
+B01688,G0312,H011,2025-10-26,Executive,Walk-in,10,60954.36,Completed
+B01689,G0168,H015,2026-07-09,Deluxe,Website,4,22959.94,Completed
+B01690,G0350,H005,2024-01-26,Suite,Mobile App,5,41477.56,Completed
+B01691,G0239,H001,2025-01-09,Standard,Walk-in,7,18380.09,No Stay Record
+B01692,G0049,H007,2024-07-07,Standard,Mobile App,1,3252.22,Completed
+B01693,G0256,H016,2026-05-31,Standard,Website,10,29045.3,Completed
+B01694,G0122,H007,2024-08-21,Deluxe,Travel Agent,2,11268.29,Completed
+B01695,G0259,H016,2024-06-12,Executive,Website,10,55003.59,Completed
+B01696,G0025,H023,2024-11-27,Deluxe,Website,2,9541.01,Cancelled
+B01697,G0067,H007,2026-04-02,Standard,Website,2,6209.21,Completed
+B01698,G0316,H010,2025-10-07,Deluxe,Mobile App,1,4620.76,Completed
+B01699,G0089,H011,2026-03-19,Deluxe,Walk-in,5,20840.23,No Stay Record
+B01700,G0310,H003,2025-04-29,Standard,Mobile App,2,8652.87,Completed
+B01701,G0108,H008,2025-12-05,Executive,Walk-in,3,23904.77,Completed
+B01702,G0241,H009,2025-05-02,Deluxe,Mobile App,2,10836.74,Completed
+B01703,G0263,H011,2024-06-14,Suite,Mobile App,7,56543.88,Completed
+B01704,G0185,H008,2025-09-16,Suite,Website,3,29806.07,Completed
+B01705,G0116,H017,2024-11-16,Suite,Mobile App,1,10000.22,Cancelled
+B01706,G0079,H016,2025-06-25,Deluxe,Walk-in,7,31809.53,Completed
+B01707,G0014,H015,2024-03-09,Standard,Website,4,16419.74,Completed
+B01708,G0116,H025,2025-01-07,Standard,Website,3,9731.64,Cancelled
+B01709,G0242,H020,2026-04-24,Deluxe,Website,2,8232.07,Completed
+B01710,G0339,H020,2024-11-17,Suite,Website,5,35514.33,No-show
+B01711,G0319,H020,2026-08-04,Deluxe,Website,1,4709.01,Completed
+B01712,G0281,H017,2025-06-20,Standard,Travel Agent,2,8412.99,No-show
+B01713,G0287,H010,2025-06-15,Standard,Website,1,3511.85,Completed
+B01714,G0251,H014,2026-05-25,Standard,Mobile App,7,21668.71,No-show
+B01715,G0101,H013,2025-10-02,Deluxe,Mobile App,4,15572.53,Completed
+B01716,G0327,H015,2024-10-07,Standard,Travel Agent,2,7164.56,Completed
+B01717,G0253,H011,2024-05-11,Executive,Website,5,31144.31,Completed
+B01718,G0203,H005,2025-01-12,Standard,Travel Agent,3,10479.19,Completed
+B01719,G0040,H011,2025-10-23,Standard,Website,5,12720.87,Completed
+B01720,G0155,H011,2025-11-25,Deluxe,Mobile App,5,19193.26,Cancelled
+B01721,G0162,H023,2026-05-07,Standard,Website,1,2626.1,Completed
+B01722,G0316,H006,2025-06-19,Executive,Website,4,32372.02,Completed
+B01723,G0199,H003,2024-12-12,Standard,Travel Agent,3,11838.44,Completed
+B01724,G0136,H014,2025-06-21,Deluxe,Mobile App,1,5479.91,Completed
+B01725,G0349,H015,2026-05-07,Standard,Travel Agent,5,18218.41,Cancelled
+B01726,G0040,H021,2024-02-27,Deluxe,Website,3,15973.02,Completed
+B01727,G0147,H002,2025-05-05,Standard,Travel Agent,7,22316.66,Completed
+B01728,G0014,H017,2024-05-20,Standard,Mobile App,3,11412.03,Cancelled
+B01729,G0272,H025,2026-01-02,Standard,Website,4,13265.36,Completed
+B01730,G0332,H002,2024-03-10,Standard,Website,2,5728.05,Completed
+B01731,G0108,H023,2024-12-23,Standard,Walk-in,3,9300.98,No-show
+B01732,G0316,H007,2025-02-10,Standard,Website,3,10464.08,Completed
+B01733,G0115,H018,2025-08-24,Standard,Mobile App,5,15239.6,Completed
+B01734,G0328,H011,2024-09-19,Standard,Walk-in,2,5950.65,Completed
+B01735,G0277,H001,2025-07-12,Standard,Phone,4,12236.05,Completed
+B01736,G0294,H006,2025-12-16,Standard,Mobile App,1,3744.33,Completed
+B01737,G0009,H007,2025-07-19,Suite,Travel Agent,2,18982.14,Completed
+B01738,G0346,H019,2024-08-07,Suite,Mobile App,1,9350.29,Completed
+B01739,G0269,H009,2025-08-03,Standard,Website,1,4216.97,Completed
+B01740,G0116,H011,2026-05-31,Standard,Phone,2,5498.3,Completed
+B01741,G0306,H020,2025-02-04,Suite,Phone,3,23606.66,Completed
+B01742,G0109,H022,2026-03-25,Suite,Website,3,34305.75,Completed
+B01743,G0320,H001,2026-06-01,Deluxe,Walk-in,7,33296.67,Completed
+B01744,G0040,H015,2024-11-06,Standard,Mobile App,1,3478.17,Completed
+B01745,G0265,H021,2024-08-08,Standard,Mobile App,5,15182.29,Completed
+B01746,G0196,H021,2025-03-03,Standard,Travel Agent,7,22561.65,Completed
+B01747,G0032,H015,2025-12-07,Executive,Walk-in,5,38807.59,Completed
+B01748,G0095,H021,2026-07-30,Deluxe,Travel Agent,1,5613.96,Completed
+B01749,G0005,H006,2026-03-10,Standard,Website,2,7384.1,Completed
+B01750,G0167,H023,2025-08-16,Deluxe,Website,4,17134.84,Completed
+B01751,G0116,H023,2026-01-18,Standard,Website,4,10163.71,Completed
+B01752,G0225,H014,2025-05-24,Suite,Mobile App,10,92410.83,No-show
+B01753,G0115,H022,2025-01-09,Standard,Travel Agent,2,7390.51,Completed
+B01754,G0116,H007,2025-05-05,Suite,Website,2,19788.56,Completed
+B01755,G0273,H023,2024-08-28,Standard,Website,3,9394.39,Cancelled
+B01756,G0015,H018,2025-10-20,Executive,Mobile App,2,13345.37,Completed
+B01757,G0325,H010,2024-02-18,Standard,Mobile App,2,6727.73,Completed
+B01758,G0316,H012,2024-06-16,Deluxe,Mobile App,3,11798.94,No Stay Record
+B01759,G0252,H021,2026-01-22,Standard,Website,2,6719.48,Completed
+B01760,G0222,H025,2024-12-21,Standard,Walk-in,4,13528.26,Completed
+B01761,G0321,H014,2025-07-09,Standard,Mobile App,3,11113.27,Completed
+B01762,G0071,H012,2025-09-06,Deluxe,Mobile App,3,13483.06,Completed
+B01763,G0029,H002,2026-06-30,Standard,Walk-in,14,36701.49,Completed
+B01764,G0094,H018,2024-12-15,Deluxe,Travel Agent,5,21911.89,Completed
+B01765,G0289,H007,2026-06-28,Suite,Mobile App,5,49568.0,Cancelled
+B01766,G0014,H018,2025-05-28,Standard,Website,1,3174.15,Completed
+B01767,G0216,H006,2025-11-11,Deluxe,Travel Agent,4,20265.98,No-show
+B01768,G0350,H024,2024-11-29,Suite,Mobile App,7,54115.96,Completed
+B01769,G0316,H013,2026-04-19,Standard,Mobile App,2,6092.19,Completed
+B01770,G0188,H008,2024-04-18,Deluxe,Mobile App,5,27847.98,Completed
+B01771,G0024,H023,2024-07-11,Standard,Travel Agent,3,7786.38,Completed
+B01772,G0306,H003,2024-05-27,Deluxe,Website,4,22293.12,Completed
+B01773,G0226,H018,2025-07-07,Deluxe,Phone,1,3797.03,Cancelled
+B01774,G0042,H004,2024-10-29,Standard,Walk-in,4,10267.66,Completed
+B01775,G0032,H004,2026-06-19,Standard,Mobile App,2,6016.95,Completed
+B01776,G0328,H011,2024-11-03,Standard,Website,2,5865.57,Completed
+B01777,G0253,H021,2025-05-04,Deluxe,Website,3,13498.35,Completed
+B01778,G0306,H012,2024-11-23,Standard,Travel Agent,5,13943.14,Completed
+B01779,G0320,H025,2025-12-22,Standard,Travel Agent,3,9790.71,No Stay Record
+B01780,G0211,H016,2026-04-02,Executive,Mobile App,10,65385.74,Completed
+B01781,G0188,H016,2024-03-29,Standard,Website,2,6202.88,Completed
+B01782,G0149,H004,2025-10-08,Deluxe,Travel Agent,2,9626.4,Completed
+B01783,G0120,H011,2024-02-05,Standard,Travel Agent,5,13357.94,Completed
+B01784,G0151,H004,2025-02-24,Standard,Website,5,15332.92,Cancelled
+B01785,G0284,H015,2026-07-03,Standard,Website,2,7930.26,Completed
+B01786,G0226,H018,2026-05-06,Deluxe,Website,3,13539.38,Completed
+B01787,G0321,H006,2025-05-17,Executive,Website,1,6885.81,Completed
+B01788,G0154,H014,2024-12-05,Standard,Website,5,15690.38,No Stay Record
+B01789,G0229,H008,2026-07-05,Standard,Travel Agent,5,18607.34,Completed
+B01790,G0239,H013,2026-03-02,Standard,Website,2,5996.25,Completed
+B01791,G0221,H016,2026-05-15,Standard,Mobile App,4,12632.63,No-show
+B01792,G0265,H006,2024-04-13,Standard,Travel Agent,7,24069.14,No Stay Record
+B01793,G0094,H016,2025-03-24,Standard,Travel Agent,1,2887.62,No Stay Record
+B01794,G0185,H012,2025-12-11,Deluxe,Website,3,12218.54,Completed
+B01795,G0036,H023,2026-04-06,Standard,Website,2,6368.13,Completed
+B01796,G0136,H016,2025-01-01,Standard,Walk-in,7,21930.11,No-show
+B01797,G0178,H001,2024-05-03,Standard,Mobile App,3,8496.81,Completed
+B01798,G0242,H012,2025-07-13,Deluxe,Mobile App,10,44690.76,Cancelled
+B01799,G0344,H014,2025-08-19,Standard,Website,1,3221.68,Completed
+B01800,G0226,H023,2026-04-08,Standard,Mobile App,3,7585.55,Completed
+B01801,G0274,H022,2025-06-21,Standard,Mobile App,2,8399.42,Completed
+B01802,G0182,H008,2024-11-23,Suite,Walk-in,1,9015.41,Completed
+B01803,G0239,H007,2025-05-05,Standard,Mobile App,3,10262.4,Completed
+B01804,G0026,H003,2026-08-06,Standard,Website,3,12741.15,Completed
+B01805,G0101,H016,2024-03-10,Deluxe,Phone,3,12118.26,Completed
+B01806,G0131,H014,2026-02-10,Suite,Mobile App,2,17091.42,Completed
+B01807,G0170,H025,2024-03-02,Standard,Walk-in,4,11985.81,Completed
+B01808,G0015,H024,2026-06-19,Executive,Mobile App,3,20101.21,Completed
+B01809,G0054,H005,2026-02-05,Deluxe,Phone,3,14892.28,Completed
+B01810,G0107,H025,2026-06-11,Deluxe,Website,3,15229.05,Completed
+B01811,G0348,H014,2024-03-17,Deluxe,Mobile App,3,15999.73,Completed
+B01812,G0122,H005,2026-03-06,Suite,Website,2,17172.69,Completed
+B01813,G0175,H011,2025-10-27,Standard,Mobile App,2,5471.4,Completed
+B01814,G0073,H017,2025-04-26,Deluxe,Travel Agent,5,29913.47,No-show
+B01815,G0232,H022,2025-07-27,Deluxe,Travel Agent,3,17433.0,Completed
+B01816,G0109,H023,2024-04-03,Deluxe,Website,3,13328.8,Completed
+B01817,G0078,H021,2024-09-14,Standard,Website,2,6795.53,Completed
+B01818,G0188,H011,2024-11-16,Executive,Mobile App,2,11719.04,Completed
+B01819,G0002,H011,2026-04-25,Deluxe,Mobile App,2,8450.08,Completed
+B01820,G0002,H007,2025-11-05,Suite,Walk-in,1,9668.42,Completed
+B01821,G0085,H007,2024-10-29,Deluxe,Mobile App,3,14574.89,Completed
+B01822,G0014,H015,2026-03-28,Deluxe,Website,4,25567.74,No Stay Record
+B01823,G0038,H008,2025-10-15,Standard,Travel Agent,5,15624.11,Cancelled
+B01824,G0123,H016,2025-10-25,Standard,Mobile App,4,12690.95,Cancelled
+B01825,G0293,H018,2025-04-15,Standard,Website,1,2607.1,No Stay Record
+B01826,G0211,H018,2025-05-21,Executive,Website,1,6801.18,Completed
+B01827,G0185,H016,2026-08-08,Deluxe,Phone,3,12212.84,Completed
+B01828,G0115,H014,2026-06-29,Standard,Website,2,7568.96,Completed
+B01829,G0339,H004,2025-09-01,Deluxe,Mobile App,1,3970.16,Cancelled
+B01830,G0139,H025,2025-01-05,Suite,Website,5,42893.25,Completed
+B01831,G0029,H018,2025-07-15,Standard,Travel Agent,7,21004.95,Completed
+B01832,G0233,H002,2024-07-28,Suite,Mobile App,1,7383.01,Completed
+B01833,G0041,H024,2025-10-01,Standard,Mobile App,2,5905.64,Completed
+B01834,G0124,H025,2025-08-07,Standard,Mobile App,5,15494.53,Completed
+B01835,G0183,H019,2026-05-21,Standard,Website,5,18275.74,Completed
+B01836,G0320,H018,2025-07-04,Deluxe,Phone,1,4557.48,Completed
+B01837,G0180,H016,2025-06-07,Standard,Website,2,5378.83,No-show
+B01838,G0265,H006,2025-09-16,Suite,Walk-in,2,15944.02,Completed
+B01839,G0350,H010,2025-11-18,Standard,Walk-in,5,16710.66,Completed
+B01840,G0052,H004,2024-08-25,Suite,Mobile App,2,14063.95,Completed
+B01841,G0105,H020,2026-05-30,Suite,Website,4,28538.47,Completed
+B01842,G0138,H016,2025-11-20,Standard,Walk-in,2,5069.0,Cancelled
+B01843,G0147,H020,2025-06-03,Standard,Mobile App,1,2621.16,Completed
+B01844,G0144,H020,2024-03-20,Suite,Travel Agent,1,7507.51,Completed
+B01845,G0327,H011,2024-08-11,Standard,Website,4,12595.67,Completed
+B01846,G0265,H020,2025-01-23,Suite,Phone,4,31224.82,Completed
+B01847,G0230,H023,2025-10-22,Standard,Travel Agent,1,2920.16,Completed
+B01848,G0117,H013,2025-01-03,Standard,Mobile App,2,5633.79,No Stay Record
+B01849,G0302,H009,2025-03-23,Standard,Website,7,25722.1,Completed
+B01850,G0344,H006,2024-06-10,Standard,Mobile App,3,10236.46,Completed
+B01851,G0302,H002,2024-07-19,Executive,Mobile App,4,22139.84,Completed
+B01852,G0001,H006,2026-07-26,Standard,Travel Agent,1,3039.06,Completed
+B01853,G0239,H009,2026-08-12,Deluxe,Website,5,27692.59,Completed
+B01854,G0015,H008,2025-02-07,Standard,Website,1,3693.72,Completed
+B01855,G0101,H002,2025-09-27,Deluxe,Travel Agent,5,23450.74,Completed
+B01856,G0021,H006,2026-01-28,Standard,Mobile App,2,6224.61,Completed
+B01857,G0227,H007,2024-01-18,Deluxe,Website,4,19174.98,Completed
+B01858,G0259,H006,2026-03-12,Deluxe,Travel Agent,3,14752.52,Cancelled
+B01859,G0041,H005,2024-07-02,Deluxe,Website,4,19454.67,Completed
+B01860,G0136,H025,2024-06-24,Standard,Walk-in,3,11138.21,Completed
+B01861,G0159,H005,2025-02-07,Standard,Mobile App,5,15867.15,Completed
+B01862,G0133,H012,2025-09-15,Deluxe,Website,2,7927.8,Completed
+B01863,G0045,H023,2024-04-22,Standard,Mobile App,4,10267.81,Completed
+B01864,G0146,H005,2025-01-21,Standard,Mobile App,4,14132.94,Completed
+B01865,G0276,H018,2026-04-24,Deluxe,Mobile App,3,14370.63,No Stay Record
+B01866,G0026,H012,2025-10-19,Suite,Mobile App,5,37548.74,Completed
+B01867,G0029,H017,2024-09-14,Executive,Website,5,38007.65,Completed
+B01868,G0128,H007,2026-04-22,Standard,Phone,5,15345.16,Completed
+B01869,G0342,H014,2026-07-14,Standard,Website,1,3376.05,Completed
+B01870,G0253,H001,2026-02-07,Standard,Travel Agent,4,11339.83,Completed
+B01871,G0257,H025,2025-08-27,Deluxe,Mobile App,2,9526.65,Completed
+B01872,G0131,H008,2024-01-17,Executive,Website,2,15267.63,Completed
+B01873,G0223,H007,2025-01-15,Deluxe,Mobile App,1,5634.63,No-show
+B01874,G0004,H004,2026-08-03,Standard,Website,2,5581.18,Completed
+B01875,G0239,H014,2025-10-31,Standard,Website,5,17146.14,Completed
+B01876,G0328,H016,2024-02-11,Standard,Website,2,5749.4,In Progress
+B01877,G0232,H004,2024-01-12,Standard,Travel Agent,2,5074.56,Cancelled
+B01878,G0320,H021,2025-07-11,Deluxe,Website,2,10899.51,Completed
+B01879,G0268,H012,2025-04-16,Deluxe,Website,1,4322.85,No Stay Record
+B01880,G0045,H015,2024-05-06,Suite,Mobile App,3,32637.35,Completed
+B01881,G0325,H024,2025-07-15,Deluxe,Mobile App,14,55173.95,Completed
+B01882,G0025,H013,2026-04-24,Standard,Travel Agent,4,11858.57,Completed
+B01883,G0193,H005,2024-05-27,Suite,Website,3,25725.36,Completed
+B01884,G0056,H002,2024-08-13,Standard,Website,1,2812.86,Completed
+B01885,G0005,H014,2025-10-17,Suite,Walk-in,2,18444.23,Completed
+B01886,G0147,H007,2026-07-27,Standard,Website,5,15964.55,Completed
+B01887,G0115,H003,2026-04-03,Standard,Walk-in,1,4067.53,Completed
+B01888,G0177,H003,2024-04-26,Deluxe,Walk-in,2,12360.54,Completed
+B01889,G0212,H016,2025-01-16,Executive,Website,3,20201.27,Completed
+B01890,G0015,H021,2025-07-05,Deluxe,Mobile App,3,16486.23,In Progress
+B01891,G0047,H017,2025-08-26,Deluxe,Walk-in,4,21964.33,Completed
+B01892,G0202,H001,2026-04-14,Standard,Website,7,19112.79,Completed
+B01893,G0124,H013,2026-01-11,Standard,Mobile App,5,13501.75,Completed
+B01894,G0270,H018,2025-01-29,Standard,Travel Agent,5,13470.58,Completed
+B01895,G0242,H005,2026-07-15,Executive,Travel Agent,3,21307.15,Completed
+B01896,G0313,H014,2025-02-13,Deluxe,Website,2,10464.74,No-show
+B01897,G0262,H022,2026-08-08,Standard,Website,5,19209.57,Completed
+B01898,G0148,H014,2026-04-14,Standard,Mobile App,1,3748.05,Completed
+B01899,G0254,H010,2025-10-28,Standard,Walk-in,3,11295.4,Completed
+B01900,G0106,H007,2025-08-25,Standard,Walk-in,2,6955.87,Completed
+B01901,G0117,H011,2024-06-17,Standard,Website,2,5156.03,Completed
+B01902,G0287,H003,2025-07-22,Suite,Website,3,31308.76,In Progress
+B01903,G0155,H023,2025-08-20,Deluxe,Phone,1,3966.45,No Stay Record
+B01904,G0290,H010,2024-05-16,Executive,Mobile App,4,31341.44,No-show
+B01905,G0302,H022,2024-12-31,Deluxe,Website,7,39285.7,Completed
+B01906,G0316,H019,2024-02-09,Standard,Website,1,3735.63,Completed
+B01907,G0331,H006,2026-05-12,Suite,Walk-in,3,25669.4,No-show
+B01908,G0149,H020,2024-10-25,Suite,Website,3,21029.72,Completed
+B01909,G0120,H020,2025-04-18,Suite,Website,4,30861.69,Completed
+B01910,G0215,H020,2025-05-23,Standard,Website,2,5514.12,Completed
+B01911,G0134,H023,2024-06-15,Deluxe,Mobile App,10,41017.19,Completed
+B01912,G0226,H023,2026-02-19,Suite,Mobile App,7,57674.63,In Progress
+B01913,G0265,H010,2026-05-17,Deluxe,Website,2,10663.42,Completed
+B01914,G0260,H003,2024-02-07,Standard,Walk-in,1,4377.51,Completed
+B01915,G0136,H005,2024-05-09,Deluxe,Website,2,9713.64,Completed
+B01916,G0064,H023,2025-01-08,Deluxe,Mobile App,7,31371.78,Completed
+B01917,G0149,H018,2025-11-18,Deluxe,Website,4,18881.48,Completed
+B01918,G0056,H002,2025-11-02,Standard,Mobile App,2,5108.48,No-show
+B01919,G0321,H009,2026-05-11,Standard,Walk-in,2,8694.72,No Stay Record
+B01920,G0124,H023,2026-03-13,Suite,Mobile App,5,40737.01,Completed
+B01921,G0058,H014,2025-12-25,Deluxe,Phone,4,22144.07,Completed
+B01922,G0011,H001,2024-07-07,Suite,Website,2,13849.56,Completed
+B01923,G0241,H011,2026-06-15,Standard,Walk-in,2,5885.49,Completed
+B01924,G0239,H007,2024-10-11,Deluxe,Mobile App,4,20971.5,No Stay Record
+B01925,G0123,H011,2025-12-29,Suite,Mobile App,1,7655.25,Completed
+B01926,G0027,H017,2026-04-24,Standard,Website,4,16975.2,Completed
+B01927,G0143,H009,2026-03-24,Deluxe,Walk-in,14,84215.58,Cancelled
+B01928,G0117,H007,2025-09-18,Standard,Phone,5,16746.95,Completed
+B01929,G0257,H019,2026-01-06,Deluxe,Mobile App,4,18062.21,Cancelled
+B01930,G0228,H001,2024-12-06,Standard,Mobile App,4,11408.65,Completed
+B01931,G0131,H014,2026-06-18,Executive,Walk-in,3,20342.32,Completed
+B01932,G0084,H019,2024-11-18,Standard,Website,7,25742.42,No-show
+B01933,G0350,H008,2026-04-16,Deluxe,Mobile App,2,8931.42,Completed
+B01934,G0158,H002,2024-08-22,Standard,Walk-in,2,5043.15,Completed
+B01935,G0260,H003,2024-02-18,Suite,Website,5,52868.46,Completed
+B01936,G0054,H001,2025-03-02,Deluxe,Phone,4,17808.08,Completed
+B01937,G0177,H025,2024-11-09,Deluxe,Website,14,66147.49,Completed
+B01938,G0012,H018,2025-11-08,Standard,Website,2,6424.99,Completed
+B01939,G0181,H024,2025-07-28,Standard,Mobile App,1,2999.56,Completed
+B01940,G0346,H011,2024-03-22,Deluxe,Phone,1,3916.37,Completed
+B01941,G0136,H024,2026-02-06,Standard,Travel Agent,4,11243.61,No-show
+B01942,G0014,H014,2026-07-16,Standard,Website,1,3743.22,Completed
+B01943,G0014,H018,2024-11-12,Deluxe,Mobile App,1,3943.35,No-show
+B01944,G0136,H001,2024-05-04,Executive,Website,4,26150.69,Cancelled
+B01945,G0061,H006,2024-10-03,Standard,Mobile App,1,3606.32,Completed
+B01946,G0009,H015,2026-06-21,Deluxe,Mobile App,3,18787.47,Completed
+B01947,G0278,H003,2026-03-16,Standard,Mobile App,1,4326.78,Completed
+B01948,G0161,H001,2026-01-12,Executive,Mobile App,10,65497.26,Completed
+B01949,G0114,H006,2024-03-05,Standard,Website,5,17076.76,Completed
+B01950,G0323,H025,2025-05-15,Deluxe,Website,5,27212.56,Completed
+B01951,G0043,H004,2025-03-18,Suite,Travel Agent,2,14128.21,Completed
+B01952,G0344,H021,2025-09-27,Deluxe,Mobile App,4,22679.34,Completed
+B01953,G0119,H008,2026-02-01,Suite,Phone,4,36793.5,Completed
+B01954,G0321,H013,2025-04-13,Standard,Mobile App,7,17818.26,No Stay Record
+B01955,G0226,H001,2025-06-26,Deluxe,Website,3,12513.49,Completed
+B01956,G0303,H014,2024-12-12,Deluxe,Website,2,10069.31,Completed
+B01957,G0350,H004,2024-05-17,Deluxe,Mobile App,1,3922.56,Completed
+B01958,G0113,H018,2026-05-06,Executive,Travel Agent,2,12674.84,Cancelled
+B01959,G0346,H021,2024-02-03,Standard,Website,5,16079.95,Completed
+B01960,G0136,H004,2026-05-29,Standard,Website,10,26158.44,No-show
+B01961,G0136,H013,2024-09-21,Executive,Website,5,34359.83,Completed
+B01962,G0123,H012,2025-06-27,Standard,Website,2,5071.83,Completed
+B01963,G0197,H011,2024-10-18,Standard,Website,1,2887.47,Completed
+B01964,G0058,H004,2025-09-05,Standard,Website,2,5507.3,Completed
+B01965,G0200,H004,2026-06-28,Standard,Website,5,13410.32,Completed
+B01966,G0197,H010,2024-10-10,Suite,Mobile App,3,29598.29,No-show
+B01967,G0280,H023,2026-04-11,Deluxe,Mobile App,4,16368.27,Cancelled
+B01968,G0307,H004,2026-01-05,Suite,Travel Agent,1,8472.82,Completed
+B01969,G0153,H003,2025-03-06,Deluxe,Website,1,5238.97,Completed
+B01970,G0116,H001,2025-08-25,Standard,Mobile App,2,5545.58,Completed
+B01971,G0101,H004,2025-07-08,Standard,Mobile App,3,9227.62,Cancelled
+B01972,G0073,H011,2024-03-24,Standard,Mobile App,3,9380.05,Completed
+B01973,G0020,H001,2025-10-07,Deluxe,Travel Agent,1,4554.75,Completed
+B01974,G0123,H022,2026-04-21,Deluxe,Phone,1,5887.61,No Stay Record
+B01975,G0104,H019,2024-10-06,Suite,Travel Agent,1,9176.48,No-show
+B01976,G0346,H014,2024-03-01,Standard,Travel Agent,1,3409.55,Completed
+B01977,G0201,H005,2024-12-18,Standard,Mobile App,7,22478.47,Completed
+B01978,G0124,H020,2024-09-12,Suite,Website,2,15931.27,Completed
+B01979,G0214,H001,2025-05-24,Executive,Mobile App,1,5779.4,Completed
+B01980,G0053,H019,2024-05-11,Standard,Mobile App,1,3527.87,Cancelled
+B01981,G0154,H023,2024-05-15,Standard,Phone,4,12127.51,No Stay Record
+B01982,G0237,H005,2026-07-19,Executive,Website,1,6376.99,Cancelled
+B01983,G0179,H023,2026-06-27,Standard,Travel Agent,2,5517.9,No-show
+B01984,G0140,H005,2025-04-02,Standard,Mobile App,1,3278.19,Completed
+B01985,G0350,H013,2025-02-24,Deluxe,Travel Agent,2,7983.25,Completed
+B01986,G0321,H005,2025-10-12,Standard,Mobile App,5,18412.01,Completed
+B01987,G0235,H008,2026-05-15,Deluxe,Phone,2,9545.53,Completed
+B01988,G0209,H015,2025-03-19,Standard,Travel Agent,5,20698.02,Completed
+B01989,G0234,H010,2026-01-26,Standard,Website,2,6415.45,No-show
+B01990,G0075,H014,2024-06-30,Suite,Mobile App,4,32437.86,No-show
+B01991,G0138,H012,2025-04-10,Standard,Website,1,3124.69,Completed
+B01992,G0014,H016,2026-05-09,Executive,Website,3,18171.58,No-show
+B01993,G0171,H001,2024-05-16,Suite,Mobile App,2,17199.35,No Stay Record
+B01994,G0197,H017,2025-07-18,Deluxe,Website,2,11340.7,Completed
+B01995,G0089,H023,2026-03-12,Standard,Walk-in,3,8211.46,Completed
+B01996,G0346,H001,2025-02-17,Standard,Phone,1,3149.14,Completed
+B01997,G0328,H008,2024-09-15,Suite,Travel Agent,3,27967.73,Completed
+B01998,G0267,H017,2026-03-29,Executive,Mobile App,10,73508.77,Completed
+B01999,G0192,H011,2024-01-21,Suite,Travel Agent,2,14779.86,Completed
+B02000,G0319,H007,2025-12-21,Standard,Travel Agent,4,13298.1,Completed
+B02001,G0051,H009,2026-03-28,Deluxe,Mobile App,3,19537.84,Completed
+B02002,G0287,H019,2026-03-26,Standard,Mobile App,3,11126.86,Completed
+B02003,G0048,H002,2024-11-28,Suite,Mobile App,4,30993.64,Completed
+B02004,G0288,H008,2025-08-30,Standard,Mobile App,4,12235.35,Completed
+B02005,G0106,H005,2026-07-06,Standard,Walk-in,1,3314.21,Completed
+B02006,G0320,H003,2026-04-04,Standard,Phone,3,12333.44,No Stay Record
+B02007,G0342,H024,2024-08-14,Standard,Mobile App,1,2528.19,Completed
+B02008,G0057,H014,2025-08-24,Standard,Website,3,10035.5,Completed
+B02009,G0164,H003,2024-08-02,Standard,Website,1,4193.96,No-show
+B02010,G0350,H020,2026-03-21,Deluxe,Mobile App,4,15305.52,Completed
+B02011,G0176,H018,2025-09-24,Standard,Travel Agent,4,12673.44,Cancelled
+B02012,G0316,H007,2025-05-16,Suite,Walk-in,1,9079.44,Completed
+B02013,G0220,H019,2024-08-22,Standard,Mobile App,2,6536.8,Completed
+B02014,G0136,H018,2025-04-08,Deluxe,Website,1,4438.57,Completed
+B02015,G0112,H022,2024-01-22,Standard,Website,1,4129.28,Completed
+B02016,G0076,H006,2026-01-20,Standard,Website,1,3354.27,Cancelled
+B02017,G0280,H015,2025-11-08,Standard,Website,1,4295.65,Completed
+B02018,G0136,H012,2024-07-28,Deluxe,Walk-in,2,9002.2,Completed
+B02019,G0184,H023,2024-10-12,Standard,Walk-in,3,7576.01,Completed
+B02020,G0180,H002,2025-09-22,Deluxe,Travel Agent,7,27257.65,No-show
+B02021,G0212,H006,2026-02-21,Standard,Website,1,3162.97,Completed
+B02022,G0317,H009,2025-03-30,Deluxe,Travel Agent,5,29494.38,No-show
+B02023,G0350,H019,2026-07-11,Suite,Walk-in,14,138965.87,Completed
+B02024,G0142,H020,2024-06-10,Deluxe,Mobile App,10,42261.31,Completed
+B02025,G0304,H015,2025-09-17,Standard,Website,1,4125.41,No Stay Record
+B02026,G0280,H001,2026-03-01,Standard,Website,4,11381.63,Completed
+B02027,G0211,H019,2024-08-02,Standard,Travel Agent,7,22143.54,Completed
+B02028,G0344,H018,2025-12-18,Executive,Website,3,20292.0,Completed
+B02029,G0074,H023,2025-08-17,Deluxe,Website,3,13037.93,Completed
+B02030,G0039,H005,2024-08-25,Standard,Website,5,17113.36,Completed
+B02031,G0316,H008,2024-03-16,Deluxe,Website,3,13728.88,Completed
+B02032,G0152,H011,2024-09-24,Deluxe,Walk-in,1,4295.03,Completed
+B02033,G0314,H007,2026-05-08,Standard,Travel Agent,4,12189.72,Completed
+B02034,G0321,H020,2024-05-31,Standard,Mobile App,3,7728.33,Completed
+B02035,G0023,H011,2026-02-25,Deluxe,Travel Agent,14,57883.92,Cancelled
+B02036,G0321,H025,2024-02-03,Standard,Website,3,8980.79,Completed
+B02037,G0155,H001,2026-07-09,Standard,Website,4,11863.71,Completed
+B02038,G0183,H003,2026-01-20,Deluxe,Mobile App,5,28838.31,No Stay Record
+B02039,G0237,H021,2026-08-06,Standard,Travel Agent,4,13892.89,Completed
+B02040,G0337,H005,2026-01-06,Executive,Website,4,31114.4,Completed
+B02041,G0009,H021,2026-05-21,Standard,Website,1,3424.41,No-show
+B02042,G0171,H020,2024-05-31,Deluxe,Mobile App,2,8656.67,Completed
+B02043,G0260,H003,2026-02-25,Standard,Walk-in,2,8038.03,In Progress
+B02044,G0268,H011,2024-02-13,Standard,Website,2,5076.75,Completed
+B02045,G0262,H002,2025-09-05,Standard,Website,2,5523.49,Completed
+B02046,G0053,H003,2024-12-15,Standard,Mobile App,3,11438.8,Completed
+B02047,G0116,H004,2025-07-30,Standard,Website,2,5358.98,Completed
+B02048,G0130,H012,2024-11-25,Deluxe,Mobile App,5,23021.98,Completed
+B02049,G0294,H024,2026-03-14,Standard,Travel Agent,3,7671.38,Completed
+B02050,G0107,H008,2024-07-31,Standard,Walk-in,3,10452.43,Completed
+B02051,G0079,H001,2026-03-16,Suite,Travel Agent,10,83552.93,Completed
+B02052,G0345,H006,2025-06-22,Standard,Website,5,18701.21,Completed
+B02053,G0003,H013,2026-07-17,Standard,Mobile App,7,22124.65,Cancelled
+B02054,G0350,H001,2026-01-26,Standard,Travel Agent,10,29706.44,Completed
+B02055,G0256,H016,2026-08-07,Deluxe,Phone,3,12530.98,No Stay Record
+B02056,G0305,H007,2026-02-21,Deluxe,Website,2,9304.55,Cancelled
+B02057,G0115,H005,2025-01-31,Deluxe,Mobile App,2,9344.22,Completed
+B02058,G0007,H021,2025-08-08,Deluxe,Travel Agent,2,9313.79,Completed
+B02059,G0271,H014,2024-09-05,Suite,Website,4,39338.6,Completed
+B02060,G0307,H007,2026-05-22,Standard,Phone,2,6710.37,Completed
+B02061,G0273,H013,2024-02-11,Standard,Phone,2,5536.55,No Stay Record
+B02062,G0056,H012,2026-02-07,Suite,Walk-in,1,7506.15,Completed
+B02063,G0277,H024,2024-11-26,Deluxe,Website,4,16354.1,No Stay Record
+B02064,G0283,H001,2026-06-20,Deluxe,Mobile App,2,9223.4,Cancelled
+B02065,G0247,H017,2026-01-05,Deluxe,Walk-in,3,19355.33,Completed
+B02066,G0281,H008,2026-03-01,Deluxe,Mobile App,3,15243.3,Completed
+B02067,G0313,H009,2024-07-01,Standard,Phone,2,8438.06,Completed
+B02068,G0233,H022,2024-03-04,Deluxe,Website,4,20891.77,Completed
+B02069,G0029,H010,2026-05-23,Standard,Walk-in,1,3605.53,Completed
+B02070,G0178,H007,2024-12-29,Suite,Website,2,19066.79,Completed
+B02071,G0029,H024,2025-02-08,Standard,Website,1,2586.2,Completed
+B02072,G0142,H015,2025-09-06,Deluxe,Travel Agent,4,23672.69,Completed
+B02073,G0142,H007,2025-09-13,Standard,Website,4,13521.89,Completed
+B02074,G0025,H013,2024-05-17,Deluxe,Phone,1,4206.98,Cancelled
+B02075,G0126,H024,2024-02-05,Standard,Website,4,12211.79,Completed
+B02076,G0040,H025,2025-05-23,Executive,Phone,1,8072.51,Completed
+B02077,G0295,H014,2026-06-19,Suite,Travel Agent,3,23950.64,Cancelled
+B02078,G0344,H006,2026-07-22,Standard,Website,5,17288.55,Completed
+B02079,G0028,H025,2024-12-08,Standard,Mobile App,5,17031.58,Completed
+B02080,G0344,H008,2024-01-14,Deluxe,Website,3,15229.86,Completed
+B02081,G0188,H010,2026-01-16,Suite,Mobile App,10,99738.1,Completed
+B02082,G0116,H001,2026-07-27,Suite,Travel Agent,2,15786.53,Completed
+B02083,G0029,H005,2024-12-20,Suite,Website,3,29261.51,Completed
+B02084,G0180,H021,2026-02-24,Suite,Website,3,25394.04,Completed
+B02085,G0288,H017,2025-05-24,Deluxe,Walk-in,3,18663.34,Completed
+B02086,G0265,H007,2025-02-21,Standard,Travel Agent,7,24322.38,Completed
+B02087,G0015,H005,2025-12-31,Standard,Mobile App,2,6638.18,Completed
+B02088,G0028,H009,2024-04-04,Executive,Travel Agent,5,39718.27,Completed
+B02089,G0140,H018,2025-06-16,Standard,Travel Agent,5,14806.67,Completed
+B02090,G0115,H008,2025-11-05,Deluxe,Mobile App,2,10880.23,Completed
+B02091,G0092,H017,2024-02-17,Deluxe,Website,1,6255.08,Completed
+B02092,G0109,H002,2024-01-19,Executive,Walk-in,1,6727.41,In Progress
+B02093,G0294,H013,2026-03-06,Standard,Mobile App,5,15269.58,Completed
+B02094,G0339,H005,2025-01-30,Deluxe,Website,7,33068.88,No Stay Record
+B02095,G0141,H025,2024-06-28,Standard,Walk-in,2,7297.54,Completed
+B02096,G0326,H018,2025-10-05,Standard,Mobile App,3,9339.61,Completed
+B02097,G0121,H025,2025-03-10,Deluxe,Walk-in,3,17038.43,Completed
+B02098,G0171,H009,2026-05-01,Standard,Phone,1,3716.61,Completed
+B02099,G0088,H001,2025-07-21,Suite,Phone,4,29569.57,Completed
+B02100,G0241,H016,2024-08-31,Suite,Walk-in,4,30964.56,Completed
+B02101,G0350,H002,2025-02-21,Standard,Mobile App,3,7820.69,In Progress
+B02102,G0227,H022,2024-04-14,Standard,Travel Agent,1,4209.99,Cancelled
+B02103,G0130,H012,2025-06-03,Executive,Mobile App,1,5834.02,Completed
+B02104,G0241,H006,2025-08-10,Executive,Travel Agent,2,13647.56,Completed
+B02105,G0047,H006,2026-04-06,Standard,Mobile App,3,11256.54,Completed
+B02106,G0321,H025,2025-03-06,Deluxe,Walk-in,5,26370.7,Completed
+B02107,G0180,H021,2026-03-23,Deluxe,Mobile App,4,21203.15,Completed
+B02108,G0155,H003,2026-02-22,Suite,Website,3,30341.28,Completed
+B02109,G0218,H021,2025-01-28,Executive,Website,2,13108.42,Completed
+B02110,G0236,H025,2024-06-24,Deluxe,Website,3,17004.73,Completed
+B02111,G0027,H006,2024-07-18,Suite,Website,5,48753.29,Completed
+B02112,G0258,H010,2024-08-16,Suite,Travel Agent,2,18425.32,Completed
+B02113,G0095,H014,2024-02-26,Deluxe,Website,3,13957.34,Completed
+B02114,G0265,H004,2025-10-17,Deluxe,Mobile App,7,31178.23,Completed
+B02115,G0302,H024,2024-06-27,Standard,Mobile App,14,37515.48,Completed
+B02116,G0294,H008,2026-07-10,Standard,Travel Agent,7,24574.6,Cancelled
+B02117,G0199,H017,2026-07-09,Standard,Walk-in,4,16892.18,Completed
+B02118,G0188,H001,2024-10-18,Suite,Phone,5,34854.42,No-show
+B02119,G0056,H023,2024-05-25,Deluxe,Mobile App,1,4624.81,Completed
+B02120,G0285,H005,2026-03-13,Standard,Travel Agent,3,9284.11,No-show
+B02121,G0104,H009,2025-11-07,Standard,Mobile App,3,11266.11,Completed
+B02122,G0180,H003,2026-06-11,Executive,Website,3,26981.5,No Stay Record
+B02123,G0110,H022,2024-04-10,Suite,Walk-in,4,44953.77,Completed
+B02124,G0053,H019,2024-11-17,Standard,Phone,1,3670.17,Completed
+B02125,G0238,H009,2026-03-06,Standard,Website,3,12489.7,Completed
+B02126,G0017,H017,2026-05-20,Standard,Walk-in,5,21098.84,No Stay Record
+B02127,G0276,H016,2025-12-27,Suite,Website,3,23140.68,Cancelled
+B02128,G0120,H013,2025-09-06,Executive,Mobile App,14,78052.46,Completed
+B02129,G0001,H013,2026-02-20,Deluxe,Website,3,13905.09,Completed
+B02130,G0184,H001,2025-04-15,Standard,Website,3,8845.34,No-show
+B02131,G0015,H003,2025-05-13,Standard,Mobile App,5,18665.83,No-show
+B02132,G0106,H014,2025-04-09,Suite,Walk-in,3,29681.84,Completed
+B02133,G0265,H021,2025-03-29,Standard,Website,4,12622.97,No Stay Record
+B02134,G0023,H009,2024-10-21,Standard,Mobile App,2,7390.38,No Stay Record
+B02135,G0311,H002,2024-06-15,Deluxe,Mobile App,1,4203.38,No-show
+B02136,G0001,H014,2026-06-02,Deluxe,Mobile App,2,10297.24,Completed
+B02137,G0097,H024,2024-04-04,Suite,Travel Agent,5,42401.52,Cancelled
+B02138,G0273,H002,2026-08-03,Executive,Mobile App,7,38501.34,No Stay Record
+B02139,G0120,H009,2026-03-07,Standard,Phone,4,14709.54,Completed
+B02140,G0035,H007,2025-08-25,Standard,Website,7,26332.35,Completed
+B02141,G0131,H012,2024-11-17,Deluxe,Website,2,9578.13,Completed
+B02142,G0104,H015,2024-04-21,Deluxe,Website,1,6353.95,Completed
+B02143,G0312,H022,2024-12-26,Standard,Mobile App,1,3534.41,Completed
+B02144,G0118,H008,2026-06-02,Suite,Phone,2,17999.7,Completed
+B02145,G0287,H019,2026-03-16,Executive,Mobile App,1,7164.06,Completed
+B02146,G0321,H022,2026-07-01,Deluxe,Website,3,18532.53,Completed
+B02147,G0151,H019,2024-06-21,Standard,Website,2,6790.16,Cancelled
+B02148,G0328,H004,2026-04-17,Standard,Website,1,2836.22,In Progress
+B02149,G0136,H009,2025-11-29,Suite,Mobile App,3,34636.78,Completed
+B02150,G0346,H015,2026-07-15,Deluxe,Mobile App,3,19342.99,Completed
+B02151,G0029,H001,2024-03-17,Suite,Mobile App,5,42133.75,Completed
+B02152,G0259,H018,2025-08-26,Suite,Website,1,7723.92,Completed
+B02153,G0180,H006,2025-11-07,Deluxe,Website,5,27161.32,Completed
+B02154,G0136,H020,2025-12-04,Standard,Travel Agent,5,13410.7,No-show
+B02155,G0239,H018,2026-04-22,Standard,Website,3,8701.37,Completed
+B02156,G0265,H014,2024-11-22,Standard,Website,4,15065.47,Completed
+B02157,G0002,H016,2024-01-24,Suite,Mobile App,4,30215.17,Completed
+B02158,G0065,H004,2025-11-28,Deluxe,Travel Agent,2,9530.21,No-show
+B02159,G0265,H013,2024-08-29,Deluxe,Walk-in,5,18981.17,Cancelled
+B02160,G0251,H001,2026-05-26,Standard,Website,3,7918.97,Completed
+B02161,G0346,H021,2024-08-17,Standard,Travel Agent,1,3298.51,Completed
+B02162,G0280,H022,2026-06-13,Standard,Travel Agent,3,11559.04,Completed
+B02163,G0344,H022,2024-04-17,Standard,Mobile App,4,15699.77,No Stay Record
+B02164,G0265,H006,2026-02-27,Standard,Mobile App,2,6604.58,Completed
+B02165,G0116,H025,2025-04-12,Deluxe,Website,3,16252.85,Completed
+B02166,G0037,H008,2025-10-25,Standard,Mobile App,2,6850.39,Completed
+B02167,G0286,H006,2024-01-17,Standard,Walk-in,5,18165.33,Completed
+B02168,G0241,H023,2025-09-11,Deluxe,Travel Agent,3,14411.28,Completed
+B02169,G0015,H023,2026-04-05,Deluxe,Mobile App,2,7832.98,Completed
+B02170,G0131,H020,2026-06-22,Standard,Travel Agent,3,8881.98,No Stay Record
+B02171,G0344,H003,2025-10-24,Standard,Mobile App,3,11589.32,Completed
+B02172,G0180,H023,2024-10-10,Deluxe,Website,7,28189.31,No Stay Record
+B02173,G0150,H013,2026-03-10,Standard,Mobile App,3,9601.43,No-show
+B02174,G0161,H001,2024-07-10,Executive,Mobile App,2,11033.98,Completed
+B02175,G0078,H003,2025-09-20,Deluxe,Travel Agent,2,12024.99,Completed
+B02176,G0132,H013,2025-05-19,Deluxe,Walk-in,3,12714.86,Completed
+B02177,G0133,H023,2025-05-24,Suite,Walk-in,1,7717.72,Cancelled
+B02178,G0016,H016,2024-07-19,Executive,Website,3,17632.14,Completed
+B02179,G0282,H001,2025-06-20,Standard,Website,3,8058.71,Cancelled
+B02180,G0146,H023,2024-02-23,Standard,Website,7,19405.75,Cancelled
+B02181,G0302,H013,2025-02-03,Deluxe,Website,2,7640.46,Completed
+B02182,G0316,H004,2025-11-20,Standard,Walk-in,1,3042.53,Completed
+B02183,G0079,H012,2026-05-22,Standard,Website,3,8527.44,Completed
+B02184,G0246,H007,2026-07-13,Standard,Walk-in,3,9380.94,Completed
+B02185,G0169,H021,2024-09-09,Executive,Travel Agent,4,31482.94,Completed
+B02186,G0321,H013,2026-03-19,Suite,Website,7,54418.64,Completed
+B02187,G0082,H019,2026-07-12,Executive,Website,1,6512.9,Completed
+B02188,G0257,H011,2025-11-27,Standard,Travel Agent,4,12690.05,Completed
+B02189,G0230,H011,2024-07-01,Standard,Phone,1,3182.25,Completed
+B02190,G0115,H023,2025-07-09,Standard,Mobile App,4,11116.15,Cancelled
+B02191,G0053,H017,2024-08-16,Standard,Travel Agent,2,6903.26,Completed
+B02192,G0242,H016,2025-10-23,Deluxe,Phone,7,30566.33,Completed
+B02193,G0271,H020,2024-01-17,Standard,Mobile App,4,12389.61,No Stay Record
+B02194,G0120,H001,2024-08-17,Standard,Mobile App,1,2992.8,Completed
+B02195,G0241,H019,2025-06-08,Standard,Walk-in,7,24278.62,Completed
+B02196,G0138,H002,2024-06-17,Standard,Walk-in,2,5370.43,Completed
+B02197,G0265,H002,2026-03-23,Standard,Mobile App,2,5163.49,Completed
+B02198,G0074,H015,2024-10-27,Standard,Walk-in,1,3633.4,Completed
+B02199,G0321,H012,2024-06-26,Deluxe,Website,2,9088.47,Completed
+B02200,G0113,H004,2026-05-14,Standard,Mobile App,5,12760.27,Completed
+B02201,G0132,H009,2025-09-27,Executive,Website,5,44904.3,Completed
+B02202,G0020,H025,2024-10-17,Suite,Website,2,17950.6,Completed
+B02203,G0040,H017,2025-09-22,Executive,Website,3,24926.07,Completed
+B02204,G0188,H020,2024-03-02,Deluxe,Website,3,12195.8,Completed
+B02205,G0103,H008,2026-02-28,Suite,Mobile App,5,43678.25,Completed
+B02206,G0309,H005,2024-06-15,Executive,Mobile App,7,54216.89,Completed
+B02207,G0008,H002,2025-03-02,Executive,Walk-in,3,18069.81,Completed
+B02208,G0136,H015,2026-02-11,Deluxe,Website,5,26690.88,Completed
+B02209,G0123,H011,2025-12-24,Deluxe,Phone,7,28515.16,Completed
+B02210,G0009,H024,2025-12-03,Deluxe,Phone,4,16452.77,Completed
+B02211,G0048,H020,2025-12-30,Standard,Mobile App,2,5900.14,Cancelled
+B02212,G0145,H003,2024-05-01,Suite,Mobile App,2,19054.24,Completed
+B02213,G0180,H002,2024-09-10,Standard,Walk-in,2,5361.4,Cancelled
+B02214,G0141,H008,2025-10-24,Standard,Website,3,10967.18,Cancelled
+B02215,G0190,H011,2024-08-30,Suite,Website,1,7387.37,In Progress
+B02216,G0224,H017,2024-02-04,Standard,Mobile App,3,10801.82,Completed
+B02217,G0004,H010,2025-10-31,Standard,Walk-in,3,9870.04,Completed
+B02218,G0164,H020,2025-08-23,Executive,Mobile App,3,20026.54,Completed
+B02219,G0346,H014,2024-08-15,Standard,Mobile App,2,7515.7,Completed
+B02220,G0188,H014,2025-10-20,Standard,Website,2,6798.5,Completed
+B02221,G0257,H023,2026-01-26,Standard,Mobile App,1,3191.08,Completed
+B02222,G0117,H007,2025-06-22,Suite,Website,3,29313.56,Completed
+B02223,G0284,H007,2025-12-24,Suite,Website,3,29727.13,Completed
+B02224,G0283,H001,2026-03-26,Deluxe,Mobile App,1,4555.21,Completed
+B02225,G0188,H003,2026-06-25,Deluxe,Mobile App,3,16296.15,Completed
+B02226,G0349,H015,2026-08-03,Standard,Mobile App,4,15247.33,Completed
+B02227,G0049,H003,2025-12-24,Deluxe,Website,1,5640.73,Completed
+B02228,G0009,H011,2026-04-10,Standard,Phone,3,8117.82,Completed
+B02229,G0283,H013,2024-10-20,Standard,Mobile App,1,2619.71,Completed
+B02230,G0295,H017,2024-04-24,Suite,Walk-in,4,40620.61,Completed
+B02231,G0045,H018,2025-11-04,Standard,Website,1,3128.32,Completed
+B02232,G0103,H015,2026-07-28,Executive,Mobile App,1,8276.62,Completed
+B02233,G0009,H007,2025-07-29,Standard,Travel Agent,1,3439.86,Completed
+B02234,G0115,H006,2026-07-14,Executive,Phone,2,13354.81,Completed
+B02235,G0283,H019,2026-01-15,Executive,Website,2,13350.02,Completed
+B02236,G0188,H024,2024-04-13,Standard,Website,5,12863.77,Completed
+B02237,G0125,H008,2024-11-06,Deluxe,Website,7,34042.41,In Progress
+B02238,G0135,H023,2026-03-16,Executive,Travel Agent,5,31051.23,Completed
+B02239,G0001,H018,2024-11-23,Executive,Website,1,6487.18,Completed
+B02240,G0116,H024,2025-04-19,Deluxe,Mobile App,1,4192.74,Completed
+B02241,G0241,H001,2024-09-10,Deluxe,Website,2,9262.6,Completed
+B02242,G0348,H016,2026-03-04,Deluxe,Travel Agent,1,4249.17,Completed
+B02243,G0314,H019,2026-04-24,Standard,Website,1,3031.32,Completed
+B02244,G0010,H011,2024-02-26,Standard,Walk-in,2,5777.8,Completed
+B02245,G0322,H024,2025-05-24,Standard,Mobile App,7,19241.7,Completed
+B02246,G0286,H018,2025-08-16,Executive,Mobile App,1,5442.12,Cancelled
+B02247,G0286,H025,2025-11-22,Executive,Website,2,15325.38,No-show
+B02248,G0161,H002,2026-01-13,Deluxe,Website,5,20292.89,Cancelled
+B02249,G0139,H016,2025-07-21,Deluxe,Phone,5,21622.78,Completed
+B02250,G0116,H019,2025-06-02,Standard,Travel Agent,4,14280.03,Completed
+B02251,G0025,H012,2026-06-18,Deluxe,Mobile App,2,8683.48,Completed
+B02252,G0089,H025,2026-01-21,Suite,Walk-in,1,8003.36,Completed
+B02253,G0097,H008,2024-11-05,Executive,Mobile App,5,39428.39,Completed
+B02254,G0176,H011,2026-07-25,Standard,Website,5,13170.52,Completed
+B02255,G0276,H024,2026-01-19,Deluxe,Phone,1,4597.89,Completed
+B02256,G0170,H019,2025-10-20,Standard,Phone,7,25147.53,Completed
+B02257,G0020,H001,2025-11-10,Standard,Website,2,6255.0,No Stay Record
+B02258,G0345,H007,2025-06-07,Standard,Walk-in,7,24148.81,Completed
+B02259,G0342,H003,2025-04-26,Standard,Mobile App,1,4348.18,Cancelled
+B02260,G0287,H013,2025-08-23,Standard,Website,1,2665.07,No Stay Record
+B02261,G0350,H022,2024-04-30,Executive,Phone,2,17758.85,Completed
+B02262,G0199,H002,2024-05-22,Standard,Travel Agent,4,10404.61,Completed
+B02263,G0346,H013,2025-01-26,Standard,Walk-in,1,2952.26,Completed
+B02264,G0029,H015,2024-02-02,Standard,Website,4,15723.82,Completed
+B02265,G0131,H008,2025-03-24,Standard,Mobile App,4,12016.72,Completed
+B02266,G0087,H007,2025-08-08,Standard,Website,3,10557.12,Cancelled
+B02267,G0073,H021,2025-04-11,Suite,Walk-in,4,32777.12,Completed
+B02268,G0055,H010,2026-02-21,Standard,Website,1,3434.83,Completed
+B02269,G0234,H021,2025-09-16,Deluxe,Phone,5,25872.98,No-show
+B02270,G0286,H005,2024-11-30,Standard,Website,1,3667.43,Completed
+B02271,G0213,H007,2025-09-22,Deluxe,Mobile App,10,53544.3,Completed
+B02272,G0057,H003,2026-05-09,Suite,Travel Agent,1,11553.29,Completed
+B02273,G0296,H022,2026-07-18,Deluxe,Website,4,23895.92,Completed
+B02274,G0239,H001,2026-04-23,Suite,Website,2,14032.05,Completed
+B02275,G0136,H014,2024-07-14,Executive,Mobile App,3,21172.93,Completed
+B02276,G0255,H005,2026-02-19,Standard,Website,7,25950.21,No-show
+B02277,G0101,H005,2026-03-08,Standard,Phone,7,23257.86,Completed
+B02278,G0124,H020,2025-01-05,Standard,Website,3,7686.65,Completed
+B02279,G0332,H020,2025-09-05,Standard,Travel Agent,10,28218.55,Completed
+B02280,G0115,H001,2026-07-22,Standard,Website,5,14458.67,Completed
+B02281,G0167,H004,2026-07-11,Standard,Website,5,15497.19,Completed
+B02282,G0321,H021,2025-12-01,Deluxe,Website,4,19256.32,Completed
+B02283,G0265,H002,2024-09-12,Standard,Mobile App,7,19627.15,Cancelled
+B02284,G0023,H019,2025-05-31,Executive,Mobile App,2,15905.37,Completed
+B02285,G0057,H020,2024-11-11,Standard,Mobile App,4,12874.51,No Stay Record
+B02286,G0002,H010,2025-01-15,Standard,Website,2,6739.45,Cancelled
+B02287,G0239,H005,2024-04-18,Suite,Website,2,16419.23,No-show
+B02288,G0155,H002,2026-04-14,Suite,Travel Agent,3,20467.86,Completed
+B02289,G0053,H024,2024-01-28,Suite,Mobile App,1,7497.45,Completed
+B02290,G0345,H003,2026-02-20,Deluxe,Mobile App,1,5159.55,Completed
+B02291,G0190,H024,2024-08-11,Deluxe,Mobile App,1,3812.01,Completed
+B02292,G0095,H004,2026-01-07,Executive,Travel Agent,2,11386.46,No Stay Record
+B02293,G0180,H014,2024-10-17,Deluxe,Website,2,9488.73,Completed
+B02294,G0258,H002,2024-03-22,Suite,Website,10,85385.39,Completed
+B02295,G0029,H010,2025-05-18,Standard,Mobile App,1,3135.95,Completed
+B02296,G0105,H019,2025-11-23,Standard,Website,5,17661.39,Completed
+B02297,G0295,H014,2025-04-24,Deluxe,Mobile App,3,14141.56,Completed
+B02298,G0162,H001,2026-02-16,Standard,Phone,5,15319.52,Cancelled
+B02299,G0199,H013,2025-09-13,Standard,Walk-in,7,22157.65,Completed
+B02300,G0150,H013,2025-11-20,Standard,Website,2,5129.7,Cancelled
+B02301,G0015,H005,2025-04-04,Deluxe,Mobile App,1,5674.4,In Progress
+B02302,G0063,H014,2025-02-16,Standard,Website,2,6920.75,Completed
+B02303,G0154,H003,2026-02-12,Suite,Website,3,32639.0,Completed
+B02304,G0078,H009,2024-05-07,Standard,Travel Agent,2,7303.65,Completed
+B02305,G0015,H003,2026-02-17,Suite,Mobile App,4,43936.58,Completed
+B02306,G0313,H009,2025-12-14,Deluxe,Website,3,18454.31,Completed
+B02307,G0350,H006,2024-11-20,Standard,Mobile App,3,10922.61,Completed
+B02308,G0288,H021,2025-02-11,Suite,Walk-in,7,61872.57,Completed
+B02309,G0316,H017,2025-09-12,Executive,Mobile App,3,23247.82,Completed
+B02310,G0095,H015,2025-08-27,Deluxe,Walk-in,2,11871.08,No Stay Record
+B02311,G0346,H004,2024-10-26,Standard,Mobile App,1,2671.4,Completed
+B02312,G0073,H002,2024-10-20,Deluxe,Mobile App,2,9304.92,Completed
+B02313,G0344,H011,2026-02-19,Standard,Website,4,11523.09,Completed
+B02314,G0350,H020,2025-08-28,Standard,Mobile App,1,2947.38,Completed
+B02315,G0265,H001,2026-04-06,Standard,Walk-in,2,6276.79,Completed
+B02316,G0350,H022,2026-05-18,Standard,Website,1,3865.83,Completed
+B02317,G0209,H018,2026-07-14,Suite,Website,2,16653.85,Completed
+B02318,G0101,H022,2025-11-07,Deluxe,Mobile App,3,16534.06,Completed
+B02319,G0151,H018,2026-05-20,Executive,Travel Agent,2,12853.04,Completed
+B02320,G0223,H020,2026-02-07,Deluxe,Mobile App,5,22995.21,Completed
+B02321,G0028,H005,2025-04-04,Suite,Website,2,16029.18,Completed
+B02322,G0234,H017,2026-02-09,Deluxe,Phone,7,41065.74,Completed
+B02323,G0350,H003,2026-04-14,Executive,Phone,7,55750.75,No-show
+B02324,G0072,H006,2024-05-21,Suite,Mobile App,5,43763.81,Completed
+B02325,G0288,H024,2025-09-20,Executive,Mobile App,2,12320.54,No Stay Record
+B02326,G0327,H001,2025-03-24,Deluxe,Website,1,4347.1,Completed
+B02327,G0342,H016,2025-03-04,Standard,Travel Agent,5,13229.4,In Progress
+B02328,G0346,H013,2024-07-12,Deluxe,Website,2,9165.68,No Stay Record
+B02329,G0188,H003,2025-11-15,Executive,Mobile App,3,27032.91,No Stay Record
+B02330,G0350,H006,2024-10-03,Deluxe,Mobile App,7,32527.54,Completed
+B02331,G0278,H019,2026-04-03,Executive,Travel Agent,5,37741.56,Cancelled
+B02332,G0061,H009,2024-02-21,Standard,Mobile App,4,14693.74,Completed
+B02333,G0171,H003,2026-03-20,Suite,Mobile App,2,18584.51,Completed
+B02334,G0265,H018,2026-07-10,Deluxe,Website,2,9436.9,No Stay Record
+B02335,G0098,H018,2025-12-08,Deluxe,Website,2,7784.72,Completed
+B02336,G0241,H015,2026-08-11,Deluxe,Walk-in,3,18169.2,In Progress
+B02337,G0251,H010,2025-08-01,Deluxe,Walk-in,7,37311.34,Completed
+B02338,G0062,H020,2024-10-16,Standard,Mobile App,4,12699.56,Completed
+B02339,G0206,H001,2025-11-27,Standard,Mobile App,1,2830.76,Completed
+B02340,G0283,H018,2024-11-07,Standard,Mobile App,1,3173.39,Completed
+B02341,G0180,H025,2026-04-20,Standard,Mobile App,2,6850.37,Completed
+B02342,G0005,H017,2025-07-10,Executive,Phone,4,31545.89,Completed
+B02343,G0003,H018,2025-11-20,Deluxe,Website,1,4237.7,Completed
+B02344,G0130,H013,2024-09-21,Deluxe,Phone,4,16989.73,No Stay Record
+B02345,G0337,H003,2025-08-12,Standard,Mobile App,1,3712.7,Completed
+B02346,G0089,H004,2026-03-01,Deluxe,Travel Agent,4,16622.54,Completed
+B02347,G0239,H020,2026-02-12,Deluxe,Website,5,19974.0,No-show
+B02348,G0086,H004,2026-02-12,Standard,Mobile App,2,5040.59,Completed
+B02349,G0121,H008,2024-07-10,Standard,Website,3,9154.71,Completed
+B02350,G0315,H025,2024-12-06,Suite,Website,1,9970.47,In Progress
+B02351,G0270,H025,2025-06-12,Standard,Website,1,3054.02,Completed
+B02352,G0032,H021,2026-02-01,Standard,Website,2,5993.88,No Stay Record
+B02353,G0148,H014,2025-08-03,Standard,Website,4,13494.33,No Stay Record
+B02354,G0012,H024,2026-07-22,Standard,Mobile App,4,11744.73,Completed
+B02355,G0174,H025,2026-05-30,Deluxe,Website,3,16754.57,Completed
+B02356,G0250,H013,2024-01-03,Deluxe,Mobile App,1,3863.6,Completed
+B02357,G0044,H014,2026-07-03,Deluxe,Phone,4,22003.32,Completed
+B02358,G0114,H006,2025-09-29,Executive,Mobile App,7,51367.89,Completed
+B02359,G0139,H022,2025-09-23,Deluxe,Walk-in,2,13066.93,Completed
+B02360,G0333,H023,2026-06-06,Deluxe,Mobile App,7,29261.54,Completed
+B02361,G0350,H023,2024-11-15,Suite,Website,2,14479.57,Completed
+B02362,G0015,H022,2025-06-18,Standard,Website,1,3997.55,Completed
+B02363,G0280,H002,2024-07-03,Suite,Travel Agent,14,100967.91,Completed
+B02364,G0135,H023,2026-04-03,Standard,Website,3,8447.21,Completed
+B02365,G0136,H002,2026-01-15,Standard,Mobile App,4,11634.67,Completed
+B02366,G0277,H007,2025-05-15,Standard,Website,10,35085.33,In Progress
+B02367,G0332,H017,2024-04-12,Deluxe,Website,3,17045.96,Cancelled
+B02368,G0344,H002,2024-01-08,Standard,Travel Agent,3,9254.69,No-show
+B02369,G0212,H017,2024-11-01,Executive,Website,1,9221.84,Completed
+B02370,G0130,H022,2025-01-19,Suite,Travel Agent,4,42398.87,No Stay Record
+B02371,G0287,H014,2026-01-18,Deluxe,Website,4,19140.72,Completed
+B02372,G0101,H010,2024-01-15,Standard,Walk-in,3,10018.79,Completed
+B02373,G0205,H001,2025-07-04,Deluxe,Travel Agent,2,8229.76,Completed
+B02374,G0130,H007,2024-08-14,Suite,Walk-in,1,8254.52,Completed
+B02375,G0245,H012,2026-05-27,Standard,Mobile App,2,5223.13,Completed
+B02376,G0094,H006,2025-10-10,Suite,Website,2,16409.66,Completed
+B02377,G0072,H011,2025-10-09,Deluxe,Website,7,26527.3,In Progress
+B02378,G0332,H022,2026-08-12,Standard,Walk-in,1,3572.05,Completed
+B02379,G0035,H025,2025-08-11,Suite,Mobile App,5,47501.82,Completed
+B02380,G0182,H010,2025-04-30,Standard,Travel Agent,3,9887.58,Completed
+B02381,G0086,H003,2025-04-07,Standard,Travel Agent,1,3781.83,Completed
+B02382,G0014,H017,2026-05-22,Suite,Website,4,43242.06,Completed
+B02383,G0014,H001,2024-03-02,Suite,Phone,1,7639.85,No-show
+B02384,G0067,H013,2025-06-12,Deluxe,Mobile App,3,11957.03,Completed
+B02385,G0318,H006,2024-03-22,Deluxe,Walk-in,2,11227.14,Completed
+B02386,G0110,H001,2026-07-07,Executive,Website,1,6477.42,Cancelled
+B02387,G0344,H009,2026-03-22,Suite,Mobile App,2,19111.1,Completed
+B02388,G0215,H006,2024-04-23,Standard,Mobile App,2,7202.26,Completed
+B02389,G0151,H011,2025-05-05,Standard,Website,3,8370.33,No Stay Record
+B02390,G0214,H018,2026-02-09,Standard,Mobile App,10,29648.91,Completed
+B02391,G0188,H009,2025-01-12,Executive,Website,1,8714.37,Completed
+B02392,G0278,H017,2026-01-12,Standard,Website,4,17440.44,Cancelled
+B02393,G0110,H002,2024-10-01,Standard,Phone,2,5953.95,Completed
+B02394,G0127,H021,2024-10-19,Deluxe,Travel Agent,5,27539.93,Completed
+B02395,G0321,H004,2024-03-19,Standard,Website,7,22465.15,Completed
+B02396,G0343,H025,2026-06-12,Deluxe,Travel Agent,4,20276.25,Completed
+B02397,G0321,H024,2025-09-27,Suite,Website,2,16400.83,Completed
+B02398,G0147,H007,2026-02-21,Standard,Website,3,10760.12,No Stay Record
+B02399,G0286,H006,2025-05-16,Standard,Walk-in,3,9861.22,Completed
+B02400,G0171,H003,2024-06-22,Suite,Mobile App,1,10564.4,Completed
+B02401,G0180,H020,2024-11-11,Suite,Phone,5,36139.97,No-show
+B02402,G0077,H021,2026-01-01,Standard,Mobile App,14,52949.95,Completed
+B02403,G0221,H024,2024-11-28,Deluxe,Walk-in,2,9436.97,Completed
+B02404,G0071,H008,2025-09-05,Suite,Website,5,49374.4,Completed
+B02405,G0122,H021,2026-03-17,Deluxe,Mobile App,4,19805.86,Completed
+B02406,G0316,H017,2025-04-30,Standard,Walk-in,5,18779.82,Cancelled
+B02407,G0078,H009,2024-06-25,Standard,Walk-in,10,36762.93,No-show
+B02408,G0027,H002,2025-03-13,Suite,Website,3,22284.18,Completed
+B02409,G0025,H016,2024-03-08,Deluxe,Website,4,17440.38,Completed
+B02410,G0341,H021,2024-01-16,Deluxe,Travel Agent,5,26449.66,Completed
+B02411,G0183,H021,2026-03-02,Deluxe,Website,2,10165.6,Completed
+B02412,G0143,H018,2025-07-11,Deluxe,Walk-in,3,12680.59,Completed
+B02413,G0296,H017,2026-07-02,Deluxe,Website,5,30634.88,Completed
+B02414,G0309,H010,2024-03-03,Executive,Website,3,19821.41,Completed
+B02415,G0122,H004,2025-05-05,Standard,Mobile App,1,2783.79,Cancelled
+B02416,G0263,H003,2024-03-13,Suite,Phone,3,34910.83,Completed
+B02417,G0283,H009,2026-06-01,Standard,Website,1,3957.22,Completed
+B02418,G0243,H019,2024-08-19,Standard,Mobile App,2,7256.16,Completed
+B02419,G0058,H004,2024-06-03,Executive,Travel Agent,3,17963.54,Completed
+B02420,G0320,H006,2026-05-14,Executive,Mobile App,14,102021.27,No-show
+B02421,G0196,H002,2025-06-11,Deluxe,Mobile App,1,3932.99,Cancelled
+B02422,G0110,H004,2024-02-15,Standard,Website,5,12656.97,Completed
+B02423,G0148,H017,2025-12-09,Standard,Mobile App,1,4293.56,No-show
+B02424,G0014,H021,2025-06-04,Deluxe,Walk-in,7,37092.13,Completed
+B02425,G0050,H013,2026-01-02,Standard,Mobile App,5,13262.73,Cancelled
+B02426,G0280,H003,2025-01-27,Standard,Walk-in,2,7907.37,Completed
+B02427,G0001,H011,2026-08-08,Deluxe,Mobile App,1,4315.85,Cancelled
+B02428,G0146,H016,2024-02-18,Standard,Travel Agent,4,11620.93,Completed
+B02429,G0188,H007,2024-05-21,Standard,Mobile App,14,45289.16,Completed
+B02430,G0017,H004,2025-11-23,Standard,Website,4,10127.32,Completed
+B02431,G0348,H025,2026-05-05,Standard,Website,2,7294.54,No-show
+B02432,G0088,H024,2024-12-03,Deluxe,Mobile App,1,3800.52,No-show
+B02433,G0116,H002,2025-12-06,Standard,Phone,3,8446.37,Completed
+B02434,G0116,H003,2024-04-04,Standard,Mobile App,7,25983.54,Completed
+B02435,G0090,H023,2024-03-29,Standard,Walk-in,14,37483.0,Completed
+B02436,G0001,H001,2024-10-15,Suite,Mobile App,1,7901.47,Completed
+B02437,G0270,H009,2026-04-28,Suite,Mobile App,3,27655.09,No-show
+B02438,G0346,H018,2026-03-02,Suite,Mobile App,3,21904.88,Completed
+B02439,G0087,H013,2024-05-24,Deluxe,Mobile App,3,11841.81,Completed
+B02440,G0250,H015,2025-09-13,Suite,Mobile App,3,31808.93,Completed
+B02441,G0273,H021,2025-06-16,Deluxe,Mobile App,14,73901.1,No-show
+B02442,G0316,H020,2025-05-11,Standard,Website,5,14100.64,Completed
+B02443,G0147,H015,2025-01-06,Suite,Mobile App,7,64677.22,No-show
+B02444,G0116,H008,2025-08-31,Standard,Phone,1,3701.45,In Progress
+B02445,G0122,H012,2026-02-21,Deluxe,Phone,3,13101.06,Completed
+B02446,G0265,H006,2026-06-12,Standard,Website,1,3679.65,Completed
+B02447,G0299,H005,2026-06-22,Executive,Travel Agent,2,14551.16,Completed
+B02448,G0069,H015,2024-04-30,Deluxe,Website,1,6208.88,Completed
+B02449,G0134,H010,2025-05-14,Standard,Website,1,3421.14,Completed
+B02450,G0325,H021,2026-03-27,Deluxe,Website,3,15582.48,Completed
+B02451,G0295,H014,2024-06-12,Standard,Website,3,10104.11,Completed
+B02452,G0350,H019,2025-06-08,Standard,Website,4,15184.2,Completed
+B02453,G0277,H024,2025-01-01,Deluxe,Website,1,4644.47,Cancelled
+B02454,G0136,H022,2024-12-20,Standard,Mobile App,5,18654.25,No Stay Record
+B02455,G0221,H017,2026-03-09,Standard,Walk-in,1,4231.23,Completed
+B02456,G0248,H016,2025-01-10,Suite,Travel Agent,1,8126.84,Completed
+B02457,G0029,H021,2024-03-05,Standard,Phone,7,23185.87,Completed
+B02458,G0199,H015,2024-02-24,Standard,Walk-in,2,8500.44,Completed
+B02459,G0265,H017,2024-06-30,Standard,Mobile App,2,8227.41,Cancelled
+B02460,G0065,H009,2026-03-17,Standard,Website,3,12981.43,No-show
+B02461,G0286,H017,2026-04-16,Standard,Travel Agent,4,14624.13,No-show
+B02462,G0216,H014,2024-05-19,Standard,Phone,3,11228.39,Completed
+B02463,G0344,H012,2026-03-01,Standard,Website,4,12720.32,No-show
+B02464,G0015,H023,2026-05-19,Suite,Website,1,7447.13,Completed
+B02465,G0103,H020,2026-01-26,Standard,Mobile App,5,16033.69,Completed
+B02466,G0226,H003,2026-02-21,Standard,Mobile App,4,13874.9,Cancelled
+B02467,G0115,H008,2025-12-01,Executive,Walk-in,2,15649.69,Completed
+B02468,G0265,H007,2024-05-19,Standard,Mobile App,5,17319.77,Completed
+B02469,G0279,H001,2025-11-27,Standard,Mobile App,7,21706.89,Completed
+B02470,G0036,H003,2026-07-14,Suite,Mobile App,2,21988.02,Completed
+B02471,G0186,H008,2025-10-27,Suite,Website,3,27003.51,Completed
+B02472,G0183,H018,2026-05-31,Deluxe,Walk-in,2,7836.16,No-show
+B02473,G0133,H009,2024-09-20,Executive,Travel Agent,2,17677.43,Completed
+B02474,G0339,H024,2025-10-01,Deluxe,Website,3,13875.04,Completed
+B02475,G0304,H018,2026-04-10,Standard,Walk-in,4,10278.03,Completed
+B02476,G0264,H011,2024-09-21,Standard,Mobile App,3,8842.63,Completed
+B02477,G0265,H022,2024-08-15,Standard,Mobile App,2,8702.84,Completed
+B02478,G0163,H024,2026-03-13,Standard,Website,4,12386.8,Completed
+B02479,G0335,H005,2024-12-11,Standard,Website,5,18911.33,Completed
+B02480,G0263,H002,2025-04-25,Deluxe,Mobile App,3,12029.94,Completed
+B02481,G0270,H010,2025-05-15,Executive,Mobile App,3,24254.34,Completed
+B02482,G0316,H008,2024-11-21,Standard,Phone,7,26418.23,Completed
+B02483,G0105,H013,2026-04-16,Executive,Mobile App,2,10959.22,Completed
+B02484,G0295,H015,2026-05-07,Executive,Travel Agent,2,16519.86,Completed
+B02485,G0073,H012,2024-12-09,Standard,Phone,1,2915.2,Completed
+B02486,G0124,H001,2026-01-16,Deluxe,Mobile App,2,9167.89,Completed
+B02487,G0123,H002,2024-04-19,Deluxe,Travel Agent,4,17917.55,Completed
+B02488,G0350,H004,2025-09-06,Suite,Website,1,6937.72,Completed
+B02489,G0316,H017,2026-03-08,Executive,Website,14,103361.4,No-show
+B02490,G0265,H010,2024-12-02,Deluxe,Mobile App,2,10622.54,No Stay Record
+B02491,G0269,H006,2024-06-30,Deluxe,Mobile App,3,16798.53,Completed
+B02492,G0204,H009,2024-11-18,Deluxe,Website,1,5141.73,Completed
+B02493,G0343,H022,2026-05-17,Standard,Mobile App,2,8365.96,Completed
+B02494,G0180,H012,2026-04-06,Suite,Website,1,7533.15,Completed
+B02495,G0136,H023,2026-04-11,Executive,Website,1,5721.9,Completed
+B02496,G0062,H006,2026-01-06,Executive,Website,4,30347.61,Cancelled
+B02497,G0287,H009,2026-04-07,Standard,Walk-in,2,7688.47,No-show
+B02498,G0271,H016,2024-02-14,Standard,Mobile App,1,2610.39,Completed
+B02499,G0136,H018,2025-09-01,Standard,Mobile App,4,11967.4,Completed
+B02500,G0011,H001,2025-10-21,Executive,Travel Agent,5,27361.08,Completed
+B02501,G0311,H010,2025-02-06,Executive,Mobile App,10,77399.65,Completed
+B02502,G0005,H007,2025-07-16,Deluxe,Mobile App,1,4891.83,No-show
+B02503,G0265,H007,2024-02-02,Standard,Mobile App,4,14406.49,Completed
+B02504,G0348,H003,2024-03-06,Deluxe,Mobile App,7,45535.9,Completed
+B02505,G0152,H011,2025-10-31,Suite,Mobile App,1,7772.71,Completed
+B02506,G0092,H025,2024-12-20,Suite,Walk-in,4,34873.14,Completed
+B02507,G0265,H012,2024-02-16,Standard,Website,2,5721.65,Completed
+B02508,G0300,H001,2025-08-14,Deluxe,Mobile App,2,9479.42,No-show
+B02509,G0199,H018,2026-04-24,Standard,Mobile App,4,11417.0,Completed
+B02510,G0346,H025,2024-02-15,Deluxe,Website,3,14373.85,Completed
+B02511,G0015,H005,2026-06-28,Deluxe,Phone,3,15500.92,Completed
+B02512,G0181,H010,2024-10-22,Deluxe,Phone,2,9478.42,Completed
+B02513,G0265,H013,2024-01-03,Deluxe,Mobile App,5,19725.17,Completed
+B02514,G0316,H001,2024-12-01,Standard,Mobile App,5,12855.07,Completed
+B02515,G0068,H013,2024-08-05,Standard,Website,2,5440.22,No-show
+B02516,G0292,H018,2026-04-29,Standard,Mobile App,3,8949.13,Completed
+B02517,G0199,H023,2025-08-09,Suite,Website,2,14741.36,Cancelled
+B02518,G0139,H003,2024-04-07,Standard,Travel Agent,3,12118.44,Completed
+B02519,G0052,H014,2026-07-02,Suite,Website,2,18749.64,Completed
+B02520,G0317,H018,2026-04-17,Executive,Mobile App,2,11254.4,Completed
+B02521,G0060,H004,2026-07-13,Standard,Mobile App,1,2615.26,Cancelled
+B02522,G0117,H001,2026-08-07,Standard,Travel Agent,10,31664.71,Completed
+B02523,G0115,H011,2026-03-07,Suite,Phone,3,25773.87,Completed
+B02524,G0320,H011,2025-11-07,Suite,Walk-in,1,7862.66,Completed
+B02525,G0254,H025,2026-06-28,Standard,Website,1,3760.99,Completed
+B02526,G0289,H014,2024-11-16,Deluxe,Walk-in,4,22226.39,Completed
+B02527,G0100,H015,2024-05-24,Standard,Mobile App,1,3866.97,Completed
+B02528,G0236,H001,2025-09-20,Deluxe,Website,7,27301.83,Cancelled
+B02529,G0211,H012,2026-07-30,Suite,Website,4,27045.89,Completed
+B02530,G0307,H014,2025-09-16,Deluxe,Website,3,15641.12,Completed
+B02531,G0326,H006,2026-03-09,Standard,Walk-in,3,9229.29,No-show
+B02532,G0005,H016,2026-04-29,Deluxe,Travel Agent,3,12706.26,No-show
+B02533,G0255,H004,2026-03-02,Deluxe,Website,2,8715.5,Completed
+B02534,G0015,H024,2024-10-23,Deluxe,Website,4,18019.12,Completed
+B02535,G0199,H006,2025-04-26,Deluxe,Website,3,13546.45,Completed
+B02536,G0113,H025,2026-01-12,Executive,Website,2,14637.82,Completed
+B02537,G0117,H023,2026-04-07,Deluxe,Website,3,12522.63,Completed
+B02538,G0127,H017,2024-06-07,Executive,Mobile App,1,8382.49,Completed
+B02539,G0234,H010,2025-07-13,Suite,Travel Agent,14,115787.71,Completed
+B02540,G0123,H025,2026-01-09,Deluxe,Website,1,4725.24,Completed
+B02541,G0270,H018,2025-06-28,Standard,Phone,10,26146.89,Completed
+B02542,G0141,H002,2024-06-08,Standard,Website,3,8145.4,Completed
+B02543,G0025,H024,2024-08-04,Standard,Travel Agent,3,7790.38,Cancelled
+B02544,G0286,H012,2025-03-07,Deluxe,Travel Agent,4,17947.13,Completed
+B02545,G0112,H021,2026-01-23,Deluxe,Website,3,17018.94,Completed
+B02546,G0150,H023,2025-06-09,Deluxe,Website,1,4532.79,Completed
+B02547,G0259,H012,2025-05-24,Suite,Website,5,36034.68,Completed
+B02548,G0122,H007,2026-01-05,Standard,Travel Agent,1,3050.86,Completed
+B02549,G0019,H002,2026-02-24,Standard,Mobile App,1,3209.05,Completed
+B02550,G0136,H012,2024-02-28,Deluxe,Mobile App,7,29693.78,Completed
+B02551,G0342,H012,2025-04-15,Standard,Mobile App,3,8030.91,Completed
+B02552,G0241,H003,2026-02-25,Deluxe,Travel Agent,14,73763.66,No Stay Record
+B02553,G0253,H022,2025-11-30,Executive,Website,2,18217.97,No Stay Record
+B02554,G0239,H006,2024-02-11,Deluxe,Phone,1,5630.16,Completed
+B02555,G0074,H009,2024-01-30,Standard,Phone,3,11069.59,Completed
+B02556,G0146,H013,2025-09-26,Standard,Website,1,3128.04,Completed
+B02557,G0276,H014,2025-12-03,Deluxe,Mobile App,2,10301.49,No-show
+B02558,G0035,H014,2026-02-19,Suite,Walk-in,2,19262.66,Completed
+B02559,G0107,H002,2026-07-01,Standard,Travel Agent,7,18052.15,Completed
+B02560,G0106,H013,2025-06-08,Standard,Website,3,9195.49,Completed
+B02561,G0150,H010,2025-05-17,Deluxe,Mobile App,2,11348.49,Cancelled
+B02562,G0350,H010,2025-12-02,Deluxe,Website,2,9953.71,Completed
+B02563,G0025,H010,2024-01-09,Deluxe,Mobile App,2,9241.64,No-show
+B02564,G0188,H013,2024-06-21,Standard,Walk-in,1,2726.86,Cancelled
+B02565,G0068,H009,2024-05-30,Standard,Mobile App,1,4216.17,Completed
+B02566,G0348,H021,2024-12-17,Deluxe,Website,4,18344.2,Completed
+B02567,G0040,H017,2025-06-11,Deluxe,Phone,3,17534.38,Completed
+B02568,G0140,H022,2025-08-31,Deluxe,Travel Agent,7,37460.2,Completed
+B02569,G0271,H024,2024-09-02,Standard,Walk-in,1,2940.55,Completed
+B02570,G0265,H013,2025-11-30,Standard,Website,2,5375.19,Completed
+B02571,G0147,H024,2024-05-17,Executive,Phone,7,48028.14,In Progress
+B02572,G0124,H012,2024-07-10,Deluxe,Mobile App,2,8075.6,No Stay Record
+B02573,G0139,H002,2024-07-26,Suite,Website,1,8314.6,Completed
+B02574,G0103,H017,2026-07-16,Deluxe,Website,14,77310.59,Completed
+B02575,G0078,H015,2026-06-03,Suite,Mobile App,4,43606.42,Completed
+B02576,G0176,H011,2026-05-10,Suite,Mobile App,4,32404.14,Completed
+B02577,G0103,H024,2026-04-04,Suite,Walk-in,3,25576.82,Completed
+B02578,G0113,H008,2026-04-02,Standard,Mobile App,14,44762.56,Completed
+B02579,G0245,H024,2025-01-30,Deluxe,Mobile App,10,38467.61,Completed
+B02580,G0346,H009,2024-08-01,Standard,Website,2,6896.53,Completed
+B02581,G0227,H001,2025-12-15,Deluxe,Phone,7,33200.43,Completed
+B02582,G0029,H017,2024-11-09,Standard,Website,4,15978.16,Completed
+B02583,G0029,H012,2024-11-26,Deluxe,Mobile App,5,19854.05,Completed
+B02584,G0344,H008,2026-05-23,Standard,Walk-in,2,6343.01,In Progress
+B02585,G0115,H004,2026-07-20,Standard,Mobile App,7,19040.98,Completed
+B02586,G0031,H009,2025-11-14,Deluxe,Mobile App,2,12844.18,Completed
+B02587,G0226,H014,2026-07-16,Suite,Website,2,17297.09,Completed
+B02588,G0235,H002,2026-07-11,Deluxe,Mobile App,3,12782.38,No-show
+B02589,G0242,H022,2024-04-16,Executive,Website,3,26504.93,Completed
+B02590,G0103,H017,2026-06-01,Suite,Walk-in,1,9486.63,No-show
+B02591,G0008,H024,2025-01-12,Deluxe,Website,7,28524.26,Completed
+B02592,G0346,H007,2024-06-09,Standard,Phone,2,7427.82,Completed
+B02593,G0101,H017,2025-03-19,Suite,Website,5,54193.71,Completed
+B02594,G0256,H002,2026-07-31,Standard,Website,10,31287.86,No Stay Record
+B02595,G0265,H022,2026-04-15,Standard,Mobile App,4,17041.99,Completed
+B02596,G0231,H005,2026-04-20,Standard,Mobile App,2,6900.91,Completed
+B02597,G0118,H022,2026-05-21,Standard,Website,2,7066.65,No-show
+B02598,G0104,H002,2026-07-21,Deluxe,Website,4,18061.12,Completed
+B02599,G0225,H005,2026-04-14,Suite,Phone,1,10017.25,Completed
+B02600,G0317,H011,2025-10-22,Deluxe,Travel Agent,1,3806.58,Completed
+B02601,G0343,H016,2026-05-26,Suite,Website,1,7329.73,Completed
+B02602,G0037,H015,2025-11-20,Deluxe,Phone,1,5178.6,Completed
+B02603,G0059,H008,2024-11-04,Executive,Travel Agent,1,7997.7,No-show
+B02604,G0342,H013,2026-02-20,Deluxe,Mobile App,1,4823.13,No Stay Record
+B02605,G0271,H002,2026-07-19,Standard,Website,3,8297.24,Completed
+B02606,G0321,H017,2024-06-06,Suite,Website,4,42849.52,Completed
+B02607,G0075,H019,2024-07-09,Deluxe,Walk-in,4,19546.31,Completed
+B02608,G0219,H012,2026-07-20,Executive,Mobile App,7,44722.38,Completed
+B02609,G0265,H008,2024-08-06,Standard,Website,4,14586.11,Completed
+B02610,G0258,H023,2024-08-20,Deluxe,Walk-in,3,11889.06,Completed
+B02611,G0142,H012,2024-10-21,Suite,Travel Agent,5,41078.55,No-show
+B02612,G0008,H012,2024-08-15,Standard,Website,2,5750.19,Completed
+B02613,G0216,H016,2024-02-05,Standard,Walk-in,3,8524.14,No Stay Record
+B02614,G0101,H006,2025-06-07,Standard,Mobile App,10,36050.7,Completed
+B02615,G0155,H007,2025-09-23,Standard,Website,3,9307.3,Completed
+B02616,G0345,H012,2024-04-12,Deluxe,Phone,14,56187.24,Completed
+B02617,G0139,H022,2025-07-25,Deluxe,Phone,4,26067.61,Completed
+B02618,G0312,H022,2025-11-27,Suite,Mobile App,7,77862.5,No-show
+B02619,G0072,H009,2025-06-30,Suite,Mobile App,2,22204.13,Completed
+B02620,G0254,H005,2025-11-04,Standard,Phone,1,3544.24,In Progress
+B02621,G0350,H005,2024-06-05,Executive,Walk-in,3,22486.47,Cancelled
+B02622,G0035,H009,2025-12-03,Executive,Website,14,127322.32,Completed
+B02623,G0002,H005,2025-08-02,Deluxe,Travel Agent,4,22104.91,Completed
+B02624,G0150,H024,2025-02-28,Executive,Mobile App,2,13263.16,Completed
+B02625,G0031,H011,2025-09-24,Standard,Travel Agent,7,18826.99,No-show
+B02626,G0276,H008,2026-06-06,Standard,Mobile App,3,9593.72,Completed
+B02627,G0329,H016,2025-12-01,Standard,Walk-in,1,2988.3,Completed
+B02628,G0151,H018,2024-08-22,Executive,Travel Agent,3,17657.81,Completed
+B02629,G0101,H022,2024-01-14,Standard,Travel Agent,1,4056.57,Completed
+B02630,G0151,H010,2025-06-04,Deluxe,Website,5,25235.5,No Stay Record
+B02631,G0268,H013,2025-01-09,Standard,Travel Agent,4,10206.09,Completed
+B02632,G0003,H009,2025-10-10,Deluxe,Travel Agent,7,42579.84,Completed
+B02633,G0220,H003,2025-01-12,Standard,Travel Agent,1,3966.25,Completed
+B02634,G0233,H022,2026-07-29,Standard,Mobile App,1,4315.74,Completed
+B02635,G0240,H019,2024-04-03,Deluxe,Mobile App,1,4858.17,Completed
+B02636,G0095,H016,2025-07-14,Standard,Website,3,7561.11,Completed
+B02637,G0265,H001,2024-05-20,Standard,Mobile App,1,2530.44,Cancelled
+B02638,G0031,H021,2025-09-29,Deluxe,Website,3,13937.53,Completed
+B02639,G0074,H007,2024-03-16,Deluxe,Travel Agent,2,11266.56,Completed
+B02640,G0320,H015,2025-10-14,Deluxe,Mobile App,2,11899.22,Completed
+B02641,G0271,H016,2025-06-19,Standard,Website,3,8576.13,Completed
+B02642,G0007,H020,2024-03-22,Executive,Website,2,11968.21,Completed
+B02643,G0098,H001,2026-02-21,Deluxe,Website,3,13010.82,Completed
+B02644,G0081,H016,2025-09-28,Deluxe,Mobile App,2,8898.55,Cancelled
+B02645,G0104,H021,2024-07-31,Deluxe,Walk-in,4,19371.85,Completed
+B02646,G0098,H020,2024-04-28,Standard,Travel Agent,2,5303.73,No Stay Record
+B02647,G0023,H022,2025-06-16,Deluxe,Mobile App,2,10947.55,Completed
+B02648,G0161,H002,2024-05-28,Standard,Mobile App,2,5072.93,Completed
+B02649,G0270,H016,2025-08-23,Suite,Website,2,15900.31,Completed
+B02650,G0228,H010,2026-03-29,Deluxe,Travel Agent,1,4981.85,Completed
+B02651,G0254,H015,2026-06-12,Standard,Website,3,11524.7,No-show
+B02652,G0029,H010,2025-02-14,Deluxe,Mobile App,7,38896.79,Completed
+B02653,G0344,H014,2024-04-01,Suite,Mobile App,2,18986.02,Completed
+B02654,G0310,H009,2024-02-04,Suite,Website,2,20160.32,Completed
+B02655,G0294,H016,2025-12-24,Standard,Mobile App,2,5421.36,Completed
+B02656,G0302,H020,2025-03-12,Standard,Mobile App,1,3137.91,No Stay Record
+B02657,G0339,H021,2025-08-02,Standard,Mobile App,2,6477.65,Completed
+B02658,G0198,H023,2024-02-20,Standard,Mobile App,1,2777.6,Completed
+B02659,G0074,H006,2024-04-22,Deluxe,Mobile App,4,19955.66,No Stay Record
+B02660,G0233,H003,2024-08-28,Suite,Mobile App,7,75340.65,No-show
+B02661,G0273,H019,2025-07-27,Suite,Mobile App,2,17176.49,Cancelled
+B02662,G0271,H014,2025-11-04,Standard,Phone,4,14784.27,Completed
+B02663,G0188,H010,2026-08-03,Deluxe,Website,2,9101.68,Completed
+B02664,G0025,H010,2026-07-07,Deluxe,Mobile App,7,36331.96,Cancelled
+B02665,G0134,H020,2026-02-10,Standard,Travel Agent,5,13565.26,Completed
+B02666,G0335,H010,2025-04-06,Standard,Walk-in,5,15957.47,Completed
+B02667,G0217,H025,2025-06-22,Deluxe,Travel Agent,3,13924.27,Completed
+B02668,G0196,H019,2024-02-18,Standard,Mobile App,3,10102.88,Completed
+B02669,G0103,H019,2026-03-22,Deluxe,Mobile App,4,20430.54,In Progress
+B02670,G0132,H009,2026-05-28,Standard,Website,10,43770.16,Completed
+B02671,G0321,H019,2026-02-17,Standard,Website,1,3684.31,Completed
+B02672,G0251,H002,2026-05-24,Deluxe,Website,5,20725.68,No Stay Record
+B02673,G0287,H021,2025-11-03,Deluxe,Mobile App,2,10904.07,No Stay Record
+B02674,G0158,H025,2024-05-15,Standard,Website,1,3203.34,In Progress
+B02675,G0239,H010,2025-03-19,Standard,Website,4,12632.67,No Stay Record
+B02676,G0098,H001,2024-02-25,Standard,Travel Agent,2,5230.9,Completed
+B02677,G0265,H007,2024-04-27,Deluxe,Mobile App,5,27656.46,Cancelled
+B02678,G0148,H023,2025-06-25,Deluxe,Website,3,13318.21,Cancelled
+B02679,G0154,H016,2026-05-09,Executive,Mobile App,2,13218.49,Completed
+B02680,G0242,H019,2026-08-02,Deluxe,Phone,2,9814.11,Completed
+B02681,G0339,H007,2024-11-01,Standard,Website,2,6087.03,Completed
+B02682,G0024,H018,2024-08-16,Deluxe,Website,1,4714.76,Cancelled
+B02683,G0302,H014,2024-07-14,Standard,Travel Agent,1,3682.29,Completed
+B02684,G0115,H010,2025-06-12,Deluxe,Website,2,10546.43,Completed
+B02685,G0154,H010,2024-01-20,Standard,Mobile App,3,10170.79,Completed
+B02686,G0009,H018,2026-01-30,Suite,Website,4,34414.32,Completed
+B02687,G0116,H011,2025-10-28,Deluxe,Walk-in,3,12223.83,Completed
+B02688,G0180,H002,2026-04-23,Standard,Walk-in,1,2983.86,Completed
+B02689,G0019,H015,2026-05-13,Suite,Website,2,23427.09,Completed
+B02690,G0179,H007,2026-07-09,Suite,Website,2,19443.18,Cancelled
+B02691,G0338,H002,2026-06-03,Standard,Walk-in,3,8148.69,Completed
+B02692,G0037,H011,2025-12-27,Standard,Travel Agent,4,12190.9,Completed
+B02693,G0280,H006,2026-02-15,Standard,Website,14,48841.81,Completed
+B02694,G0143,H001,2025-06-19,Standard,Website,2,6428.11,Completed
+B02695,G0243,H007,2024-08-08,Suite,Website,1,8526.18,Completed
+B02696,G0101,H015,2025-04-24,Standard,Travel Agent,4,15337.77,Completed
+B02697,G0061,H012,2025-04-12,Executive,Website,5,28064.96,Completed
+B02698,G0061,H020,2025-05-04,Deluxe,Travel Agent,2,9447.15,Completed
+B02699,G0026,H006,2024-07-02,Standard,Mobile App,1,3751.33,No Stay Record
+B02700,G0071,H008,2025-06-16,Deluxe,Mobile App,2,10129.16,Cancelled
+B02701,G0251,H001,2025-08-28,Standard,Travel Agent,10,26122.67,Completed
+B02702,G0321,H018,2024-05-10,Standard,Website,10,29270.69,Completed
+B02703,G0297,H025,2026-01-29,Standard,Mobile App,1,3108.57,Completed
+B02704,G0259,H005,2026-03-27,Standard,Walk-in,1,3646.23,Completed
+B02705,G0040,H014,2026-01-09,Executive,Website,5,35953.74,Completed
+B02706,G0114,H004,2026-03-05,Suite,Mobile App,3,23035.46,Completed
+B02707,G0117,H009,2026-04-24,Standard,Mobile App,5,21590.0,Completed
+B02708,G0100,H009,2024-07-06,Standard,Mobile App,3,11814.77,No-show
+B02709,G0188,H015,2026-07-31,Standard,Travel Agent,3,11251.15,Cancelled
+B02710,G0194,H006,2024-10-24,Standard,Mobile App,5,17283.77,Completed
+B02711,G0129,H011,2025-12-05,Standard,Travel Agent,2,5396.61,Completed
+B02712,G0127,H024,2025-06-03,Deluxe,Phone,3,13315.68,Completed
+B02713,G0305,H019,2025-04-07,Suite,Website,1,8252.6,No Stay Record
+B02714,G0287,H002,2025-07-24,Standard,Mobile App,3,8054.98,Completed
+B02715,G0117,H023,2024-12-20,Deluxe,Walk-in,4,15329.99,Completed
+B02716,G0328,H003,2026-07-27,Deluxe,Website,5,27784.23,Completed
+B02717,G0344,H021,2024-02-06,Executive,Mobile App,2,14824.66,Completed
+B02718,G0122,H020,2025-09-26,Standard,Mobile App,3,9103.96,Completed
+B02719,G0127,H025,2026-07-07,Standard,Website,1,3721.39,Completed
+B02720,G0182,H024,2025-02-01,Standard,Website,2,5268.97,Completed
+B02721,G0341,H010,2025-01-04,Standard,Website,1,3534.56,Completed
+B02722,G0320,H009,2026-03-07,Deluxe,Mobile App,5,27077.43,Completed
+B02723,G0036,H024,2025-03-31,Deluxe,Travel Agent,5,19962.37,Completed
+B02724,G0136,H010,2024-10-23,Standard,Walk-in,5,16126.55,Completed
+B02725,G0200,H017,2026-05-10,Deluxe,Mobile App,7,36102.99,No-show
+B02726,G0180,H001,2025-12-23,Suite,Website,2,16061.69,Completed
+B02727,G0073,H017,2026-02-23,Deluxe,Website,4,22352.32,Completed
+B02728,G0316,H022,2026-03-17,Standard,Website,4,14400.56,Completed
+B02729,G0256,H021,2026-07-22,Deluxe,Website,5,26893.0,Completed
+B02730,G0310,H008,2025-02-28,Standard,Mobile App,3,9711.05,Completed
+B02731,G0316,H006,2024-06-23,Executive,Mobile App,1,6514.58,No-show
+B02732,G0276,H012,2026-04-26,Deluxe,Website,3,11427.5,Completed
+B02733,G0152,H019,2025-01-12,Deluxe,Website,3,13816.18,Completed
+B02734,G0231,H025,2024-11-26,Standard,Website,3,9703.36,Completed
+B02735,G0061,H023,2025-11-11,Deluxe,Website,2,8963.59,No Stay Record
+B02736,G0255,H005,2026-04-11,Deluxe,Website,3,14483.88,Cancelled
+B02737,G0068,H006,2026-02-21,Standard,Mobile App,2,6375.41,Completed
+B02738,G0263,H001,2025-07-15,Deluxe,Mobile App,1,3995.0,Completed
+B02739,G0090,H008,2024-04-19,Deluxe,Travel Agent,1,4798.17,Completed
+B02740,G0044,H008,2026-08-06,Deluxe,Website,5,22820.57,No-show
+B02741,G0063,H005,2026-05-20,Standard,Walk-in,4,13123.86,Completed
+B02742,G0001,H017,2024-10-30,Deluxe,Walk-in,4,23638.12,Completed
+B02743,G0265,H014,2026-06-09,Deluxe,Mobile App,14,67613.91,Cancelled
+B02744,G0270,H004,2024-09-08,Suite,Website,2,15586.02,No-show
+B02745,G0188,H013,2024-02-29,Standard,Website,1,3105.77,Completed
+B02746,G0061,H002,2024-01-01,Suite,Website,7,59266.81,Completed
+B02747,G0029,H015,2025-05-24,Deluxe,Mobile App,5,29422.38,Cancelled
+B02748,G0009,H021,2026-01-22,Standard,Phone,2,6460.63,Completed
+B02749,G0063,H004,2026-02-02,Deluxe,Travel Agent,1,4471.43,Completed
+B02750,G0321,H020,2024-04-24,Standard,Phone,5,13226.66,Completed
+B02751,G0094,H006,2024-07-16,Standard,Travel Agent,1,3108.32,Completed
+B02752,G0127,H018,2024-09-16,Standard,Phone,2,5719.84,Completed
+B02753,G0037,H019,2026-02-26,Suite,Travel Agent,1,9007.22,Completed
+B02754,G0086,H005,2026-03-24,Suite,Mobile App,3,30378.27,Completed
+B02755,G0188,H019,2024-10-11,Deluxe,Website,1,5325.6,Completed
+B02756,G0230,H024,2024-04-23,Deluxe,Website,5,21116.8,No Stay Record
+B02757,G0096,H024,2024-01-22,Deluxe,Website,1,3785.65,Completed
+B02758,G0020,H024,2024-07-20,Standard,Website,3,7955.96,Completed
+B02759,G0136,H001,2024-04-08,Standard,Website,5,13545.53,Completed
+B02760,G0092,H017,2026-06-26,Suite,Mobile App,1,10085.96,Completed
+B02761,G0085,H006,2025-12-06,Executive,Walk-in,3,22620.52,No-show
+B02762,G0346,H025,2025-08-01,Deluxe,Website,2,10649.22,Completed
+B02763,G0233,H015,2024-06-16,Suite,Phone,5,48160.71,Completed
+B02764,G0201,H007,2025-07-23,Suite,Mobile App,7,66180.8,Completed
+B02765,G0146,H007,2026-06-22,Standard,Mobile App,7,21296.85,Completed
+B02766,G0148,H021,2024-12-10,Standard,Mobile App,3,10931.26,Completed
+B02767,G0197,H025,2026-04-27,Standard,Mobile App,1,3332.13,Completed
+B02768,G0264,H025,2024-11-08,Standard,Phone,1,3521.92,Completed
+B02769,G0265,H006,2026-03-21,Standard,Website,3,9166.49,No-show
+B02770,G0066,H017,2026-01-24,Deluxe,Website,7,40594.62,Completed
+B02771,G0180,H024,2026-05-11,Suite,Mobile App,2,17017.11,Completed
+B02772,G0145,H023,2026-01-23,Standard,Phone,3,8369.85,Completed
+B02773,G0319,H002,2026-03-18,Standard,Mobile App,2,5854.8,Completed
+B02774,G0239,H021,2024-01-07,Suite,Mobile App,1,9412.39,Completed
+B02775,G0191,H008,2024-09-29,Suite,Mobile App,2,17897.33,Completed
+B02776,G0042,H004,2025-02-23,Deluxe,Mobile App,1,4798.43,Completed
+B02777,G0227,H019,2025-03-05,Suite,Mobile App,3,25879.01,Completed
+B02778,G0044,H006,2026-08-01,Deluxe,Website,4,21468.82,No Stay Record
+B02779,G0123,H013,2025-12-19,Standard,Travel Agent,5,14468.53,Completed
+B02780,G0056,H006,2026-02-21,Deluxe,Mobile App,5,23159.18,Completed
+B02781,G0261,H007,2025-04-03,Standard,Mobile App,3,11280.91,Completed
+B02782,G0078,H011,2024-12-17,Standard,Website,2,5931.05,Cancelled
+B02783,G0136,H015,2026-02-21,Deluxe,Walk-in,3,18026.34,In Progress
+B02784,G0321,H009,2025-03-31,Deluxe,Website,3,17234.75,Completed
+B02785,G0077,H003,2024-11-07,Suite,Mobile App,2,18470.13,Completed
+B02786,G0183,H018,2025-12-31,Suite,Mobile App,4,30735.23,Completed
+B02787,G0146,H012,2025-07-26,Deluxe,Walk-in,2,8139.18,Completed
+B02788,G0009,H007,2026-05-26,Suite,Walk-in,5,41070.02,Completed
+B02789,G0288,H008,2025-07-30,Standard,Mobile App,7,22800.52,Completed
+B02790,G0025,H024,2025-02-12,Deluxe,Walk-in,1,4179.86,Completed
+B02791,G0171,H019,2026-03-06,Deluxe,Website,2,10884.21,Completed
+B02792,G0203,H022,2024-06-19,Deluxe,Walk-in,5,28036.4,Completed
+B02793,G0238,H004,2024-06-24,Suite,Phone,1,7011.64,Completed
+B02794,G0260,H002,2025-04-14,Standard,Website,3,7688.53,Completed
+B02795,G0101,H018,2026-05-10,Standard,Mobile App,2,5768.12,No Stay Record
+B02796,G0004,H001,2026-01-01,Deluxe,Mobile App,3,14096.04,Cancelled
+B02797,G0268,H002,2026-04-03,Standard,Website,5,14528.73,No Stay Record
+B02798,G0194,H020,2026-05-15,Deluxe,Website,5,24122.93,Completed
+B02799,G0309,H012,2025-07-20,Standard,Walk-in,1,3167.82,Completed
+B02800,G0302,H012,2025-04-02,Executive,Website,1,6419.49,Completed
